@@ -1,7 +1,7 @@
 {
   "version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at": "2026-11-29T17:55:33.386Z",
+  "updated_at": "2026-11-30T00:23:04.346Z",
   "sources": [
     {
       "name": "National Weather Service",
@@ -461,7 +461,8 @@
           "expires": "2026-11-29T17:00:00-08:00",
           "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.feed9223f4e1f0aa6fa02bd51c5e84bfba59facf.004.1"
         }
-      ]
+      ],
+      "stale": true
     },
     "slv": {
       "updated": "2026-11-29T17:55:33.386Z",
@@ -898,7 +899,8 @@
         }
       ],
       "hasActiveAlerts": false,
-      "alerts": []
+      "alerts": [],
+      "stale": true
     },
     "watsonville": {
       "updated": "2026-11-29T17:55:33.386Z",
@@ -1346,8 +1348,13 @@
           "expires": "2026-11-29T17:00:00-08:00",
           "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.feed9223f4e1f0aa6fa02bd51c5e84bfba59facf.004.1"
         }
-      ]
+      ],
+      "stale": true
     }
   },
-  "warnings": []
+  "warnings": [
+    "Santa Cruz: fetch failed",
+    "San Lorenzo Valley: fetch failed",
+    "Watsonville: fetch failed"
+  ]
 }
