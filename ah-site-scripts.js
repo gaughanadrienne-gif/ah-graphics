@@ -5689,6 +5689,29 @@ checkoutTracking();
         h.setAttribute('role','heading'); h.setAttribute('aria-level','2');
       }
     });
+    // Some posts already include both a native photo and a second inline header.
+    // Retain the inline fallback until the native copy is loaded and visible.
+    const [native, inline] = body.querySelectorAll('img');
+    const frame = inline?.closest('.ah-header-image');
+    if (native?.closest('.sqs-block-image') && frame && frame.childElementCount===1 &&
+        frame.firstElementChild===inline && !frame.textContent.trim() && !frame.closest('a,figure')) {
+      const photoId = img => ['data-src','data-image','src'].map(k =>
+        (img.getAttribute(k)||'').match(/\/([0-9a-f-]{36})\/[^/?]+(?:\?|$)/i)?.[1]).find(Boolean);
+      function hideRepeat(){
+        const same = photoId(native) && photoId(native)===photoId(inline);
+        const rect = native.getBoundingClientRect();
+        const showFirst = native.complete && native.naturalWidth && rect.height && rect.width &&
+                          getComputedStyle(native).visibility==='visible';
+        if (same && showFirst && !native.alt && inline.alt) native.alt=inline.alt;
+        frame.hidden=Boolean(same && showFirst);
+        if (frame.hidden) frame.style.setProperty('display','none','important');
+        else frame.style.removeProperty('display');
+      }
+      native.addEventListener('load', hideRepeat);
+      native.addEventListener('error', hideRepeat);
+      if (window.ResizeObserver) new ResizeObserver(hideRepeat).observe(native);
+      hideRepeat();
+    }
     const isBerry = path === '/learn/planting-bare-root-strawberries-a-santa-cruz-guide';
     const isGarlic = /^\/learn\/(garlic-growth-stages|best-garlic-varieties-santa-cruz|planting-garlic-fall-santa-cruz|garlic-onion-troubleshooting|harvesting-curing-garlic-onions|growing-garlic-onions-santa-cruz)$/.test(path);
     if ((isBerry || isGarlic) && !body.querySelector('.ah-field-sheet')) {
