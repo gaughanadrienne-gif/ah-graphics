@@ -5769,7 +5769,8 @@ checkoutTracking();
       const select=document.querySelector('#pc-zsel');
       if (!select) return;
       const tip=document.createElement('p');tip.id='ah-county-tip';
-      tip.textContent='In Santa Cruz County, a Coastal match covers many sites. A shaded valley or mountain frost pocket can be colder. Check your own overnight lows before using regional dates.';
+      tip.textContent='In Santa Cruz County, a Coastal match covers many sites. A shaded valley or mountain frost pocket can be colder. Check your own overnight lows before using regional dates. For the main spring sowing of Swiss chard here, UC IPM lists February through May for the North Coast.';
+      tip.append(' ',link('https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-chard/','See the chard planting guide.'));
       select.closest('.pc-controls, .pc-filters')?.after(tip);
       if (!tip.isConnected) select.parentElement.after(tip);
       function change(){tip.hidden=select.value!=='coastal';}
