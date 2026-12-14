@@ -116,6 +116,12 @@ async function buildZone(zone) {
   const [meteo, nws] = await Promise.all([openMeteoData(zone), nwsData(zone)]);
   const rows = dailyRows(meteo.daily);
   const todayIndex = rows.findIndex(row => row.date === String(meteo.current.time).slice(0, 10));
+  const observed = Date.parse(meteo.current.time + 'Z') - meteo.utc_offset_seconds * 1000;
+  const age = NOW.getTime() - observed;
+  if (todayIndex < 0 || !Number.isFinite(age) || age > 2 * 3600000 || age < -1800000 ||
+      !Number.isFinite(meteo.current.temperature_2m)) {
+    throw new Error('Current observations are missing or outside the freshness window.');
+  }
   const throughToday = rows.slice(0, Math.max(todayIndex + 1, 1));
   const hourlyIndex = Math.max(0, meteo.hourly.time.findLastIndex(time => time <= meteo.current.time));
   const soilTemp = meteo.hourly.soil_temperature_6cm[hourlyIndex] ?? meteo.hourly.soil_temperature_0cm[hourlyIndex];
@@ -171,6 +177,11 @@ for (const zone of ZONES) {
 }
 
 if (Object.keys(zones).length !== ZONES.length) throw new Error('No complete prior snapshot exists for a failed zone.');
+const freshCount = ZONES.filter(z => !zones[z.id].stale).length;
+if (freshCount === 0) throw new Error('No zone refreshed. Preserving the previous snapshot.');
+for (const zone of ZONES) {
+  if (zones[zone.id].stale) console.warn('::warning::Carrying forward older data for ' + zone.name);
+}
 const output = {
   version: 2,
   timezone: TIMEZONE,
@@ -183,4 +194,4 @@ const output = {
   warnings
 };
 await writeFile(FILE, `${JSON.stringify(output, null, 2)}\n`, 'utf8');
-console.log(`Updated garden conditions for ${Object.keys(zones).length} zones${warnings.length ? ` with ${warnings.length} warning(s)` : ''}.`);
+console.log(`Updated garden conditions for ${freshCount} zones${warnings.length ? ` with ${warnings.length} warning(s)` : ''}.`);
