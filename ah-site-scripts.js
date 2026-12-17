@@ -5054,7 +5054,7 @@ window.AH_RESOURCE_PDF_REVISIONS = {
   function retireReferral(){all('a[href*="status.firewards.com"]').forEach(function(a){var item=a.closest('.header-nav-item,.header-menu-nav-item');if(item&&item.querySelectorAll('a').length===1)item.remove();else a.remove();});}
   function productEvent(){if(path.indexOf('/store/p/')!==0)return;var scripts=all('script[type="application/ld+json"]'),product;
     function find(o){if(!o||typeof o!=='object')return;if(o['@type']==='Product'||Array.isArray(o['@type'])&&o['@type'].indexOf('Product')>=0)product=o;Object.keys(o).forEach(function(k){if(typeof o[k]==='object'){if(Array.isArray(o[k]))o[k].forEach(find);else find(o[k]);}});}
-    scripts.forEach(function(s){try{find(JSON.parse(s.textContent));}catch(e){}});if(!product)return;var offer=Array.isArray(product.offers)?product.offers[0]:product.offers;if(!offer||offer.price==null||String(offer.price).trim()===''||!isFinite(Number(offer.price))||Number(offer.price)<0)return;event('view_item',{currency:offer.priceCurrency||'USD',value:Number(offer.price),items:[{item_id:product.sku||path.split('/').pop(),item_name:product.name,price:Number(offer.price),quantity:1}]});}
+    scripts.forEach(function(s){try{find(JSON.parse(s.textContent));}catch(e){}});if(!product)return;var offer=Array.isArray(product.offers)?product.offers[0]:product.offers;if(!offer||offer.price==null||String(offer.price).trim()===''||!isFinite(Number(offer.price))||Number(offer.price)<0)return;event('view_item',{currency:offer.priceCurrency||'USD',value:Number(offer.price),items:[{item_id:path.split('/').pop()||product.sku,item_name:product.name.replace(/\s*\|\s*Ambitious Harvest Co\s*$/i,''),price:Number(offer.price),quantity:1}]});}
 
   function commerceTracking(){
     if(window.__ahCartReceiptTracking)return;window.__ahCartReceiptTracking=true;
@@ -5069,7 +5069,12 @@ window.AH_RESOURCE_PDF_REVISIONS = {
         var cents=Number(item.purchasePriceCents),quantity=Math.min(Number(request.quantity),Number(item.quantity));
         var currency=item.item&&item.item.price&&item.item.price.currency;
         if(!entry||!item.title||!currency||item.purchasePriceCents==null||!isFinite(cents)||cents<0||!Number.isInteger(quantity)||quantity<=0)return;
-        event('add_to_cart',{currency:currency,value:Math.round(cents*quantity)/100,items:[{item_id:String(item.itemId),item_name:item.title,price:cents/100,quantity:quantity}],measurement_scope:'successful_cart_response'});
+        // Join the purchased product to its listing and cart slug only on an exact ID match.
+        var productId=String(item.itemId);
+        if(/^\/store\/p\/[^/]+$/.test(path) && document.body && document.body.id==='item-'+productId){
+          productId=path.split('/').pop();
+        }
+        event('add_to_cart',{currency:currency,value:Math.round(cents*quantity)/100,items:[{item_id:productId,item_name:item.title,price:cents/100,quantity:quantity}],measurement_scope:'successful_cart_response'});
       }catch(e){/* Measurement must never interrupt commerce. */}
     }
     // Observe the response without changing the request, status, body, or native handlers.
@@ -5745,6 +5750,15 @@ checkoutTracking();
       document.querySelectorAll('.ah-product-callout').forEach(card=>{
         if (!seen.has(card)) { seen.add(card); observer.observe(card); }
       });
+    }
+    // The callout can arrive between the existing timed scans. Watch only new card nodes.
+    if (window.MutationObserver) {
+      const additions = new MutationObserver(changes=>{
+        if (changes.some(change=>[...change.addedNodes].some(n=>n.nodeType===1 &&
+            (n.matches('.ah-product-callout') || n.querySelector('.ah-product-callout'))))) attach();
+      });
+      additions.observe(body,{childList:true,subtree:true});
+      setTimeout(()=>additions.disconnect(),5000);
     }
     attach(); setTimeout(attach,1500); setTimeout(attach,5000);
   }
