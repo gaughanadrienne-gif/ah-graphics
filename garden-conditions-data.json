@@ -1,7 +1,7 @@
 {
   "version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at": "2026-12-18T06:40:47.251Z",
+  "updated_at": "2026-12-18T13:57:49.909Z",
   "sources": [
     {
       "name": "National Weather Service",
@@ -16,7 +16,7 @@
   ],
   "zones": {
     "santa-cruz": {
-      "updated": "2026-12-18T06:40:47.251Z",
+      "updated": "2026-12-18T13:57:49.909Z",
       "zone": "santa-cruz",
       "zoneName": "Santa Cruz",
       "location": {
@@ -24,31 +24,27 @@
         "longitude": -122.0308
       },
       "current": {
-        "temperature": 53,
+        "temperature": 48,
         "temperatureUnit": "F",
-        "apparentTemperature": 46,
+        "apparentTemperature": 43,
         "conditions": "Sunny",
         "detailedForecast": "Sunny. High near 67, with temperatures falling to around 63 in the afternoon. North northwest wind around 3 mph.",
-        "wind": "9 mph",
-        "windSpeed": 8.8,
-        "windGust": 17.4,
-        "windDirection": "N",
+        "wind": "4 mph",
+        "windSpeed": 3.7,
+        "windGust": 4,
+        "windDirection": "WNW",
         "precipitation": 0,
-        "soilTemp": 50,
+        "soilTemp": 45,
         "soilMoisture": 0.257,
-        "humidity": 53,
-        "vapourPressureDeficit": 0.64,
+        "humidity": 56,
+        "vapourPressureDeficit": 0.66,
         "precipitationProbability": 0
       },
       "rainfall": {
         "today": 0,
         "last7Days": 0,
-        "last30Days": 3.0909999999999997,
+        "last30Days": 0.682,
         "dailyData": [
-          {
-            "date": "2026-11-18",
-            "amount": 2.409
-          },
           {
             "date": "2026-11-19",
             "amount": 0.146
@@ -164,106 +160,110 @@
           {
             "date": "2026-12-17",
             "amount": 0
+          },
+          {
+            "date": "2026-12-18",
+            "amount": 0
           }
         ]
       },
       "gardenMetrics": {
         "today": {
-          "date": "2026-12-17",
-          "high": 65,
-          "low": 44.4,
+          "date": "2026-12-18",
+          "high": 64.2,
+          "low": 47.4,
           "precipitation": 0,
           "precipitationProbability": 0,
-          "uvIndex": 3.05,
-          "evapotranspiration": 0.071,
-          "windGust": 20.6
+          "uvIndex": 3.15,
+          "evapotranspiration": 0.079,
+          "windGust": 12.1
         },
         "upcoming": [
           {
-            "date": "2026-12-17",
-            "high": 65,
-            "low": 44.4,
-            "precipitation": 0,
-            "precipitationProbability": 0,
-            "uvIndex": 3.05,
-            "evapotranspiration": 0.071,
-            "windGust": 20.6
-          },
-          {
             "date": "2026-12-18",
-            "high": 64.7,
-            "low": 49.6,
+            "high": 64.2,
+            "low": 47.4,
             "precipitation": 0,
             "precipitationProbability": 0,
-            "uvIndex": 3.1,
-            "evapotranspiration": 0.081,
-            "windGust": 11.9
+            "uvIndex": 3.15,
+            "evapotranspiration": 0.079,
+            "windGust": 12.1
           },
           {
             "date": "2026-12-19",
-            "high": 68.7,
-            "low": 50.4,
+            "high": 69.9,
+            "low": 51.2,
             "precipitation": 0,
             "precipitationProbability": 0,
-            "uvIndex": 2.7,
-            "evapotranspiration": 0.1,
-            "windGust": 8.3
+            "uvIndex": 3.1,
+            "evapotranspiration": 0.093,
+            "windGust": 11.2
           },
           {
             "date": "2026-12-20",
             "high": 61.4,
-            "low": 51.5,
-            "precipitation": 0.217,
-            "precipitationProbability": 85,
-            "uvIndex": 2.6,
-            "evapotranspiration": 0.06,
-            "windGust": 42.5
+            "low": 50.9,
+            "precipitation": 0.189,
+            "precipitationProbability": 87,
+            "uvIndex": 2.65,
+            "evapotranspiration": 0.063,
+            "windGust": 38.5
           },
           {
             "date": "2026-12-21",
-            "high": 52.6,
-            "low": 46.8,
-            "precipitation": 0.114,
-            "precipitationProbability": 80,
-            "uvIndex": 2.75,
-            "evapotranspiration": 0.091,
-            "windGust": 36.2
+            "high": 52.4,
+            "low": 47.1,
+            "precipitation": 0.102,
+            "precipitationProbability": 76,
+            "uvIndex": 2.85,
+            "evapotranspiration": 0.089,
+            "windGust": 30.9
           },
           {
             "date": "2026-12-22",
-            "high": 53.7,
-            "low": 44.3,
+            "high": 54.3,
+            "low": 46.3,
             "precipitation": 0,
-            "precipitationProbability": 3,
+            "precipitationProbability": 11,
             "uvIndex": 3,
-            "evapotranspiration": 0.119,
-            "windGust": 30
+            "evapotranspiration": 0.099,
+            "windGust": 27.3
           },
           {
             "date": "2026-12-23",
-            "high": 51.5,
-            "low": 39.8,
+            "high": 50.8,
+            "low": 41.6,
             "precipitation": 0,
             "precipitationProbability": 1,
-            "uvIndex": 2.9,
-            "evapotranspiration": 0.077,
-            "windGust": 18.3
+            "uvIndex": 2.75,
+            "evapotranspiration": 0.078,
+            "windGust": 21.3
+          },
+          {
+            "date": "2026-12-24",
+            "high": 53.6,
+            "low": 44.3,
+            "precipitation": 0,
+            "precipitationProbability": 32,
+            "uvIndex": 1.85,
+            "evapotranspiration": 0.064,
+            "windGust": 5.6
           }
         ]
       },
       "forecast": [
         {
-          "name": "Tonight",
-          "startTime": "2026-12-17T22:00:00-08:00",
+          "name": "Overnight",
+          "startTime": "2026-12-18T05:00:00-08:00",
           "endTime": "2026-12-18T06:00:00-08:00",
           "temperature": 43,
           "temperatureUnit": "F",
-          "conditions": "Clear",
-          "detailedForecast": "Clear, with a low around 43. North northeast wind around 5 mph.",
-          "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
+          "conditions": "Mostly Clear",
+          "detailedForecast": "Mostly clear, with a low around 43. North northeast wind around 2 mph.",
+          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
           "isDaytime": false,
           "precipitation": 0,
-          "wind": "5 mph",
+          "wind": "2 mph",
           "windDirection": "NNE"
         },
         {
@@ -276,7 +276,7 @@
           "detailedForecast": "Sunny. High near 67, with temperatures falling to around 63 in the afternoon. North northwest wind around 3 mph.",
           "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
           "isDaytime": true,
-          "precipitation": 1,
+          "precipitation": 0,
           "wind": "3 mph",
           "windDirection": "NNW"
         },
@@ -358,7 +358,7 @@
           "temperatureUnit": "F",
           "conditions": "Showers And Thunderstorms",
           "detailedForecast": "Showers and thunderstorms before 4pm, then a slight chance of rain. Partly sunny, with a high near 54.",
-          "icon": "https://api.weather.gov/icons/land/day/tsra_hi,80/tsra_hi,50?size=medium",
+          "icon": "https://api.weather.gov/icons/land/day/tsra_sct,80/tsra_sct,50?size=medium",
           "isDaytime": true,
           "precipitation": 84,
           "wind": "9 to 16 mph",
@@ -368,13 +368,13 @@
           "name": "Monday Night",
           "startTime": "2026-12-21T18:00:00-08:00",
           "endTime": "2026-12-22T06:00:00-08:00",
-          "temperature": 37,
+          "temperature": 36,
           "temperatureUnit": "F",
-          "conditions": "Slight Chance Light Rain then Mostly Clear",
-          "detailedForecast": "A slight chance of rain before 10pm. Mostly clear, with a low around 37.",
+          "conditions": "Slight Chance Light Rain then Areas Of Frost",
+          "detailedForecast": "A slight chance of rain before 10pm, then areas of frost. Mostly clear, with a low around 36.",
           "icon": "https://api.weather.gov/icons/land/night/rain,20/few?size=medium",
           "isDaytime": false,
-          "precipitation": 15,
+          "precipitation": 19,
           "wind": "7 to 14 mph",
           "windDirection": "NNW"
         },
@@ -384,25 +384,25 @@
           "endTime": "2026-12-22T18:00:00-08:00",
           "temperature": 55,
           "temperatureUnit": "F",
-          "conditions": "Sunny",
-          "detailedForecast": "Sunny, with a high near 55.",
+          "conditions": "Areas Of Frost then Sunny",
+          "detailedForecast": "Areas of frost before 8am. Sunny, with a high near 55.",
           "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
           "isDaytime": true,
-          "precipitation": 2,
-          "wind": "8 mph",
+          "precipitation": 4,
+          "wind": "5 to 8 mph",
           "windDirection": "N"
         },
         {
           "name": "Tuesday Night",
           "startTime": "2026-12-22T18:00:00-08:00",
           "endTime": "2026-12-23T06:00:00-08:00",
-          "temperature": 35,
+          "temperature": 34,
           "temperatureUnit": "F",
-          "conditions": "Mostly Clear",
-          "detailedForecast": "Mostly clear, with a low around 35.",
+          "conditions": "Mostly Clear then Widespread Frost",
+          "detailedForecast": "Widespread frost after 1am. Mostly clear, with a low around 34.",
           "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
           "isDaytime": false,
-          "precipitation": 0,
+          "precipitation": 1,
           "wind": "3 to 8 mph",
           "windDirection": "N"
         },
@@ -410,13 +410,13 @@
           "name": "Wednesday",
           "startTime": "2026-12-23T06:00:00-08:00",
           "endTime": "2026-12-23T18:00:00-08:00",
-          "temperature": 55,
+          "temperature": 56,
           "temperatureUnit": "F",
-          "conditions": "Sunny",
-          "detailedForecast": "Sunny, with a high near 55.",
+          "conditions": "Widespread Frost then Sunny",
+          "detailedForecast": "Widespread frost before 8am. Sunny, with a high near 56.",
           "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
           "isDaytime": true,
-          "precipitation": 0,
+          "precipitation": 1,
           "wind": "0 to 3 mph",
           "windDirection": "NE"
         },
@@ -426,11 +426,11 @@
           "endTime": "2026-12-24T06:00:00-08:00",
           "temperature": 36,
           "temperatureUnit": "F",
-          "conditions": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy, with a low around 36.",
+          "conditions": "Partly Cloudy then Areas Of Frost",
+          "detailedForecast": "Areas of frost after midnight. Partly cloudy, with a low around 36.",
           "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
           "isDaytime": false,
-          "precipitation": 6,
+          "precipitation": 5,
           "wind": "0 to 3 mph",
           "windDirection": "NE"
         },
@@ -438,14 +438,14 @@
           "name": "Thursday",
           "startTime": "2026-12-24T06:00:00-08:00",
           "endTime": "2026-12-24T18:00:00-08:00",
-          "temperature": 57,
+          "temperature": 58,
           "temperatureUnit": "F",
           "conditions": "Chance Light Rain",
-          "detailedForecast": "A chance of rain after 10am. Partly sunny, with a high near 57.",
+          "detailedForecast": "Areas of frost before 7am, then a chance of rain. Partly sunny, with a high near 58.",
           "icon": "https://api.weather.gov/icons/land/day/rain,20/rain,30?size=medium",
           "isDaytime": true,
-          "precipitation": 28,
-          "wind": "2 to 6 mph",
+          "precipitation": 27,
+          "wind": "1 to 6 mph",
           "windDirection": "ESE"
         }
       ],
@@ -474,7 +474,7 @@
       ]
     },
     "slv": {
-      "updated": "2026-12-18T06:40:47.251Z",
+      "updated": "2026-12-18T13:57:49.909Z",
       "zone": "slv",
       "zoneName": "San Lorenzo Valley",
       "location": {
@@ -484,29 +484,25 @@
       "current": {
         "temperature": 53,
         "temperatureUnit": "F",
-        "apparentTemperature": 45,
+        "apparentTemperature": 43,
         "conditions": "Sunny",
         "detailedForecast": "Sunny. High near 69, with temperatures falling to around 60 in the afternoon. North northwest wind around 2 mph.",
-        "wind": "9 mph",
-        "windSpeed": 8.7,
-        "windGust": 9.6,
-        "windDirection": "W",
+        "wind": "10 mph",
+        "windSpeed": 10.3,
+        "windGust": 10.3,
+        "windDirection": "WNW",
         "precipitation": 0,
-        "soilTemp": 48,
+        "soilTemp": 43,
         "soilMoisture": 0.257,
-        "humidity": 47,
-        "vapourPressureDeficit": 0.71,
+        "humidity": 32,
+        "vapourPressureDeficit": 0.97,
         "precipitationProbability": 0
       },
       "rainfall": {
         "today": 0,
         "last7Days": 0,
-        "last30Days": 4.136,
+        "last30Days": 1.167,
         "dailyData": [
-          {
-            "date": "2026-11-18",
-            "amount": 2.969
-          },
           {
             "date": "2026-11-19",
             "amount": 0.528
@@ -622,107 +618,111 @@
           {
             "date": "2026-12-17",
             "amount": 0
+          },
+          {
+            "date": "2026-12-18",
+            "amount": 0
           }
         ]
       },
       "gardenMetrics": {
         "today": {
-          "date": "2026-12-17",
-          "high": 64.1,
-          "low": 45.8,
+          "date": "2026-12-18",
+          "high": 68.3,
+          "low": 48,
           "precipitation": 0,
           "precipitationProbability": 0,
-          "uvIndex": 3.05,
-          "evapotranspiration": 0.072,
-          "windGust": 12.3
+          "uvIndex": 3.1,
+          "evapotranspiration": 0.111,
+          "windGust": 10.1
         },
         "upcoming": [
           {
-            "date": "2026-12-17",
-            "high": 64.1,
-            "low": 45.8,
-            "precipitation": 0,
-            "precipitationProbability": 0,
-            "uvIndex": 3.05,
-            "evapotranspiration": 0.072,
-            "windGust": 12.3
-          },
-          {
             "date": "2026-12-18",
-            "high": 67.4,
-            "low": 52.2,
+            "high": 68.3,
+            "low": 48,
             "precipitation": 0,
             "precipitationProbability": 0,
-            "uvIndex": 3.15,
-            "evapotranspiration": 0.11,
-            "windGust": 11
+            "uvIndex": 3.1,
+            "evapotranspiration": 0.111,
+            "windGust": 10.1
           },
           {
             "date": "2026-12-19",
-            "high": 69.4,
-            "low": 53.2,
+            "high": 71.1,
+            "low": 49.9,
             "precipitation": 0,
             "precipitationProbability": 0,
-            "uvIndex": 2.6,
-            "evapotranspiration": 0.081,
-            "windGust": 4.5
+            "uvIndex": 3.05,
+            "evapotranspiration": 0.091,
+            "windGust": 8.3
           },
           {
             "date": "2026-12-20",
-            "high": 58.6,
-            "low": 46.4,
-            "precipitation": 0.232,
-            "precipitationProbability": 85,
-            "uvIndex": 1.65,
-            "evapotranspiration": 0.034,
-            "windGust": 41.6
+            "high": 59,
+            "low": 45.4,
+            "precipitation": 0.205,
+            "precipitationProbability": 86,
+            "uvIndex": 1.9,
+            "evapotranspiration": 0.036,
+            "windGust": 38.9
           },
           {
             "date": "2026-12-21",
-            "high": 48.3,
-            "low": 40.4,
-            "precipitation": 0.173,
-            "precipitationProbability": 79,
-            "uvIndex": 2.95,
-            "evapotranspiration": 0.051,
-            "windGust": 30.2
+            "high": 48.1,
+            "low": 42,
+            "precipitation": 0.185,
+            "precipitationProbability": 77,
+            "uvIndex": 2.55,
+            "evapotranspiration": 0.047,
+            "windGust": 30
           },
           {
             "date": "2026-12-22",
-            "high": 50.9,
-            "low": 36.1,
+            "high": 51.1,
+            "low": 38.9,
             "precipitation": 0,
-            "precipitationProbability": 2,
+            "precipitationProbability": 9,
             "uvIndex": 3,
-            "evapotranspiration": 0.086,
-            "windGust": 28.2
+            "evapotranspiration": 0.069,
+            "windGust": 23
           },
           {
             "date": "2026-12-23",
-            "high": 52.1,
-            "low": 31.9,
+            "high": 49.7,
+            "low": 33.5,
             "precipitation": 0,
             "precipitationProbability": 1,
-            "uvIndex": 2.85,
+            "uvIndex": 2.65,
             "evapotranspiration": 0.061,
-            "windGust": 14.5
+            "windGust": 13.4
+          },
+          {
+            "date": "2026-12-24",
+            "high": 50.3,
+            "low": 37.8,
+            "precipitation": 0,
+            "precipitationProbability": 32,
+            "uvIndex": 1.55,
+            "evapotranspiration": 0.033,
+            "windGust": 7.6
           }
         ]
       },
       "forecast": [
         {
-          "name": "Tonight",
-          "startTime": "2026-12-17T22:00:00-08:00",
+          "name": "Overnight",
+          "startTime": "2026-12-18T05:00:00-08:00",
           "endTime": "2026-12-18T06:00:00-08:00",
           "temperature": 42,
           "temperatureUnit": "F",
           "conditions": "Clear",
-          "detailedForecast": "Clear. Low around 42, with temperatures rising to around 44 overnight. West northwest wind around 2 mph.",
+          "detailedForecast": "Clear. Low around 42, with temperatures rising to around 44 overnight. Wind around 0 mph.",
           "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
           "isDaytime": false,
           "precipitation": 0,
-          "wind": "2 mph",
-          "windDirection": "WNW"
+          "wind": "0 mph",
+          "windDirection": ""
         },
         {
           "name": "Friday",
@@ -734,7 +734,7 @@
           "detailedForecast": "Sunny. High near 69, with temperatures falling to around 60 in the afternoon. North northwest wind around 2 mph.",
           "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
           "isDaytime": true,
-          "precipitation": 1,
+          "precipitation": 0,
           "wind": "2 mph",
           "windDirection": "NNW"
         },
@@ -787,7 +787,7 @@
           "temperature": 60,
           "temperatureUnit": "F",
           "conditions": "Light Rain",
-          "detailedForecast": "Rain after 10am. Mostly cloudy, with a high near 60. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
+          "detailedForecast": "Patchy fog between 9am and 10am, then rain. Mostly cloudy, with a high near 60. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/day/rain,80/rain,90?size=medium",
           "isDaytime": true,
           "precipitation": 93,
@@ -815,7 +815,7 @@
           "temperature": 52,
           "temperatureUnit": "F",
           "conditions": "Showers And Thunderstorms",
-          "detailedForecast": "Showers and thunderstorms before 4pm, then a slight chance of rain. Partly sunny, with a high near 52.",
+          "detailedForecast": "Showers and thunderstorms before 4pm. Partly sunny, with a high near 52.",
           "icon": "https://api.weather.gov/icons/land/day/tsra_hi,80/tsra_hi,40?size=medium",
           "isDaytime": true,
           "precipitation": 82,
@@ -828,12 +828,12 @@
           "endTime": "2026-12-22T06:00:00-08:00",
           "temperature": 36,
           "temperatureUnit": "F",
-          "conditions": "Slight Chance Light Rain then Mostly Clear",
-          "detailedForecast": "A slight chance of rain before 10pm. Mostly clear, with a low around 36.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,20/few?size=medium",
+          "conditions": "Mostly Clear then Areas Of Frost",
+          "detailedForecast": "Areas of frost after 2am. Mostly clear, with a low around 36.",
+          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
           "isDaytime": false,
-          "precipitation": 15,
-          "wind": "8 mph",
+          "precipitation": 14,
+          "wind": "5 to 9 mph",
           "windDirection": "NNW"
         },
         {
@@ -842,11 +842,11 @@
           "endTime": "2026-12-22T18:00:00-08:00",
           "temperature": 52,
           "temperatureUnit": "F",
-          "conditions": "Sunny",
-          "detailedForecast": "Sunny, with a high near 52.",
+          "conditions": "Areas Of Frost then Sunny",
+          "detailedForecast": "Areas of frost before 8am. Sunny, with a high near 52.",
           "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
           "isDaytime": true,
-          "precipitation": 1,
+          "precipitation": 3,
           "wind": "6 mph",
           "windDirection": "NNW"
         },
@@ -856,12 +856,12 @@
           "endTime": "2026-12-23T06:00:00-08:00",
           "temperature": 34,
           "temperatureUnit": "F",
-          "conditions": "Clear",
-          "detailedForecast": "Clear, with a low around 34.",
+          "conditions": "Clear then Widespread Frost",
+          "detailedForecast": "Widespread frost after midnight. Clear, with a low around 34.",
           "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
           "isDaytime": false,
-          "precipitation": 0,
-          "wind": "5 mph",
+          "precipitation": 1,
+          "wind": "1 to 5 mph",
           "windDirection": "N"
         },
         {
@@ -870,27 +870,27 @@
           "endTime": "2026-12-23T18:00:00-08:00",
           "temperature": 54,
           "temperatureUnit": "F",
-          "conditions": "Sunny",
-          "detailedForecast": "Sunny, with a high near 54.",
+          "conditions": "Widespread Frost then Sunny",
+          "detailedForecast": "Widespread frost before 8am. Sunny, with a high near 54.",
           "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
           "isDaytime": true,
           "precipitation": 0,
-          "wind": "2 mph",
+          "wind": "1 mph",
           "windDirection": "NNE"
         },
         {
           "name": "Wednesday Night",
           "startTime": "2026-12-23T18:00:00-08:00",
           "endTime": "2026-12-24T06:00:00-08:00",
-          "temperature": 34,
+          "temperature": 35,
           "temperatureUnit": "F",
-          "conditions": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy, with a low around 34.",
+          "conditions": "Partly Cloudy then Areas Of Frost",
+          "detailedForecast": "Areas of frost after midnight. Partly cloudy, with a low around 35.",
           "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
           "isDaytime": false,
           "precipitation": 5,
-          "wind": "1 mph",
-          "windDirection": "NNE"
+          "wind": "0 mph",
+          "windDirection": ""
         },
         {
           "name": "Thursday",
@@ -899,11 +899,11 @@
           "temperature": 56,
           "temperatureUnit": "F",
           "conditions": "Chance Light Rain",
-          "detailedForecast": "A chance of rain after 10am. Mostly sunny, with a high near 56.",
+          "detailedForecast": "Areas of frost before 8am, then a chance of rain. Mostly sunny, with a high near 56.",
           "icon": "https://api.weather.gov/icons/land/day/rain,20/rain,30?size=medium",
           "isDaytime": true,
           "precipitation": 28,
-          "wind": "3 mph",
+          "wind": "2 mph",
           "windDirection": "SE"
         }
       ],
@@ -911,7 +911,7 @@
       "alerts": []
     },
     "watsonville": {
-      "updated": "2026-12-18T06:40:47.251Z",
+      "updated": "2026-12-18T13:57:49.909Z",
       "zone": "watsonville",
       "zoneName": "Watsonville",
       "location": {
@@ -919,31 +919,27 @@
         "longitude": -121.7569
       },
       "current": {
-        "temperature": 48,
+        "temperature": 41,
         "temperatureUnit": "F",
-        "apparentTemperature": 43,
+        "apparentTemperature": 35,
         "conditions": "Sunny",
         "detailedForecast": "Sunny. High near 68, with temperatures falling to around 62 in the afternoon. North wind around 3 mph.",
-        "wind": "4 mph",
-        "windSpeed": 4.3,
-        "windGust": 5.8,
-        "windDirection": "ESE",
+        "wind": "3 mph",
+        "windSpeed": 3.1,
+        "windGust": 4.5,
+        "windDirection": "NNW",
         "precipitation": 0,
-        "soilTemp": 48,
-        "soilMoisture": 0.271,
+        "soilTemp": 43,
+        "soilMoisture": 0.27,
         "humidity": 70,
-        "vapourPressureDeficit": 0.35,
+        "vapourPressureDeficit": 0.24,
         "precipitationProbability": 0
       },
       "rainfall": {
         "today": 0,
         "last7Days": 0,
-        "last30Days": 2.8110000000000004,
+        "last30Days": 0.9610000000000001,
         "dailyData": [
-          {
-            "date": "2026-11-18",
-            "amount": 1.85
-          },
           {
             "date": "2026-11-19",
             "amount": 0.461
@@ -1059,106 +1055,110 @@
           {
             "date": "2026-12-17",
             "amount": 0
+          },
+          {
+            "date": "2026-12-18",
+            "amount": 0
           }
         ]
       },
       "gardenMetrics": {
         "today": {
-          "date": "2026-12-17",
-          "high": 65.7,
-          "low": 37.5,
+          "date": "2026-12-18",
+          "high": 66.5,
+          "low": 40.6,
           "precipitation": 0,
           "precipitationProbability": 0,
-          "uvIndex": 3.05,
-          "evapotranspiration": 0.066,
-          "windGust": 13.4
+          "uvIndex": 3.1,
+          "evapotranspiration": 0.068,
+          "windGust": 9.4
         },
         "upcoming": [
           {
-            "date": "2026-12-17",
-            "high": 65.7,
-            "low": 37.5,
-            "precipitation": 0,
-            "precipitationProbability": 0,
-            "uvIndex": 3.05,
-            "evapotranspiration": 0.066,
-            "windGust": 13.4
-          },
-          {
             "date": "2026-12-18",
-            "high": 67.1,
-            "low": 42.2,
+            "high": 66.5,
+            "low": 40.6,
             "precipitation": 0,
             "precipitationProbability": 0,
             "uvIndex": 3.1,
-            "evapotranspiration": 0.067,
-            "windGust": 8.7
+            "evapotranspiration": 0.068,
+            "windGust": 9.4
           },
           {
             "date": "2026-12-19",
-            "high": 69.8,
-            "low": 43.6,
+            "high": 70.4,
+            "low": 43.2,
             "precipitation": 0,
             "precipitationProbability": 0,
-            "uvIndex": 2.65,
-            "evapotranspiration": 0.073,
-            "windGust": 5.8
+            "uvIndex": 3.1,
+            "evapotranspiration": 0.071,
+            "windGust": 8.1
           },
           {
             "date": "2026-12-20",
-            "high": 62.5,
-            "low": 49.1,
-            "precipitation": 0.197,
-            "precipitationProbability": 85,
-            "uvIndex": 3,
-            "evapotranspiration": 0.066,
-            "windGust": 42.5
+            "high": 62.8,
+            "low": 45.9,
+            "precipitation": 0.193,
+            "precipitationProbability": 88,
+            "uvIndex": 2.6,
+            "evapotranspiration": 0.061,
+            "windGust": 37.6
           },
           {
             "date": "2026-12-21",
-            "high": 51.8,
-            "low": 41,
-            "precipitation": 0.059,
-            "precipitationProbability": 64,
-            "uvIndex": 2.35,
-            "evapotranspiration": 0.056,
-            "windGust": 26.6
+            "high": 51.1,
+            "low": 40,
+            "precipitation": 0.094,
+            "precipitationProbability": 59,
+            "uvIndex": 2.4,
+            "evapotranspiration": 0.045,
+            "windGust": 21.9
           },
           {
             "date": "2026-12-22",
-            "high": 51.7,
-            "low": 37,
+            "high": 53.6,
+            "low": 35.5,
             "precipitation": 0,
-            "precipitationProbability": 1,
-            "uvIndex": 2.95,
-            "evapotranspiration": 0.077,
-            "windGust": 25.3
+            "precipitationProbability": 4,
+            "uvIndex": 3,
+            "evapotranspiration": 0.062,
+            "windGust": 18.3
           },
           {
             "date": "2026-12-23",
-            "high": 51.1,
-            "low": 30.7,
+            "high": 51.3,
+            "low": 34,
             "precipitation": 0,
             "precipitationProbability": 0,
-            "uvIndex": 2.9,
-            "evapotranspiration": 0.063,
-            "windGust": 10.7
+            "uvIndex": 2.7,
+            "evapotranspiration": 0.06,
+            "windGust": 11.4
+          },
+          {
+            "date": "2026-12-24",
+            "high": 54.4,
+            "low": 34.7,
+            "precipitation": 0,
+            "precipitationProbability": 24,
+            "uvIndex": 2.3,
+            "evapotranspiration": 0.053,
+            "windGust": 4
           }
         ]
       },
       "forecast": [
         {
-          "name": "Tonight",
-          "startTime": "2026-12-17T22:00:00-08:00",
+          "name": "Overnight",
+          "startTime": "2026-12-18T05:00:00-08:00",
           "endTime": "2026-12-18T06:00:00-08:00",
           "temperature": 42,
           "temperatureUnit": "F",
           "conditions": "Clear",
-          "detailedForecast": "Clear, with a low around 42. East northeast wind around 6 mph.",
+          "detailedForecast": "Clear, with a low around 42. East northeast wind around 3 mph.",
           "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
           "isDaytime": false,
           "precipitation": 0,
-          "wind": "6 mph",
+          "wind": "3 mph",
           "windDirection": "ENE"
         },
         {
@@ -1171,7 +1171,7 @@
           "detailedForecast": "Sunny. High near 68, with temperatures falling to around 62 in the afternoon. North wind around 3 mph.",
           "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
           "isDaytime": true,
-          "precipitation": 1,
+          "precipitation": 0,
           "wind": "3 mph",
           "windDirection": "N"
         },
@@ -1265,12 +1265,12 @@
           "endTime": "2026-12-22T06:00:00-08:00",
           "temperature": 33,
           "temperatureUnit": "F",
-          "conditions": "Mostly Clear",
-          "detailedForecast": "Mostly clear, with a low around 33.",
+          "conditions": "Mostly Clear then Areas Of Frost",
+          "detailedForecast": "Areas of frost after 2am. Mostly clear, with a low around 33.",
           "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
           "isDaytime": false,
-          "precipitation": 5,
-          "wind": "3 to 13 mph",
+          "precipitation": 8,
+          "wind": "3 to 14 mph",
           "windDirection": "NNW"
         },
         {
@@ -1279,8 +1279,8 @@
           "endTime": "2026-12-22T18:00:00-08:00",
           "temperature": 55,
           "temperatureUnit": "F",
-          "conditions": "Sunny",
-          "detailedForecast": "Sunny, with a high near 55.",
+          "conditions": "Areas Of Frost then Sunny",
+          "detailedForecast": "Areas of frost before 8am. Sunny, with a high near 55.",
           "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
           "isDaytime": true,
           "precipitation": 1,
@@ -1293,13 +1293,13 @@
           "endTime": "2026-12-23T06:00:00-08:00",
           "temperature": 31,
           "temperatureUnit": "F",
-          "conditions": "Clear",
-          "detailedForecast": "Clear, with a low around 31.",
-          "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
+          "conditions": "Mostly Clear then Widespread Frost",
+          "detailedForecast": "Widespread frost after midnight. Mostly clear, with a low around 31.",
+          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
           "isDaytime": false,
           "precipitation": 0,
           "wind": "3 to 8 mph",
-          "windDirection": "N"
+          "windDirection": "NNE"
         },
         {
           "name": "Wednesday",
@@ -1307,8 +1307,8 @@
           "endTime": "2026-12-23T18:00:00-08:00",
           "temperature": 56,
           "temperatureUnit": "F",
-          "conditions": "Sunny",
-          "detailedForecast": "Sunny, with a high near 56.",
+          "conditions": "Widespread Frost then Sunny",
+          "detailedForecast": "Widespread frost before 9am. Sunny, with a high near 56.",
           "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
           "isDaytime": true,
           "precipitation": 0,
@@ -1321,8 +1321,8 @@
           "endTime": "2026-12-24T06:00:00-08:00",
           "temperature": 33,
           "temperatureUnit": "F",
-          "conditions": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy, with a low around 33.",
+          "conditions": "Partly Cloudy then Widespread Frost",
+          "detailedForecast": "Widespread frost after 4am. Partly cloudy, with a low around 33.",
           "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
           "isDaytime": false,
           "precipitation": 2,
@@ -1335,11 +1335,11 @@
           "endTime": "2026-12-24T18:00:00-08:00",
           "temperature": 58,
           "temperatureUnit": "F",
-          "conditions": "Mostly Sunny then Slight Chance Light Rain",
-          "detailedForecast": "A slight chance of rain after 4pm. Mostly sunny, with a high near 58.",
+          "conditions": "Widespread Frost then Slight Chance Light Rain",
+          "detailedForecast": "Widespread frost before 9am, then a slight chance of rain. Mostly sunny, with a high near 58.",
           "icon": "https://api.weather.gov/icons/land/day/sct/rain,20?size=medium",
           "isDaytime": true,
-          "precipitation": 23,
+          "precipitation": 22,
           "wind": "5 mph",
           "windDirection": "ESE"
         }
