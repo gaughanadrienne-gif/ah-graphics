@@ -3264,6 +3264,12 @@ function ahIsFlockArticle(slug) {
       var c = document.getElementById('mlb2-' + ML_FORM_ID); if (!c) return;
       var f = c.querySelector('.row-form'), ok = c.querySelector('.row-success');
       if (f) f.style.display = 'none'; if (ok) ok.style.display = 'block';
+      if (!window.__AH_QA__ && c.dataset.ahSignupAccepted !== '1') {
+        c.dataset.ahSignupAccepted = '1';
+        window.dataLayer = window.dataLayer || [];
+        function logAccepted() { window.dataLayer.push(arguments); }
+        logAccepted('event','email_signup_accepted',{implementation_version:'2026-12-17.footer',form_id:'173377502828299397',page_path:location.pathname,measurement_scope:'accepted_request_not_confirmed_subscriber'});
+      }
     };
     if (!document.querySelector('script[src^="https://groot.mailerlite.com/js/w/webforms.min.js"]')) {
       var sc = document.createElement('script'); sc.src = ML_SCRIPT; sc.async = true; document.body.appendChild(sc);
