@@ -1,7 +1,7 @@
 {
   "version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at": "2026-12-18T22:50:58.002Z",
+  "updated_at": "2026-12-19T02:15:54.653Z",
   "sources": [
     {
       "name": "National Weather Service",
@@ -16,7 +16,7 @@
   ],
   "zones": {
     "santa-cruz": {
-      "updated": "2026-12-18T22:50:58.002Z",
+      "updated": "2026-12-19T02:15:54.653Z",
       "zone": "santa-cruz",
       "zoneName": "Santa Cruz",
       "location": {
@@ -24,20 +24,20 @@
         "longitude": -122.0308
       },
       "current": {
-        "temperature": 65,
+        "temperature": 57,
         "temperatureUnit": "F",
-        "apparentTemperature": 65,
+        "apparentTemperature": 54,
         "conditions": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 67, with temperatures falling to around 63 in the afternoon. Northwest wind around 3 mph.",
+        "detailedForecast": "Mostly sunny. High near 70, with temperatures falling to around 64 in the afternoon. North wind around 3 mph.",
         "wind": "3 mph",
-        "windSpeed": 3,
-        "windGust": 3.1,
-        "windDirection": "SSW",
+        "windSpeed": 3.1,
+        "windGust": 4.9,
+        "windDirection": "NNW",
         "precipitation": 0,
-        "soilTemp": 59,
-        "soilMoisture": 0.256,
-        "humidity": 62,
-        "vapourPressureDeficit": 0.7,
+        "soilTemp": 55,
+        "soilMoisture": 0.255,
+        "humidity": 60,
+        "vapourPressureDeficit": 0.58,
         "precipitationProbability": 0
       },
       "rainfall": {
@@ -170,102 +170,88 @@
       "gardenMetrics": {
         "today": {
           "date": "2026-12-18",
-          "high": 65.4,
+          "high": 66.9,
           "low": 44.8,
           "precipitation": 0,
           "precipitationProbability": 0,
           "uvIndex": 3.15,
-          "evapotranspiration": 0.078,
+          "evapotranspiration": 0.08,
           "windGust": 12.5
         },
         "upcoming": [
           {
             "date": "2026-12-18",
-            "high": 65.4,
+            "high": 66.9,
             "low": 44.8,
             "precipitation": 0,
             "precipitationProbability": 0,
             "uvIndex": 3.15,
-            "evapotranspiration": 0.078,
+            "evapotranspiration": 0.08,
             "windGust": 12.5
           },
           {
             "date": "2026-12-19",
-            "high": 69.8,
-            "low": 51.3,
+            "high": 67.7,
+            "low": 51.8,
             "precipitation": 0,
             "precipitationProbability": 0,
             "uvIndex": 3.15,
-            "evapotranspiration": 0.085,
-            "windGust": 9.4
+            "evapotranspiration": 0.09,
+            "windGust": 8.9
           },
           {
             "date": "2026-12-20",
-            "high": 61.1,
-            "low": 49,
-            "precipitation": 0.173,
+            "high": 60.3,
+            "low": 48.2,
+            "precipitation": 0.529,
             "precipitationProbability": 84,
-            "uvIndex": 2.3,
-            "evapotranspiration": 0.06,
-            "windGust": 39.8
+            "uvIndex": 2.55,
+            "evapotranspiration": 0.046,
+            "windGust": 38.7
           },
           {
             "date": "2026-12-21",
-            "high": 53.8,
-            "low": 48.6,
-            "precipitation": 0.098,
+            "high": 53.7,
+            "low": 47.8,
+            "precipitation": 0.118,
             "precipitationProbability": 78,
             "uvIndex": 3,
-            "evapotranspiration": 0.109,
-            "windGust": 31.8
+            "evapotranspiration": 0.102,
+            "windGust": 30.9
           },
           {
             "date": "2026-12-22",
-            "high": 55.3,
-            "low": 44.1,
+            "high": 55.6,
+            "low": 45,
             "precipitation": 0,
             "precipitationProbability": 4,
             "uvIndex": 3,
-            "evapotranspiration": 0.092,
-            "windGust": 25.3
+            "evapotranspiration": 0.089,
+            "windGust": 25.9
           },
           {
             "date": "2026-12-23",
-            "high": 51.4,
-            "low": 42.5,
+            "high": 53.5,
+            "low": 44.2,
             "precipitation": 0,
             "precipitationProbability": 1,
-            "uvIndex": 2.85,
-            "evapotranspiration": 0.074,
-            "windGust": 18.3
+            "uvIndex": 2.75,
+            "evapotranspiration": 0.064,
+            "windGust": 13.2
           },
           {
             "date": "2026-12-24",
-            "high": 54,
-            "low": 44.5,
-            "precipitation": 0.012,
+            "high": 54.5,
+            "low": 45.7,
+            "precipitation": 0,
             "precipitationProbability": 34,
-            "uvIndex": 2.6,
-            "evapotranspiration": 0.074,
-            "windGust": 5.4
+            "uvIndex": 2.7,
+            "evapotranspiration": 0.069,
+            "windGust": 4.5
           }
         ]
       },
       "forecast": [
-        {
-          "name": "This Afternoon",
-          "startTime": "2026-12-18T14:00:00-08:00",
-          "endTime": "2026-12-18T18:00:00-08:00",
-          "temperature": 67,
-          "temperatureUnit": "F",
-          "conditions": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny. High near 67, with temperatures falling to around 63 in the afternoon. Northwest wind around 3 mph.",
-          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-          "isDaytime": true,
-          "precipitation": 0,
-          "wind": "3 mph",
-          "windDirection": "NW"
-        },
         {
           "name": "Tonight",
           "startTime": "2026-12-18T18:00:00-08:00",
@@ -329,7 +315,7 @@
           "temperature": 39,
           "temperatureUnit": "F",
           "conditions": "Light Rain",
-          "detailedForecast": "Rain. Mostly cloudy, with a low around 39. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
+          "detailedForecast": "Rain. Mostly cloudy, with a low around 39. West northwest wind 9 to 21 mph, with gusts as high as 37 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/night/rain,100/rain,80?size=medium",
           "isDaytime": false,
           "precipitation": 95,
@@ -343,7 +329,7 @@
           "temperature": 55,
           "temperatureUnit": "F",
           "conditions": "Light Rain",
-          "detailedForecast": "Rain before 4pm, then a slight chance of rain showers. Partly sunny, with a high near 55.",
+          "detailedForecast": "Rain before 4pm, then a slight chance of rain showers. Partly sunny, with a high near 55. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/day/rain,80/rain,40?size=medium",
           "isDaytime": true,
           "precipitation": 83,
@@ -447,6 +433,20 @@
           "precipitation": 40,
           "wind": "1 to 5 mph",
           "windDirection": "S"
+        },
+        {
+          "name": "Christmas Day",
+          "startTime": "2026-12-25T06:00:00-08:00",
+          "endTime": "2026-12-25T18:00:00-08:00",
+          "temperature": 61,
+          "temperatureUnit": "F",
+          "conditions": "Chance Rain Showers then Chance Light Rain",
+          "detailedForecast": "A chance of rain showers before 4pm, then a chance of rain between 4pm and 5pm. Partly sunny, with a high near 61.",
+          "icon": "https://api.weather.gov/icons/land/day/rain_showers,40/rain,30?size=medium",
+          "isDaytime": true,
+          "precipitation": 40,
+          "wind": "2 to 6 mph",
+          "windDirection": "S"
         }
       ],
       "hasActiveAlerts": true,
@@ -474,7 +474,7 @@
       ]
     },
     "slv": {
-      "updated": "2026-12-18T22:50:58.002Z",
+      "updated": "2026-12-19T02:15:54.653Z",
       "zone": "slv",
       "zoneName": "San Lorenzo Valley",
       "location": {
@@ -482,20 +482,20 @@
         "longitude": -122.1222
       },
       "current": {
-        "temperature": 68,
+        "temperature": 59,
         "temperatureUnit": "F",
-        "apparentTemperature": 64,
+        "apparentTemperature": 52,
         "conditions": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 69, with temperatures falling to around 60 in the afternoon. Northwest wind around 2 mph.",
-        "wind": "4 mph",
-        "windSpeed": 4.4,
-        "windGust": 7.2,
-        "windDirection": "NW",
+        "detailedForecast": "Mostly sunny. High near 72, with temperatures falling to around 61 in the afternoon. North northeast wind around 1 mph.",
+        "wind": "6 mph",
+        "windSpeed": 5.9,
+        "windGust": 5.8,
+        "windDirection": "W",
         "precipitation": 0,
-        "soilTemp": 57,
-        "soilMoisture": 0.256,
-        "humidity": 37,
-        "vapourPressureDeficit": 1.5,
+        "soilTemp": 54,
+        "soilMoisture": 0.255,
+        "humidity": 27,
+        "vapourPressureDeficit": 1.2,
         "precipitationProbability": 0
       },
       "rainfall": {
@@ -628,102 +628,88 @@
       "gardenMetrics": {
         "today": {
           "date": "2026-12-18",
-          "high": 68.1,
+          "high": 68.9,
           "low": 48,
           "precipitation": 0,
           "precipitationProbability": 0,
-          "uvIndex": 3.1,
-          "evapotranspiration": 0.113,
-          "windGust": 9.2
+          "uvIndex": 3.15,
+          "evapotranspiration": 0.109,
+          "windGust": 8.3
         },
         "upcoming": [
           {
             "date": "2026-12-18",
-            "high": 68.1,
+            "high": 68.9,
             "low": 48,
             "precipitation": 0,
             "precipitationProbability": 0,
-            "uvIndex": 3.1,
-            "evapotranspiration": 0.113,
-            "windGust": 9.2
+            "uvIndex": 3.15,
+            "evapotranspiration": 0.109,
+            "windGust": 8.3
           },
           {
             "date": "2026-12-19",
-            "high": 71.3,
-            "low": 50.9,
+            "high": 70.7,
+            "low": 53.4,
             "precipitation": 0,
             "precipitationProbability": 0,
-            "uvIndex": 3.1,
-            "evapotranspiration": 0.09,
-            "windGust": 9.4
+            "uvIndex": 3.15,
+            "evapotranspiration": 0.095,
+            "windGust": 8.9
           },
           {
             "date": "2026-12-20",
-            "high": 59.1,
-            "low": 46.5,
-            "precipitation": 0.189,
+            "high": 57.9,
+            "low": 45.4,
+            "precipitation": 0.324,
             "precipitationProbability": 87,
-            "uvIndex": 1.6,
-            "evapotranspiration": 0.036,
-            "windGust": 40.7
+            "uvIndex": 1.45,
+            "evapotranspiration": 0.039,
+            "windGust": 38.5
           },
           {
             "date": "2026-12-21",
-            "high": 49.3,
-            "low": 42.9,
-            "precipitation": 0.138,
+            "high": 50,
+            "low": 42.6,
+            "precipitation": 0.205,
             "precipitationProbability": 78,
-            "uvIndex": 2.95,
-            "evapotranspiration": 0.066,
-            "windGust": 27.3
+            "uvIndex": 2.9,
+            "evapotranspiration": 0.062,
+            "windGust": 26.8
           },
           {
             "date": "2026-12-22",
             "high": 52.3,
-            "low": 36.8,
+            "low": 38.1,
             "precipitation": 0,
             "precipitationProbability": 5,
             "uvIndex": 3,
-            "evapotranspiration": 0.064,
-            "windGust": 21.9
+            "evapotranspiration": 0.063,
+            "windGust": 24.2
           },
           {
             "date": "2026-12-23",
-            "high": 51.5,
-            "low": 34.5,
+            "high": 54,
+            "low": 37.8,
             "precipitation": 0,
             "precipitationProbability": 0,
-            "uvIndex": 2.8,
-            "evapotranspiration": 0.058,
-            "windGust": 11.2
+            "uvIndex": 2.7,
+            "evapotranspiration": 0.056,
+            "windGust": 7.2
           },
           {
             "date": "2026-12-24",
-            "high": 55.5,
-            "low": 37.9,
-            "precipitation": 0.008,
+            "high": 57.1,
+            "low": 39,
+            "precipitation": 0,
             "precipitationProbability": 34,
-            "uvIndex": 2.5,
-            "evapotranspiration": 0.05,
-            "windGust": 4
+            "uvIndex": 2.7,
+            "evapotranspiration": 0.054,
+            "windGust": 3.1
           }
         ]
       },
       "forecast": [
-        {
-          "name": "This Afternoon",
-          "startTime": "2026-12-18T14:00:00-08:00",
-          "endTime": "2026-12-18T18:00:00-08:00",
-          "temperature": 69,
-          "temperatureUnit": "F",
-          "conditions": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny. High near 69, with temperatures falling to around 60 in the afternoon. Northwest wind around 2 mph.",
-          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-          "isDaytime": true,
-          "precipitation": 0,
-          "wind": "2 mph",
-          "windDirection": "NW"
-        },
         {
           "name": "Tonight",
           "startTime": "2026-12-18T18:00:00-08:00",
@@ -787,7 +773,7 @@
           "temperature": 39,
           "temperatureUnit": "F",
           "conditions": "Light Rain",
-          "detailedForecast": "Rain. Cloudy, with a low around 39. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+          "detailedForecast": "Rain. Cloudy, with a low around 39. West wind 5 to 14 mph, with gusts as high as 31 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/night/rain,100/rain,80?size=medium",
           "isDaytime": false,
           "precipitation": 97,
@@ -801,7 +787,7 @@
           "temperature": 52,
           "temperatureUnit": "F",
           "conditions": "Light Rain",
-          "detailedForecast": "Rain before 4pm, then a slight chance of rain showers. Partly sunny, with a high near 52.",
+          "detailedForecast": "Rain before 4pm, then a slight chance of rain showers. Partly sunny, with a high near 52. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/day/rain,80/rain,30?size=medium",
           "isDaytime": true,
           "precipitation": 83,
@@ -905,13 +891,27 @@
           "precipitation": 39,
           "wind": "0 to 5 mph",
           "windDirection": "S"
+        },
+        {
+          "name": "Christmas Day",
+          "startTime": "2026-12-25T06:00:00-08:00",
+          "endTime": "2026-12-25T18:00:00-08:00",
+          "temperature": 59,
+          "temperatureUnit": "F",
+          "conditions": "Chance Rain Showers then Chance Light Rain",
+          "detailedForecast": "A chance of rain showers before 4pm, then a chance of rain between 4pm and 5pm. Partly sunny, with a high near 59.",
+          "icon": "https://api.weather.gov/icons/land/day/rain_showers,40/rain,30?size=medium",
+          "isDaytime": true,
+          "precipitation": 39,
+          "wind": "3 mph",
+          "windDirection": "SSW"
         }
       ],
       "hasActiveAlerts": false,
       "alerts": []
     },
     "watsonville": {
-      "updated": "2026-12-18T22:50:58.002Z",
+      "updated": "2026-12-19T02:15:54.653Z",
       "zone": "watsonville",
       "zoneName": "Watsonville",
       "location": {
@@ -919,20 +919,20 @@
         "longitude": -121.7569
       },
       "current": {
-        "temperature": 64,
+        "temperature": 54,
         "temperatureUnit": "F",
-        "apparentTemperature": 61,
+        "apparentTemperature": 53,
         "conditions": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 68, with temperatures falling to around 62 in the afternoon. Northwest wind around 2 mph.",
-        "wind": "6 mph",
-        "windSpeed": 5.5,
-        "windGust": 6,
-        "windDirection": "W",
+        "detailedForecast": "Mostly sunny. High near 70, with temperatures falling to around 63 in the afternoon. North northeast wind 2 to 6 mph.",
+        "wind": "1 mph",
+        "windSpeed": 1.1,
+        "windGust": 1.1,
+        "windDirection": "E",
         "precipitation": 0,
-        "soilTemp": 58,
+        "soilTemp": 54,
         "soilMoisture": 0.269,
-        "humidity": 53,
-        "vapourPressureDeficit": 1.18,
+        "humidity": 70,
+        "vapourPressureDeficit": 0.44,
         "precipitationProbability": 0
       },
       "rainfall": {
@@ -1065,102 +1065,88 @@
       "gardenMetrics": {
         "today": {
           "date": "2026-12-18",
-          "high": 66.3,
+          "high": 67.2,
           "low": 38.7,
           "precipitation": 0,
           "precipitationProbability": 0,
           "uvIndex": 3.15,
-          "evapotranspiration": 0.069,
+          "evapotranspiration": 0.073,
           "windGust": 14.3
         },
         "upcoming": [
           {
             "date": "2026-12-18",
-            "high": 66.3,
+            "high": 67.2,
             "low": 38.7,
             "precipitation": 0,
             "precipitationProbability": 0,
             "uvIndex": 3.15,
-            "evapotranspiration": 0.069,
+            "evapotranspiration": 0.073,
             "windGust": 14.3
           },
           {
             "date": "2026-12-19",
-            "high": 71.2,
-            "low": 43.6,
+            "high": 71.9,
+            "low": 43.5,
             "precipitation": 0,
             "precipitationProbability": 0,
             "uvIndex": 3.15,
-            "evapotranspiration": 0.072,
-            "windGust": 10.5
+            "evapotranspiration": 0.069,
+            "windGust": 9.2
           },
           {
             "date": "2026-12-20",
-            "high": 63,
-            "low": 44.4,
-            "precipitation": 0.146,
+            "high": 59.6,
+            "low": 43.4,
+            "precipitation": 0.138,
             "precipitationProbability": 87,
-            "uvIndex": 2.7,
-            "evapotranspiration": 0.057,
-            "windGust": 39.6
+            "uvIndex": 2.5,
+            "evapotranspiration": 0.038,
+            "windGust": 35.6
           },
           {
             "date": "2026-12-21",
-            "high": 52.9,
-            "low": 40.5,
-            "precipitation": 0.098,
+            "high": 52.3,
+            "low": 40.8,
+            "precipitation": 0.15,
             "precipitationProbability": 60,
             "uvIndex": 2.95,
-            "evapotranspiration": 0.068,
-            "windGust": 26.2
+            "evapotranspiration": 0.062,
+            "windGust": 21.3
           },
           {
             "date": "2026-12-22",
-            "high": 54.6,
-            "low": 35.7,
+            "high": 54.5,
+            "low": 37.3,
             "precipitation": 0,
             "precipitationProbability": 2,
             "uvIndex": 3,
             "evapotranspiration": 0.062,
-            "windGust": 14.1
+            "windGust": 12.5
           },
           {
             "date": "2026-12-23",
-            "high": 52.2,
-            "low": 33.9,
+            "high": 53.2,
+            "low": 36.4,
             "precipitation": 0,
             "precipitationProbability": 0,
-            "uvIndex": 2.85,
-            "evapotranspiration": 0.061,
-            "windGust": 10.5
+            "uvIndex": 2.8,
+            "evapotranspiration": 0.057,
+            "windGust": 7.8
           },
           {
             "date": "2026-12-24",
-            "high": 53.6,
-            "low": 35.9,
-            "precipitation": 0.004,
+            "high": 55.1,
+            "low": 37.5,
+            "precipitation": 0,
             "precipitationProbability": 25,
-            "uvIndex": 2.5,
-            "evapotranspiration": 0.057,
-            "windGust": 4.5
+            "uvIndex": 2.65,
+            "evapotranspiration": 0.055,
+            "windGust": 3.8
           }
         ]
       },
       "forecast": [
-        {
-          "name": "This Afternoon",
-          "startTime": "2026-12-18T14:00:00-08:00",
-          "endTime": "2026-12-18T18:00:00-08:00",
-          "temperature": 68,
-          "temperatureUnit": "F",
-          "conditions": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny. High near 68, with temperatures falling to around 62 in the afternoon. Northwest wind around 2 mph.",
-          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-          "isDaytime": true,
-          "precipitation": 0,
-          "wind": "2 mph",
-          "windDirection": "NW"
-        },
         {
           "name": "Tonight",
           "startTime": "2026-12-18T18:00:00-08:00",
@@ -1224,7 +1210,7 @@
           "temperature": 40,
           "temperatureUnit": "F",
           "conditions": "Light Rain",
-          "detailedForecast": "Rain. Mostly cloudy, with a low around 40. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
+          "detailedForecast": "Rain. Mostly cloudy, with a low around 40. West wind 5 to 21 mph, with gusts as high as 38 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/night/rain,90/rain,70?size=medium",
           "isDaytime": false,
           "precipitation": 91,
@@ -1238,7 +1224,7 @@
           "temperature": 54,
           "temperatureUnit": "F",
           "conditions": "Light Rain Likely",
-          "detailedForecast": "Rain likely before 4pm. Mostly sunny, with a high near 54.",
+          "detailedForecast": "Rain likely before 4pm. Mostly sunny, with a high near 54. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/day/rain,70/rain,30?size=medium",
           "isDaytime": true,
           "precipitation": 65,
@@ -1342,6 +1328,20 @@
           "precipitation": 34,
           "wind": "1 to 7 mph",
           "windDirection": "SE"
+        },
+        {
+          "name": "Christmas Day",
+          "startTime": "2026-12-25T06:00:00-08:00",
+          "endTime": "2026-12-25T18:00:00-08:00",
+          "temperature": 60,
+          "temperatureUnit": "F",
+          "conditions": "Chance Rain Showers then Slight Chance Light Rain",
+          "detailedForecast": "A chance of rain showers before 4pm, then a slight chance of rain between 4pm and 5pm. Partly sunny, with a high near 60.",
+          "icon": "https://api.weather.gov/icons/land/day/rain_showers,30/rain,30?size=medium",
+          "isDaytime": true,
+          "precipitation": 34,
+          "wind": "5 mph",
+          "windDirection": "SSE"
         }
       ],
       "hasActiveAlerts": true,
