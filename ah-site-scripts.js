@@ -3234,12 +3234,18 @@ function ahIsFlockArticle(slug) {
     var left = document.createElement('div'); left.className = 'ah-fb-left';
     var links = [];
     if (sq) {
-      var seen = {};
+      var seen = {}, legal = {};
       [].forEach.call(sq.querySelectorAll('.collectionlink-title a, .sqs-html-content a'), function (a) {
         var href = a.getAttribute('href') || ''; var label = (a.textContent || '').trim();
         if (!href || !label || seen[href]) return; seen[href] = 1;
+        if (a.origin === location.origin) legal[a.pathname.replace(/\/$/, '')] = true;
         links.push('<a href="' + href + '">' + label + '</a>');
       });
+      // The native policy block may receive its extra links after this copy is visible.
+      if (links.length) {
+        if (!legal['/refund-policy']) links.push('<a href="/refund-policy">Refund Policy</a>');
+        if (!legal['/disclosure']) links.push('<a href="/disclosure">Disclosure</a>');
+      }
     }
     if (!links.length) {
       links = ['<a href="/privacy-policy">Privacy Policy</a>', '<a href="/refund-policy">Refund Policy</a>',
