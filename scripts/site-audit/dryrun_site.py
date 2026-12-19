@@ -2,7 +2,8 @@ import json, os, re, sys
 from playwright.sync_api import sync_playwright
 OUT = r"./audit2"
 os.makedirs(OUT, exist_ok=True)
-src = open(r"C:\Users\Adrie\OneDrive\Ambitious Harvest Co\Website\ah-graphics\ah-site-scripts.js", encoding="utf-8").read()
+from pathlib import Path
+src = (Path(__file__).resolve().parents[2] / 'ah-site-scripts.js').read_text(encoding='utf-8')
 i = src.find("// === SITE FLOW PASS")
 block = src[i:]
 # also the CSS planned for the Custom CSS panel
