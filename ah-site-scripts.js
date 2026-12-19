@@ -1492,6 +1492,23 @@ document.addEventListener("DOMContentLoaded", function() {
   (document.head || document.documentElement).appendChild(s);
 })();
 
+// === SERVICE EMAIL CONTRAST ===
+(function () {
+  var path = location.pathname.replace(/\/$/, '');
+  var refund = path === '/refund-policy';
+  if ((!refund && path !== '/store/p/virtual-garden-design') || document.getElementById('ah-service-email')) return;
+  var link = refund
+    ? '#page .bright .sqs-html-content a[href="mailto:hello@ambitiousharvest.com?"]'
+    : '#page .light-bold .product-description a[href="mailto:hello@ambitiousharvest.com"]';
+  var st = document.createElement('style');
+  st.id = 'ah-service-email';
+  st.textContent = link + '{color:' + (refund ? '#f8f9f0' : '#1a3b2a') + '!important;text-decoration-color:currentColor!important}'
+    + link + ':hover{text-decoration-thickness:2px!important}'
+    + link + ':focus-visible{outline:2px solid currentColor!important;outline-offset:2px!important}'
+    + '@media (forced-colors:active){' + link + '{color:LinkText!important;text-decoration-color:LinkText!important;outline-color:LinkText!important}}';
+  (document.head || document.documentElement).appendChild(st);
+})();
+
 // === GARDEN REVIEW PAGE: FAQ card contrast fix (2026-07-02) ===
 // The pasted code block predates the .ah-gr-faq card style; the page section bg is
 // dark green so the FAQ text was green-on-green. Injecting the card rule here.
