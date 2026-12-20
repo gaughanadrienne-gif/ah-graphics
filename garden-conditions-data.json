@@ -1,7 +1,7 @@
 {
   "version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at": "2026-12-19T22:14:14.286Z",
+  "updated_at": "2026-12-20T01:02:52.664Z",
   "sources": [
     {
       "name": "National Weather Service",
@@ -16,7 +16,7 @@
   ],
   "zones": {
     "santa-cruz": {
-      "updated": "2026-12-19T22:14:14.286Z",
+      "updated": "2026-12-20T01:02:52.664Z",
       "zone": "santa-cruz",
       "zoneName": "Santa Cruz",
       "location": {
@@ -24,20 +24,20 @@
         "longitude": -122.0308
       },
       "current": {
-        "temperature": 68,
+        "temperature": 61,
         "temperatureUnit": "F",
-        "apparentTemperature": 68,
-        "conditions": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 70, with temperatures falling to around 64 in the afternoon. West northwest wind around 2 mph.",
-        "wind": "4 mph",
-        "windSpeed": 3.9,
-        "windGust": 4.7,
-        "windDirection": "WSW",
+        "apparentTemperature": 60,
+        "conditions": "Partly Sunny",
+        "detailedForecast": "Partly sunny. High near 70, with temperatures falling to around 64 in the afternoon. North northwest wind around 1 mph.",
+        "wind": "3 mph",
+        "windSpeed": 2.9,
+        "windGust": 2.9,
+        "windDirection": "NNE",
         "precipitation": 0,
-        "soilTemp": 60,
+        "soilTemp": 59,
         "soilMoisture": 0.253,
-        "humidity": 58,
-        "vapourPressureDeficit": 1,
+        "humidity": 67,
+        "vapourPressureDeficit": 0.6,
         "precipitationProbability": 0
       },
       "rainfall": {
@@ -175,8 +175,8 @@
           "precipitation": 0,
           "precipitationProbability": 0,
           "uvIndex": 3.1,
-          "evapotranspiration": 0.078,
-          "windGust": 11.4
+          "evapotranspiration": 0.075,
+          "windGust": 11
         },
         "upcoming": [
           {
@@ -186,28 +186,28 @@
             "precipitation": 0,
             "precipitationProbability": 0,
             "uvIndex": 3.1,
-            "evapotranspiration": 0.078,
-            "windGust": 11.4
+            "evapotranspiration": 0.075,
+            "windGust": 11
           },
           {
             "date": "2026-12-20",
             "high": 58.9,
             "low": 45.1,
-            "precipitation": 0.169,
-            "precipitationProbability": 92,
-            "uvIndex": 2.3,
+            "precipitation": 0.182,
+            "precipitationProbability": 91,
+            "uvIndex": 2.35,
             "evapotranspiration": 0.029,
             "windGust": 42.1
           },
           {
             "date": "2026-12-21",
-            "high": 52.5,
+            "high": 53.4,
             "low": 40.7,
-            "precipitation": 0.578,
+            "precipitation": 0.529,
             "precipitationProbability": 93,
-            "uvIndex": 3,
-            "evapotranspiration": 0.08,
-            "windGust": 32.4
+            "uvIndex": 3.05,
+            "evapotranspiration": 0.088,
+            "windGust": 29.5
           },
           {
             "date": "2026-12-22",
@@ -217,54 +217,54 @@
             "precipitationProbability": 1,
             "uvIndex": 3.05,
             "evapotranspiration": 0.084,
-            "windGust": 21.3
+            "windGust": 19.2
           },
           {
             "date": "2026-12-23",
-            "high": 54.1,
-            "low": 45.9,
+            "high": 54.9,
+            "low": 45.8,
             "precipitation": 0,
             "precipitationProbability": 1,
-            "uvIndex": 2.9,
-            "evapotranspiration": 0.058,
-            "windGust": 4.3
+            "uvIndex": 2.95,
+            "evapotranspiration": 0.06,
+            "windGust": 5.1
           },
           {
             "date": "2026-12-24",
             "high": 56.3,
-            "low": 47.8,
-            "precipitation": 0.504,
+            "low": 48.7,
+            "precipitation": 0.567,
             "precipitationProbability": 58,
-            "uvIndex": 1.55,
-            "evapotranspiration": 0.052,
-            "windGust": 23.3
+            "uvIndex": 1.2,
+            "evapotranspiration": 0.049,
+            "windGust": 27.3
           },
           {
             "date": "2026-12-25",
-            "high": 59.3,
-            "low": 51.7,
-            "precipitation": 3.732,
+            "high": 58.4,
+            "low": 52.9,
+            "precipitation": 2.429,
             "precipitationProbability": 61,
-            "uvIndex": 0.15,
-            "evapotranspiration": 0.017,
-            "windGust": 27.5
+            "uvIndex": 1.1,
+            "evapotranspiration": 0.027,
+            "windGust": 29.3
           }
         ]
       },
       "forecast": [
         {
           "name": "This Afternoon",
-          "startTime": "2026-12-19T14:00:00-08:00",
+          "startTime": "2026-12-19T17:00:00-08:00",
           "endTime": "2026-12-19T18:00:00-08:00",
           "temperature": 70,
           "temperatureUnit": "F",
-          "conditions": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny. High near 70, with temperatures falling to around 64 in the afternoon. West northwest wind around 2 mph.",
-          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
+          "conditions": "Partly Sunny",
+          "detailedForecast": "Partly sunny. High near 70, with temperatures falling to around 64 in the afternoon. North northwest wind around 1 mph.",
+          "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
           "isDaytime": true,
           "precipitation": 0,
-          "wind": "2 mph",
-          "windDirection": "WNW"
+          "wind": "1 mph",
+          "windDirection": "NNW"
         },
         {
           "name": "Tonight",
@@ -474,7 +474,7 @@
       ]
     },
     "slv": {
-      "updated": "2026-12-19T22:14:14.286Z",
+      "updated": "2026-12-20T01:02:52.664Z",
       "zone": "slv",
       "zoneName": "San Lorenzo Valley",
       "location": {
@@ -482,20 +482,20 @@
         "longitude": -122.1222
       },
       "current": {
-        "temperature": 71,
+        "temperature": 63,
         "temperatureUnit": "F",
-        "apparentTemperature": 70,
+        "apparentTemperature": 60,
         "conditions": "Mostly Sunny",
         "detailedForecast": "Mostly sunny. High near 72, with temperatures falling to around 60 in the afternoon. North wind around 1 mph.",
-        "wind": "1 mph",
-        "windSpeed": 0.8,
-        "windGust": 2.5,
-        "windDirection": "SE",
+        "wind": "4 mph",
+        "windSpeed": 4.1,
+        "windGust": 4,
+        "windDirection": "S",
         "precipitation": 0,
         "soilTemp": 58,
         "soilMoisture": 0.253,
-        "humidity": 42,
-        "vapourPressureDeficit": 1.5,
+        "humidity": 57,
+        "vapourPressureDeficit": 0.84,
         "precipitationProbability": 0
       },
       "rainfall": {
@@ -628,84 +628,84 @@
       "gardenMetrics": {
         "today": {
           "date": "2026-12-19",
-          "high": 70.9,
+          "high": 71.8,
           "low": 52.1,
           "precipitation": 0,
           "precipitationProbability": 0,
           "uvIndex": 3.05,
-          "evapotranspiration": 0.091,
+          "evapotranspiration": 0.092,
           "windGust": 8.9
         },
         "upcoming": [
           {
             "date": "2026-12-19",
-            "high": 70.9,
+            "high": 71.8,
             "low": 52.1,
             "precipitation": 0,
             "precipitationProbability": 0,
             "uvIndex": 3.05,
-            "evapotranspiration": 0.091,
+            "evapotranspiration": 0.092,
             "windGust": 8.9
           },
           {
             "date": "2026-12-20",
             "high": 57.3,
             "low": 43.2,
-            "precipitation": 1.949,
-            "precipitationProbability": 93,
-            "uvIndex": 2.15,
-            "evapotranspiration": 0.039,
+            "precipitation": 1.933,
+            "precipitationProbability": 90,
+            "uvIndex": 1.55,
+            "evapotranspiration": 0.04,
             "windGust": 39.4
           },
           {
             "date": "2026-12-21",
-            "high": 48.4,
-            "low": 39.4,
-            "precipitation": 0.419,
+            "high": 49.6,
+            "low": 39.1,
+            "precipitation": 0.339,
             "precipitationProbability": 95,
             "uvIndex": 3,
-            "evapotranspiration": 0.051,
-            "windGust": 29.3
+            "evapotranspiration": 0.06,
+            "windGust": 27.5
           },
           {
             "date": "2026-12-22",
             "high": 52.8,
-            "low": 38.3,
+            "low": 38.9,
             "precipitation": 0,
             "precipitationProbability": 1,
             "uvIndex": 3,
             "evapotranspiration": 0.06,
-            "windGust": 21.5
+            "windGust": 19.2
           },
           {
             "date": "2026-12-23",
-            "high": 55.8,
-            "low": 39.7,
+            "high": 55.9,
+            "low": 39.9,
             "precipitation": 0,
             "precipitationProbability": 2,
-            "uvIndex": 2.9,
-            "evapotranspiration": 0.05,
-            "windGust": 3.4
+            "uvIndex": 2.85,
+            "evapotranspiration": 0.049,
+            "windGust": 3.8
           },
           {
             "date": "2026-12-24",
-            "high": 52.5,
-            "low": 41.2,
-            "precipitation": 0.874,
+            "high": 52.9,
+            "low": 42.4,
+            "precipitation": 0.63,
             "precipitationProbability": 61,
-            "uvIndex": 1.35,
-            "evapotranspiration": 0.023,
-            "windGust": 23.9
+            "uvIndex": 1.5,
+            "evapotranspiration": 0.028,
+            "windGust": 25.7
           },
           {
             "date": "2026-12-25",
-            "high": 56.4,
-            "low": 50.3,
-            "precipitation": 3.26,
+            "high": 55.1,
+            "low": 48.6,
+            "precipitation": 2.083,
             "precipitationProbability": 61,
-            "uvIndex": 0.15,
-            "evapotranspiration": 0.006,
-            "windGust": 25.9
+            "uvIndex": 1.35,
+            "evapotranspiration": 0.02,
+            "windGust": 27.7
           }
         ]
       },
@@ -911,7 +911,7 @@
       "alerts": []
     },
     "watsonville": {
-      "updated": "2026-12-19T22:14:14.286Z",
+      "updated": "2026-12-20T01:02:52.664Z",
       "zone": "watsonville",
       "zoneName": "Watsonville",
       "location": {
@@ -919,20 +919,20 @@
         "longitude": -121.7569
       },
       "current": {
-        "temperature": 72,
+        "temperature": 60,
         "temperatureUnit": "F",
-        "apparentTemperature": 70,
+        "apparentTemperature": 59,
         "conditions": "Mostly Sunny",
         "detailedForecast": "Mostly sunny. High near 70, with temperatures falling to around 62 in the afternoon. North northeast wind around 3 mph.",
-        "wind": "1 mph",
-        "windSpeed": 1.4,
-        "windGust": 2.2,
-        "windDirection": "N",
+        "wind": "3 mph",
+        "windSpeed": 2.9,
+        "windGust": 4.7,
+        "windDirection": "W",
         "precipitation": 0,
-        "soilTemp": 60,
-        "soilMoisture": 0.266,
-        "humidity": 34,
-        "vapourPressureDeficit": 1.78,
+        "soilTemp": 58,
+        "soilMoisture": 0.265,
+        "humidity": 72,
+        "vapourPressureDeficit": 0.49,
         "precipitationProbability": 0
       },
       "rainfall": {
@@ -1065,84 +1065,84 @@
       "gardenMetrics": {
         "today": {
           "date": "2026-12-19",
-          "high": 72.2,
+          "high": 71.9,
           "low": 41.9,
           "precipitation": 0,
           "precipitationProbability": 0,
-          "uvIndex": 3,
-          "evapotranspiration": 0.08,
+          "uvIndex": 3.1,
+          "evapotranspiration": 0.078,
           "windGust": 16.1
         },
         "upcoming": [
           {
             "date": "2026-12-19",
-            "high": 72.2,
+            "high": 71.9,
             "low": 41.9,
             "precipitation": 0,
             "precipitationProbability": 0,
-            "uvIndex": 3,
-            "evapotranspiration": 0.08,
+            "uvIndex": 3.1,
+            "evapotranspiration": 0.078,
             "windGust": 16.1
           },
           {
             "date": "2026-12-20",
             "high": 61,
-            "low": 43.4,
+            "low": 43.2,
             "precipitation": 1.236,
-            "precipitationProbability": 92,
-            "uvIndex": 2.45,
+            "precipitationProbability": 93,
+            "uvIndex": 2.1,
             "evapotranspiration": 0.026,
             "windGust": 35.6
           },
           {
             "date": "2026-12-21",
-            "high": 51.7,
-            "low": 39.4,
-            "precipitation": 0.121,
+            "high": 52.8,
+            "low": 41.1,
+            "precipitation": 0.087,
             "precipitationProbability": 89,
-            "uvIndex": 2.9,
-            "evapotranspiration": 0.046,
+            "uvIndex": 3,
+            "evapotranspiration": 0.063,
             "windGust": 28
           },
           {
             "date": "2026-12-22",
-            "high": 54.9,
-            "low": 36.3,
+            "high": 55.3,
+            "low": 37.1,
             "precipitation": 0,
             "precipitationProbability": 0,
             "uvIndex": 3.05,
-            "evapotranspiration": 0.062,
-            "windGust": 11.9
+            "evapotranspiration": 0.064,
+            "windGust": 13.2
           },
           {
             "date": "2026-12-23",
-            "high": 55.2,
-            "low": 38.3,
+            "high": 55.5,
+            "low": 38.5,
             "precipitation": 0,
             "precipitationProbability": 0,
-            "uvIndex": 2.75,
-            "evapotranspiration": 0.052,
-            "windGust": 3.8
+            "uvIndex": 2.8,
+            "evapotranspiration": 0.053,
+            "windGust": 4
           },
           {
             "date": "2026-12-24",
-            "high": 55.3,
-            "low": 39.9,
-            "precipitation": 0.118,
+            "high": 56,
+            "low": 40.9,
+            "precipitation": 0.232,
             "precipitationProbability": 48,
-            "uvIndex": 2.05,
-            "evapotranspiration": 0.042,
-            "windGust": 13.9
+            "uvIndex": 1.95,
+            "evapotranspiration": 0.043,
+            "windGust": 21.7
           },
           {
             "date": "2026-12-25",
-            "high": 52.1,
-            "low": 47.2,
-            "precipitation": 2.496,
+            "high": 51.1,
+            "low": 47.3,
+            "precipitation": 2.398,
             "precipitationProbability": 51,
-            "uvIndex": 0.15,
-            "evapotranspiration": 0.007,
-            "windGust": 16.1
+            "uvIndex": 0.95,
+            "evapotranspiration": 0.015,
+            "windGust": 11
           }
         ]
       },
