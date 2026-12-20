@@ -5771,15 +5771,28 @@ checkoutTracking();
       if (a && e.isTrusted) report(a.closest('.ah-product-callout'),'guide_card_click');
     },true);
     if (!window.IntersectionObserver) return;
-    const seen = new WeakSet();
+    const viewed = new WeakSet();
     const observer = new IntersectionObserver(entries=>{
-      for (const e of entries) if (e.isIntersecting && e.intersectionRatio>=0.5 && report(e.target,'guide_card_view')) observer.unobserve(e.target);
+      if (document.visibilityState !== 'visible') return;
+      for (const e of entries) {
+        if (!e.isIntersecting || e.intersectionRatio < 0.5 || !e.target.isConnected || viewed.has(e.target)) continue;
+        if (report(e.target,'guide_card_view')) {
+          viewed.add(e.target);
+          observer.unobserve(e.target);
+        }
+      }
     },{threshold:0.5});
     function attach(){
+      if (document.visibilityState !== 'visible') return;
       document.querySelectorAll('.ah-product-callout').forEach(card=>{
-        if (!seen.has(card)) { seen.add(card); observer.observe(card); }
+        if (!viewed.has(card)) observer.observe(card);
       });
     }
+    // Recheck geometry on return, even when the card never moved.
+    document.addEventListener('visibilitychange',()=>{
+      observer.disconnect();
+      attach();
+    });
     // The callout can arrive between the existing timed scans. Watch only new card nodes.
     if (window.MutationObserver) {
       const additions = new MutationObserver(changes=>{
