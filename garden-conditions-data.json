@@ -1,7 +1,7 @@
 {
   "version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at": "2026-12-20T18:30:34.200Z",
+  "updated_at": "2026-12-20T22:29:15.273Z",
   "sources": [
     {
       "name": "National Weather Service",
@@ -16,7 +16,7 @@
   ],
   "zones": {
     "santa-cruz": {
-      "updated": "2026-12-20T18:30:34.200Z",
+      "updated": "2026-12-20T22:29:15.273Z",
       "zone": "santa-cruz",
       "zoneName": "Santa Cruz",
       "location": {
@@ -24,26 +24,26 @@
         "longitude": -122.0308
       },
       "current": {
-        "temperature": 56,
+        "temperature": 62,
         "temperatureUnit": "F",
-        "apparentTemperature": 53,
-        "conditions": "Cloudy then Rain",
-        "detailedForecast": "Rain after 1pm. Cloudy. High near 61, with temperatures falling to around 57 in the afternoon. Southwest wind 12 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
-        "wind": "11 mph",
-        "windSpeed": 11.1,
-        "windGust": 20.8,
-        "windDirection": "WSW",
+        "apparentTemperature": 57,
+        "conditions": "Rain",
+        "detailedForecast": "Rain. Cloudy. High near 61, with temperatures falling to around 57 in the afternoon. Southwest wind around 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+        "wind": "16 mph",
+        "windSpeed": 16.3,
+        "windGust": 27.3,
+        "windDirection": "SW",
         "precipitation": 0,
-        "soilTemp": 51,
+        "soilTemp": 56,
         "soilMoisture": 0.257,
-        "humidity": 91,
-        "vapourPressureDeficit": 0.12,
-        "precipitationProbability": 1
+        "humidity": 80,
+        "vapourPressureDeficit": 0.38,
+        "precipitationProbability": 15
       },
       "rainfall": {
-        "today": 0.256,
-        "last7Days": 0.256,
-        "last30Days": 0.7130000000000001,
+        "today": 0.394,
+        "last7Days": 0.394,
+        "last30Days": 0.851,
         "dailyData": [
           {
             "date": "2026-11-21",
@@ -163,58 +163,58 @@
           },
           {
             "date": "2026-12-20",
-            "amount": 0.256
+            "amount": 0.394
           }
         ]
       },
       "gardenMetrics": {
         "today": {
           "date": "2026-12-20",
-          "high": 58.9,
-          "low": 47.5,
-          "precipitation": 0.256,
-          "precipitationProbability": 70,
+          "high": 61.8,
+          "low": 47.6,
+          "precipitation": 0.394,
+          "precipitationProbability": 56,
           "uvIndex": 1.25,
-          "evapotranspiration": 0.037,
-          "windGust": 34.2
+          "evapotranspiration": 0.046,
+          "windGust": 32.9
         },
         "upcoming": [
           {
             "date": "2026-12-20",
-            "high": 58.9,
-            "low": 47.5,
-            "precipitation": 0.256,
-            "precipitationProbability": 70,
+            "high": 61.8,
+            "low": 47.6,
+            "precipitation": 0.394,
+            "precipitationProbability": 56,
             "uvIndex": 1.25,
-            "evapotranspiration": 0.037,
-            "windGust": 34.2
+            "evapotranspiration": 0.046,
+            "windGust": 32.9
           },
           {
             "date": "2026-12-21",
-            "high": 49.5,
-            "low": 41.6,
-            "precipitation": 0.247,
-            "precipitationProbability": 66,
+            "high": 51.6,
+            "low": 41.4,
+            "precipitation": 0.2,
+            "precipitationProbability": 62,
             "uvIndex": 3,
-            "evapotranspiration": 0.053,
-            "windGust": 34
+            "evapotranspiration": 0.058,
+            "windGust": 32.9
           },
           {
             "date": "2026-12-22",
             "high": 56.3,
-            "low": 40.8,
+            "low": 40.4,
             "precipitation": 0,
-            "precipitationProbability": 0,
+            "precipitationProbability": 2,
             "uvIndex": 3.05,
-            "evapotranspiration": 0.084,
-            "windGust": 25.5
+            "evapotranspiration": 0.087,
+            "windGust": 31.8
           },
           {
             "date": "2026-12-23",
             "high": 55.2,
             "low": 46.2,
             "precipitation": 0,
-            "precipitationProbability": 1,
+            "precipitationProbability": 0,
             "uvIndex": 3.1,
             "evapotranspiration": 0.071,
             "windGust": 5.4
@@ -224,7 +224,7 @@
             "high": 56.6,
             "low": 48.6,
             "precipitation": 0.925,
-            "precipitationProbability": 80,
+            "precipitationProbability": 81,
             "uvIndex": 1.35,
             "evapotranspiration": 0.047,
             "windGust": 26.8
@@ -234,7 +234,7 @@
             "high": 60.3,
             "low": 53.6,
             "precipitation": 0.685,
-            "precipitationProbability": 80,
+            "precipitationProbability": 81,
             "uvIndex": 2.9,
             "evapotranspiration": 0.061,
             "windGust": 30.4
@@ -244,7 +244,7 @@
             "high": 59.3,
             "low": 54.7,
             "precipitation": 0.547,
-            "precipitationProbability": 70,
+            "precipitationProbability": 76,
             "uvIndex": 0.7,
             "evapotranspiration": 0.039,
             "windGust": 35.3
@@ -253,17 +253,17 @@
       },
       "forecast": [
         {
-          "name": "Today",
-          "startTime": "2026-12-20T10:00:00-08:00",
+          "name": "This Afternoon",
+          "startTime": "2026-12-20T14:00:00-08:00",
           "endTime": "2026-12-20T18:00:00-08:00",
           "temperature": 61,
           "temperatureUnit": "F",
-          "conditions": "Cloudy then Rain",
-          "detailedForecast": "Rain after 1pm. Cloudy. High near 61, with temperatures falling to around 57 in the afternoon. Southwest wind 12 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/day/ovc/rain,100?size=medium",
+          "conditions": "Rain",
+          "detailedForecast": "Rain. Cloudy. High near 61, with temperatures falling to around 57 in the afternoon. Southwest wind around 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,100?size=medium",
           "isDaytime": true,
           "precipitation": 97,
-          "wind": "12 to 20 mph",
+          "wind": "20 mph",
           "windDirection": "SW"
         },
         {
@@ -452,6 +452,16 @@
       "hasActiveAlerts": true,
       "alerts": [
         {
+          "event": "Cold Weather Advisory",
+          "headline": "Cold Weather Advisory issued December 20 at 11:33AM PST until December 22 at 9:00AM PST by NWS San Francisco CA",
+          "severity": "Moderate",
+          "urgency": "Expected",
+          "description": "* WHAT...Cold conditions with temperatures in the mid 20s in the\nhigher elevations and upper 20s to mid 30s elsewhere.\n\n* WHERE...Northern Monterey Bay, Interior Monterey County and the\nSanta Lucia Range, Most of San Benito County and the Cholame Hills\nin Southeast Monterey County, and Eastern Santa Clara Hills.\n\n* WHEN...From 11 PM Monday to 9 AM PST Tuesday.\n\n* IMPACTS...Cold conditions will be hazardous, especially for\nvulnerable populations. Prolonged exposure will lead to hypothermia\nfor people and animals.",
+          "instruction": "Cover or tend to sensitive crops, plants, and vegetation.\n\nEnsure portable heaters are working properly and are used correctly\nto avoid sparking a fire indoors. Do not use generators or grills\ninside as carbon monoxide poisoning can result.\n\nCheck with your local, city, or county officials for information on\navailable warming centers.\n\nBe sure to dress in layers if outdoors. Make sure that pets and\nlivestock have adequate food, unfrozen water, and warmth. Cover or\ntend to sensitive crops, plants, and vegetation.",
+          "expires": "2026-12-20T22:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3af6a7137dc22f8e9f162fd41319ab92ce4b4477.003.1"
+        },
+        {
           "event": "Beach Hazards Statement",
           "headline": "Beach Hazards Statement issued December 20 at 9:53AM PST until December 20 at 9:00PM PST by NWS San Francisco CA",
           "severity": "Moderate",
@@ -484,7 +494,7 @@
       ]
     },
     "slv": {
-      "updated": "2026-12-20T18:30:34.200Z",
+      "updated": "2026-12-20T22:29:15.273Z",
       "zone": "slv",
       "zoneName": "San Lorenzo Valley",
       "location": {
@@ -492,26 +502,26 @@
         "longitude": -122.1222
       },
       "current": {
-        "temperature": 55,
+        "temperature": 59,
         "temperatureUnit": "F",
-        "apparentTemperature": 55,
-        "conditions": "Mostly Cloudy then Rain",
-        "detailedForecast": "Rain after noon. Mostly cloudy. High near 59, with temperatures falling to around 54 in the afternoon. South southwest wind 6 to 13 mph, with gusts as high as 29 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
-        "wind": "4 mph",
-        "windSpeed": 3.6,
-        "windGust": 19,
-        "windDirection": "SSW",
-        "precipitation": 0.004,
-        "soilTemp": 49,
+        "apparentTemperature": 54,
+        "conditions": "Rain",
+        "detailedForecast": "Rain. Cloudy. High near 59, with temperatures falling to around 54 in the afternoon. Southwest wind around 13 mph, with gusts as high as 29 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+        "wind": "12 mph",
+        "windSpeed": 12.3,
+        "windGust": 28.4,
+        "windDirection": "SW",
+        "precipitation": 0.028,
+        "soilTemp": 54,
         "soilMoisture": 0.257,
-        "humidity": 98,
-        "vapourPressureDeficit": 0.03,
-        "precipitationProbability": 1
+        "humidity": 80,
+        "vapourPressureDeficit": 0.36,
+        "precipitationProbability": 28
       },
       "rainfall": {
-        "today": 0.748,
-        "last7Days": 0.748,
-        "last30Days": 1.363,
+        "today": 0.516,
+        "last7Days": 0.516,
+        "last30Days": 1.131,
         "dailyData": [
           {
             "date": "2026-11-21",
@@ -631,58 +641,58 @@
           },
           {
             "date": "2026-12-20",
-            "amount": 0.748
+            "amount": 0.516
           }
         ]
       },
       "gardenMetrics": {
         "today": {
           "date": "2026-12-20",
-          "high": 58.3,
+          "high": 59.7,
           "low": 43.1,
-          "precipitation": 0.748,
-          "precipitationProbability": 76,
+          "precipitation": 0.516,
+          "precipitationProbability": 64,
           "uvIndex": 1.55,
-          "evapotranspiration": 0.04,
-          "windGust": 31.1
+          "evapotranspiration": 0.05,
+          "windGust": 34.7
         },
         "upcoming": [
           {
             "date": "2026-12-20",
-            "high": 58.3,
+            "high": 59.7,
             "low": 43.1,
-            "precipitation": 0.748,
-            "precipitationProbability": 76,
+            "precipitation": 0.516,
+            "precipitationProbability": 64,
             "uvIndex": 1.55,
-            "evapotranspiration": 0.04,
-            "windGust": 31.1
+            "evapotranspiration": 0.05,
+            "windGust": 34.7
           },
           {
             "date": "2026-12-21",
             "high": 48.4,
-            "low": 39.9,
-            "precipitation": 0.681,
-            "precipitationProbability": 77,
+            "low": 40,
+            "precipitation": 0.276,
+            "precipitationProbability": 64,
             "uvIndex": 2.95,
-            "evapotranspiration": 0.043,
-            "windGust": 32
+            "evapotranspiration": 0.047,
+            "windGust": 32.9
           },
           {
             "date": "2026-12-22",
             "high": 53.4,
-            "low": 38.9,
+            "low": 39.3,
             "precipitation": 0,
-            "precipitationProbability": 0,
+            "precipitationProbability": 2,
             "uvIndex": 3.05,
-            "evapotranspiration": 0.064,
-            "windGust": 19.5
+            "evapotranspiration": 0.069,
+            "windGust": 19.7
           },
           {
             "date": "2026-12-23",
             "high": 57.5,
             "low": 39.5,
             "precipitation": 0,
-            "precipitationProbability": 1,
+            "precipitationProbability": 0,
             "uvIndex": 3.1,
             "evapotranspiration": 0.059,
             "windGust": 3.6
@@ -692,7 +702,7 @@
             "high": 54.5,
             "low": 41.6,
             "precipitation": 0.854,
-            "precipitationProbability": 80,
+            "precipitationProbability": 81,
             "uvIndex": 1.8,
             "evapotranspiration": 0.024,
             "windGust": 28.4
@@ -702,7 +712,7 @@
             "high": 60.6,
             "low": 48.9,
             "precipitation": 0.441,
-            "precipitationProbability": 80,
+            "precipitationProbability": 81,
             "uvIndex": 2.9,
             "evapotranspiration": 0.053,
             "windGust": 20.4
@@ -712,7 +722,7 @@
             "high": 55.8,
             "low": 50.8,
             "precipitation": 0.661,
-            "precipitationProbability": 71,
+            "precipitationProbability": 77,
             "uvIndex": 1.05,
             "evapotranspiration": 0.017,
             "windGust": 35.8
@@ -721,18 +731,18 @@
       },
       "forecast": [
         {
-          "name": "Today",
-          "startTime": "2026-12-20T10:00:00-08:00",
+          "name": "This Afternoon",
+          "startTime": "2026-12-20T14:00:00-08:00",
           "endTime": "2026-12-20T18:00:00-08:00",
           "temperature": 59,
           "temperatureUnit": "F",
-          "conditions": "Mostly Cloudy then Rain",
-          "detailedForecast": "Rain after noon. Mostly cloudy. High near 59, with temperatures falling to around 54 in the afternoon. South southwest wind 6 to 13 mph, with gusts as high as 29 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/day/bkn/rain,100?size=medium",
+          "conditions": "Rain",
+          "detailedForecast": "Rain. Cloudy. High near 59, with temperatures falling to around 54 in the afternoon. Southwest wind around 13 mph, with gusts as high as 29 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,100?size=medium",
           "isDaytime": true,
           "precipitation": 98,
-          "wind": "6 to 13 mph",
-          "windDirection": "SSW"
+          "wind": "13 mph",
+          "windDirection": "SW"
         },
         {
           "name": "Tonight",
@@ -921,7 +931,7 @@
       "alerts": []
     },
     "watsonville": {
-      "updated": "2026-12-20T18:30:34.200Z",
+      "updated": "2026-12-20T22:29:15.273Z",
       "zone": "watsonville",
       "zoneName": "Watsonville",
       "location": {
@@ -929,26 +939,26 @@
         "longitude": -121.7569
       },
       "current": {
-        "temperature": 48,
+        "temperature": 60,
         "temperatureUnit": "F",
-        "apparentTemperature": 44,
-        "conditions": "Mostly Cloudy then Light Rain",
-        "detailedForecast": "Rain after 2pm. Mostly cloudy. High near 62, with temperatures falling to around 59 in the afternoon. Southwest wind 9 to 18 mph, with gusts as high as 33 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "wind": "4 mph",
-        "windSpeed": 3.9,
-        "windGust": 6.3,
-        "windDirection": "N",
+        "apparentTemperature": 56,
+        "conditions": "Light Rain",
+        "detailedForecast": "Rain. Mostly cloudy. High near 62, with temperatures falling to around 59 in the afternoon. Southwest wind around 18 mph, with gusts as high as 33 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "wind": "15 mph",
+        "windSpeed": 15.3,
+        "windGust": 28.2,
+        "windDirection": "SW",
         "precipitation": 0,
-        "soilTemp": 47,
+        "soilTemp": 55,
         "soilMoisture": 0.269,
-        "humidity": 76,
-        "vapourPressureDeficit": 0.35,
-        "precipitationProbability": 1
+        "humidity": 88,
+        "vapourPressureDeficit": 0.2,
+        "precipitationProbability": 8
       },
       "rainfall": {
-        "today": 0.142,
-        "last7Days": 0.142,
-        "last30Days": 0.618,
+        "today": 0.283,
+        "last7Days": 0.283,
+        "last30Days": 0.759,
         "dailyData": [
           {
             "date": "2026-11-21",
@@ -1068,58 +1078,58 @@
           },
           {
             "date": "2026-12-20",
-            "amount": 0.142
+            "amount": 0.283
           }
         ]
       },
       "gardenMetrics": {
         "today": {
           "date": "2026-12-20",
-          "high": 59.7,
+          "high": 61.5,
           "low": 40.3,
-          "precipitation": 0.142,
-          "precipitationProbability": 69,
+          "precipitation": 0.283,
+          "precipitationProbability": 65,
           "uvIndex": 1.55,
-          "evapotranspiration": 0.027,
-          "windGust": 38
+          "evapotranspiration": 0.032,
+          "windGust": 36.7
         },
         "upcoming": [
           {
             "date": "2026-12-20",
-            "high": 59.7,
+            "high": 61.5,
             "low": 40.3,
-            "precipitation": 0.142,
-            "precipitationProbability": 69,
+            "precipitation": 0.283,
+            "precipitationProbability": 65,
             "uvIndex": 1.55,
-            "evapotranspiration": 0.027,
-            "windGust": 38
+            "evapotranspiration": 0.032,
+            "windGust": 36.7
           },
           {
             "date": "2026-12-21",
-            "high": 50.2,
-            "low": 37.9,
-            "precipitation": 0.135,
-            "precipitationProbability": 59,
+            "high": 51.8,
+            "low": 37.7,
+            "precipitation": 0.125,
+            "precipitationProbability": 48,
             "uvIndex": 2.9,
-            "evapotranspiration": 0.039,
-            "windGust": 32.7
+            "evapotranspiration": 0.045,
+            "windGust": 27.3
           },
           {
             "date": "2026-12-22",
             "high": 55.3,
-            "low": 37.6,
+            "low": 36.9,
             "precipitation": 0,
             "precipitationProbability": 0,
             "uvIndex": 3.05,
-            "evapotranspiration": 0.063,
-            "windGust": 23.9
+            "evapotranspiration": 0.064,
+            "windGust": 21.9
           },
           {
             "date": "2026-12-23",
             "high": 57.5,
             "low": 38.6,
             "precipitation": 0,
-            "precipitationProbability": 1,
+            "precipitationProbability": 0,
             "uvIndex": 3.1,
             "evapotranspiration": 0.061,
             "windGust": 3.8
@@ -1149,7 +1159,7 @@
             "high": 57.3,
             "low": 48.1,
             "precipitation": 0.807,
-            "precipitationProbability": 63,
+            "precipitationProbability": 67,
             "uvIndex": 0.65,
             "evapotranspiration": 0.017,
             "windGust": 26.2
@@ -1158,17 +1168,17 @@
       },
       "forecast": [
         {
-          "name": "Today",
-          "startTime": "2026-12-20T10:00:00-08:00",
+          "name": "This Afternoon",
+          "startTime": "2026-12-20T14:00:00-08:00",
           "endTime": "2026-12-20T18:00:00-08:00",
           "temperature": 62,
           "temperatureUnit": "F",
-          "conditions": "Mostly Cloudy then Light Rain",
-          "detailedForecast": "Rain after 2pm. Mostly cloudy. High near 62, with temperatures falling to around 59 in the afternoon. Southwest wind 9 to 18 mph, with gusts as high as 33 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/day/bkn/rain,90?size=medium",
+          "conditions": "Light Rain",
+          "detailedForecast": "Rain. Mostly cloudy. High near 62, with temperatures falling to around 59 in the afternoon. Southwest wind around 18 mph, with gusts as high as 33 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,90?size=medium",
           "isDaytime": true,
           "precipitation": 86,
-          "wind": "9 to 18 mph",
+          "wind": "18 mph",
           "windDirection": "SW"
         },
         {
@@ -1356,6 +1366,16 @@
       ],
       "hasActiveAlerts": true,
       "alerts": [
+        {
+          "event": "Cold Weather Advisory",
+          "headline": "Cold Weather Advisory issued December 20 at 11:33AM PST until December 22 at 9:00AM PST by NWS San Francisco CA",
+          "severity": "Moderate",
+          "urgency": "Expected",
+          "description": "* WHAT...Cold conditions with temperatures in the mid 20s in the\nhigher elevations and upper 20s to mid 30s elsewhere.\n\n* WHERE...Northern Monterey Bay, Interior Monterey County and the\nSanta Lucia Range, Most of San Benito County and the Cholame Hills\nin Southeast Monterey County, and Eastern Santa Clara Hills.\n\n* WHEN...From 11 PM Monday to 9 AM PST Tuesday.\n\n* IMPACTS...Cold conditions will be hazardous, especially for\nvulnerable populations. Prolonged exposure will lead to hypothermia\nfor people and animals.",
+          "instruction": "Cover or tend to sensitive crops, plants, and vegetation.\n\nEnsure portable heaters are working properly and are used correctly\nto avoid sparking a fire indoors. Do not use generators or grills\ninside as carbon monoxide poisoning can result.\n\nCheck with your local, city, or county officials for information on\navailable warming centers.\n\nBe sure to dress in layers if outdoors. Make sure that pets and\nlivestock have adequate food, unfrozen water, and warmth. Cover or\ntend to sensitive crops, plants, and vegetation.",
+          "expires": "2026-12-20T22:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3af6a7137dc22f8e9f162fd41319ab92ce4b4477.003.1"
+        },
         {
           "event": "Beach Hazards Statement",
           "headline": "Beach Hazards Statement issued December 20 at 9:53AM PST until December 20 at 9:00PM PST by NWS San Francisco CA",
