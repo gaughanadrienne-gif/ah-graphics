@@ -2018,15 +2018,21 @@ function ahIsFlockArticle(slug) {
     var box = document.createElement('aside');
     box.className = 'ah-berry-optin';
     box.setAttribute('style', 'display:block;margin:30px 0;padding:24px 26px;background:#F8F9F0!important;border:1px solid #dde2d8;border-left:5px solid #1A3B2A;border-radius:10px;');
+    var style = document.createElement('style');
+    style.textContent = '.ah-berry-form :focus-visible,.ah-berry-optin[tabindex="-1"]:focus{outline:3px solid #1A3B2A;outline-offset:3px}' +
+      '.ah-berry-form input::placeholder{color:#525a51;opacity:1}' +
+      '.ah-berry-form button{max-width:100%;white-space:normal;overflow-wrap:anywhere}' +
+      '@media(forced-colors:active){.ah-berry-form :focus-visible,.ah-berry-optin[tabindex="-1"]:focus{outline-color:Highlight}}';
+    document.head.appendChild(style);
     box.innerHTML = '' +
       '<div style="font:700 11px/1 Montserrat,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#8f4f45!important;margin-bottom:9px;">Free download</div>' +
       '<div style="font-family:Fraunces,Palatino Linotype,Georgia,serif;color:#1A3B2A!important;font-size:21px;margin:0 0 7px;">The California Berry Growing Cheat Sheet</div>' +
       '<p style="font:15px/1.6 Montserrat,sans-serif;color:#2a2a28!important;margin:0 0 15px;">A free one-page quick reference for growing strawberries, blueberries, blackberries, raspberries, and mulberries in coastal California. Enter your email and I will send the PDF straight to your inbox.</p>' +
       '<form class="ah-berry-form ml-block-form" novalidate style="display:flex;flex-wrap:wrap;gap:8px;margin:0;">' +
-        '<input type="email" name="fields[email]" required placeholder="Your email address" style="flex:1 1 220px;min-width:0;padding:13px 14px;font:15px Montserrat,sans-serif;border:1px solid #dde2d8;border-radius:6px;background:#fff!important;color:#1a3b2a!important;outline:none;">' +
+        '<input type="email" name="fields[email]" required autocomplete="email" aria-label="Email address" aria-describedby="ah-berry-msg" placeholder="Your email address" style="flex:1 1 220px;min-width:0;padding:13px 14px;font:16px Montserrat,sans-serif;border:1px solid #5b7f5e;border-radius:6px;background:#fff!important;color:#1a3b2a!important;">' +
         '<button type="submit" style="flex:0 0 auto;background:#1A3B2A!important;color:#F8F9F0!important;font:700 13px/1 Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:14px 24px;border-radius:4px;border:0;cursor:pointer;">Send me the cheat sheet</button>' +
       '</form>' +
-      '<div class="ah-berry-msg" style="font:13px/1.5 Montserrat,sans-serif;color:#b8694a!important;margin-top:8px;display:none;"></div>' +
+      '<div class="ah-berry-msg" id="ah-berry-msg" role="alert" style="font:13px/1.5 Montserrat,sans-serif;color:#8f4f45!important;margin-top:8px;display:none;"></div>' +
       '<div style="font:12px/1.5 Montserrat,sans-serif;color:#6b6b66!important;margin-top:11px;">You will also get practical Santa Cruz gardening tips. Unsubscribe anytime.</div>';
 
     var h2s = body.querySelectorAll('h2'), faqH = null, lastNon = null;
@@ -2041,21 +2047,33 @@ function ahIsFlockArticle(slug) {
 
     var form = box.querySelector('.ah-berry-form');
     var msg = box.querySelector('.ah-berry-msg');
+    var input = form.querySelector('input[name="fields[email]"]');
+    input.addEventListener('input', function () {
+      input.removeAttribute('aria-invalid');
+      msg.textContent = ''; msg.style.display = 'none';
+    });
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var btn = form.querySelector('button');
-      var input = form.querySelector('input[name="fields[email]"]');
-      var email = (input.value || '').trim();
-      if (!email || email.indexOf('@') === -1) {
-        msg.style.display = 'block'; msg.textContent = 'Please enter a valid email address.'; return;
+      if (btn.disabled) return;
+      if (!input.validity.valid) {
+        input.setAttribute('aria-invalid', 'true');
+        msg.style.display = 'block'; msg.textContent = 'Please enter a valid email address.';
+        input.focus(); return;
       }
+      input.removeAttribute('aria-invalid');
       btn.textContent = 'Sending...'; btn.disabled = true; msg.style.display = 'none';
       fetch(ENDPOINT, { method: 'POST', body: new FormData(form), mode: 'cors' }).then(window.AHAcceptSignupResponse)
         .then(function () {
+          var keepFocus = box.contains(document.activeElement) || document.activeElement === document.body;
+          box.setAttribute('tabindex', '-1');
+          box.setAttribute('aria-label', 'Check your inbox');
+          box.setAttribute('role', 'status');
           box.innerHTML =
             '<div style="font:700 11px/1 Montserrat,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#8f4f45!important;margin-bottom:9px;">Almost there</div>' +
             '<div style="font-family:Fraunces,Palatino Linotype,Georgia,serif;color:#1A3B2A!important;font-size:21px;margin:0 0 7px;">Check your inbox</div>' +
             '<p style="font:15px/1.6 Montserrat,sans-serif;color:#2a2a28!important;margin:0;">Confirm your email with the link we just sent, and your California Berry Growing Cheat Sheet is on its way. If you do not see it, check your spam or promotions folder.</p>';
+          if (keepFocus) box.focus();
         })
         .catch(function () {
           msg.style.display = 'block'; msg.textContent = 'Something went wrong. Please try again.';
