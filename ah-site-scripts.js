@@ -1722,7 +1722,7 @@ function ahIsFlockArticle(slug) {
       // above container/preserve/pest so berry pages route to it first.
       [/berr|currant/, 'berry'],
       [/herb|basil|mint-|-mint|dill|thyme|oregano|parsley|chives|cilantro|sage|rosemary/, 'herb'],
-      [/firewise|fire-wise|fire-safe|defensible|ember|wildfire|after-the-fire/, 'firewise'],
+      [/firewise|fire-wise|fire-safe|defensible|(?:^|-)embers?(?:-|$)|wildfire|after-the-fire/, 'firewise'],
       [/water-wise|drought|irrigation|greywater|ollas|rainwater|watering/, 'water'],
       [/gopher|pest|slug|snail|aphid|deer-|rodent|squirrel|vole|earwig|powdery-mildew|hornworm|owl-box|owls-as/, 'pest'],
       [/compost|vermicompost|soil|mulch|amendment|fertiliz/, 'compost'],
@@ -2500,7 +2500,7 @@ function ahIsFlockArticle(slug) {
 
 
     var css =
-    '.blog-item-content{--ahg:#1A3B2A;--ahm:#8f4f45;--aht:#8f4f45;--ahline:#dce0d2}' +
+    '.blog-item-content,.ah-product-callout:not(.blog-item-content *){--ahg:#1A3B2A;--ahm:#8f4f45;--aht:#8f4f45;--ahline:#dce0d2}' +
     '.blog-item-content h2:not(.ah-keep){font-family:Fraunces,"Palatino Linotype","Book Antiqua",Georgia,serif!important;padding-top:6px;margin-top:1.7em!important}' +
     '.blog-item-content h2:not(.ah-keep):before{content:"";display:block;width:46px;height:3px;background:var(--ahm);border-radius:2px;margin-bottom:13px}' +
     '.ah-toc{background:#fff;border:1px solid var(--ahline);border-left:4px solid var(--ahg);border-radius:0 10px 10px 0;padding:18px 22px;margin:26px 0 30px}' +
@@ -5799,7 +5799,7 @@ checkoutTracking();
         if (changes.some(change=>[...change.addedNodes].some(n=>n.nodeType===1 &&
             (n.matches('.ah-product-callout') || n.querySelector('.ah-product-callout'))))) attach();
       });
-      additions.observe(body,{childList:true,subtree:true});
+      additions.observe(body.closest('.blog-item-content-wrapper') || body,{childList:true,subtree:true});
       setTimeout(()=>additions.disconnect(),5000);
     }
     attach(); setTimeout(attach,1500); setTimeout(attach,5000);
