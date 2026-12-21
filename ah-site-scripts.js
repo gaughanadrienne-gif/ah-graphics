@@ -3208,13 +3208,15 @@ function ahIsFlockArticle(slug) {
     '.ah-fe-social a:hover{background:rgba(255,255,255,.12)}' +
     '.ah-fe-social svg{width:16px;height:16px;color:#dfe6da}' +
     /* inline signup */
-    '.ah-fe-form{display:flex;gap:8px;align-items:stretch;max-width:420px}' +
-    '.ah-fe-form input[type=email]{flex:1 1 auto;min-width:0;height:44px;padding:0 14px;border:1px solid rgba(255,255,255,.32);border-radius:3px;background:rgba(255,255,255,.06);color:#F8F9F0;font:14px Montserrat,sans-serif}' +
+    '.ah-fe-form{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;max-width:420px}' +
+    '.ah-fe-form input[type=email]{box-sizing:border-box;flex:1 1 180px;min-width:0;height:44px;padding:0 14px;border:1px solid rgba(255,255,255,.32);border-radius:3px;background:rgba(255,255,255,.06);color:#F8F9F0;font:14px Montserrat,sans-serif}' +
     '.ah-fe-form input[type=email]::placeholder{color:#9fb09c}' +
     '.ah-fe-form input[type=email]:focus{outline:2px solid #dde2d8;outline-offset:1px;background:rgba(255,255,255,.1)}' +
     '.ah-fe-form button.primary{flex:0 0 auto;height:44px;padding:0 18px;border:0;border-radius:3px;background:#8f4f45;color:#f8f9f0;font:700 12px/1 Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;white-space:nowrap}' +
     '.ah-fe-form button.primary:hover{background:#754038}' +
     '.ah-fe-form button.loading{display:none}' +
+    '.ah-fe-form button.primary:focus-visible,.ah-fe-success:focus{outline:2px solid #dde2d8;outline-offset:3px}' +
+    '@media(max-width:760px){.ah-fe-form input[type=email]{font-size:16px}}' +
     '.ah-fe-fine{font:12px/1.5 Montserrat,sans-serif!important;color:#8fa38c!important;margin:10px 0 0!important}' +
     '.ah-fe-success{display:none;font:14px/1.5 Montserrat,sans-serif;color:#dde2d8;border:1px solid rgba(255,255,255,.28);border-radius:3px;padding:12px 14px}' +
     /* bottom row */
@@ -3258,7 +3260,7 @@ function ahIsFlockArticle(slug) {
             '<input type="hidden" name="anticsrf" value="true">' +
           '</form>' +
         '</div>' +
-        '<div class="row-success ah-fe-success">Thank you. Confirm your email with the link we just sent, and the calendar follows.</div>' +
+        '<div class="row-success ah-fe-success" tabindex="-1" role="status">Thank you. Confirm your email with the link we just sent, and the calendar follows.</div>' +
       '</div>' +
       '<p class="ah-fe-fine">Delivered as a printable PDF.</p></div>';
     foot.insertBefore(band, foot.firstChild);
@@ -3304,7 +3306,9 @@ function ahIsFlockArticle(slug) {
     window['ml_webform_success_' + ML_FORM_ID] = function () {
       var c = document.getElementById('mlb2-' + ML_FORM_ID); if (!c) return;
       var f = c.querySelector('.row-form'), ok = c.querySelector('.row-success');
+      var keepFocus = f && f.contains(document.activeElement);
       if (f) f.style.display = 'none'; if (ok) ok.style.display = 'block';
+      if (ok && keepFocus) ok.focus();
       if (!window.__AH_QA__ && c.dataset.ahSignupAccepted !== '1') {
         c.dataset.ahSignupAccepted = '1';
         window.dataLayer = window.dataLayer || [];
