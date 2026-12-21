@@ -4146,7 +4146,10 @@ window.AH_RESOURCE_PDF_REVISIONS = {
   if (document.getElementById('ah-header-cart-fix')) return;
   var st = document.createElement('style');
   st.id = 'ah-header-cart-fix';
-  st.textContent = '.header-actions--right .header-actions-action--social{display:none !important}';
+  st.textContent = '.header-actions--right .header-actions-action--social{display:none !important}' +
+    '@media(min-width:800px) and (width < 1100px){' +
+    '.header-display-desktop .header-actions--right :is(.header-actions-action--cart,.header-actions-action--cta){margin-left:clamp(8px,2vw - 8px,14px)!important}' +
+    '.header-display-desktop .header-actions--right :is(.header-actions-action--cart,.header-actions-action--cta) a{padding-inline:clamp(8px,5vw - 32px,23px)!important}}';
   (document.head || document.documentElement).appendChild(st);
 })();
 
