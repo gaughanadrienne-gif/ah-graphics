@@ -1785,6 +1785,17 @@ function ahIsFlockArticle(slug) {
       return;
     }
 
+    // Keep the workbook after the water-saving tips, separate from the free signup.
+    if (slug === 'drought-tolerant-vegetables-california' && prod === P.water) {
+      var waterBoundary = Array.prototype.filter.call(articleBody.querySelectorAll('h2'), function (heading) {
+        return heading.textContent.trim().replace(/[?]$/, '') === 'Which Kitchen Herbs Fit a Low-Water Garden';
+      });
+      if (waterBoundary.length === 1) {
+        waterBoundary[0].parentNode.insertBefore(box, waterBoundary[0]);
+        return;
+      }
+    }
+
     var faqHeading = null;
     var headings = articleBody.querySelectorAll('h2, h3');
     for (var j = 0; j < headings.length; j++) {
