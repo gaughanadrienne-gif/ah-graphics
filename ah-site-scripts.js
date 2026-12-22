@@ -5243,6 +5243,12 @@ checkoutTracking();
         'body#item-6a45944eb629f94bfa5225a3 main .product-description a[href="https://gaughanadrienne-gif.github.io/ah-graphics/samples/california-berry-growing-guide-variety-chart.pdf"]:not(:hover),'+
         'body#item-6a46a9138d2fcd29fa1f85a0 main .product-description a[href="mailto:hello@ambitiousharvest.com"]:not(:hover){color:#2e6b46!important;text-decoration-color:currentColor!important}'+
         'body:is(#item-6a45944eb629f94bfa5225a3,#item-6a46a9138d2fcd29fa1f85a0) main .product-meta .product-add-to-cart button.sqs-add-to-cart-button:enabled{background-color:#1a3b2a!important}}'+
+        // Keep the opening headings below the measured mobile header.
+        '@media(max-width:768px){'+
+        'body#collection-69a6c0bb5b3c6561af567490 #page section[data-section-id="69a6c0bb5b3c6561af5674b2"],'+
+        'body#collection-695f020e35278c001708b4e1 #page section[data-section-id="695f057d955e5937d1ae08ff"],'+
+        'body#collection-695c4ce9c2b029341d2cbbe4 #page section[data-section-id="695c548eb08c6d0de5701efb"]'+
+        '{padding-top:max(40px,var(--sqs-first-section-header-offset,40px))!important}}'+
         '@media(max-width:767px){.header-display-mobile .header-title-logo img{max-width:150px!important;width:auto!important;max-height:58px!important}.header-display-mobile .header-title{min-width:0;flex:1 1 auto}}';
       document.head.appendChild(st);
     }
