@@ -1580,6 +1580,13 @@ function lookupZip(){
     return;
   }
   var pre=z.substring(0,3);
+  if(/^(95901|95926|95991|96001)$/.test(z)){
+    zMsg.textContent="This ZIP prefix covers different elevations. Choose the region that fits your garden.";
+    zMsg.classList.add("pc-err");
+    zMsg.setAttribute("role","status");
+    zSel.focus();
+    return;
+  }
   if(pre==="923"||pre==="935"){
     zMsg.textContent="This ZIP prefix crosses climate regions, so the calendar cannot choose safely. Select a region manually only if it fits your garden; these four regions may not cover high-desert or extreme-elevation sites.";
     zMsg.classList.add("pc-err");
