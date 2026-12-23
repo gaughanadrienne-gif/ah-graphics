@@ -1521,6 +1521,49 @@ document.addEventListener("DOMContentLoaded", function() {
   (document.head || document.documentElement).appendChild(st);
 })();
 
+// Garden Review purchase link. Use the existing tag and its consent state.
+(function () {
+  if (location.pathname.replace(/\/$/, '') !== '/garden-review' || window.__AH_QA__) return;
+  const selector = 'main a.ah-gr-btn[href="/store/p/virtual-garden-review"]';
+  function start() {
+    const a = document.querySelector(selector);
+    if (!a || a.dataset.ahReviewMeasured || window.__AH_QA__) return;
+    a.dataset.ahReviewMeasured = '1';
+    function send(event) {
+      if (window.__AH_QA__ || typeof window.gtag !== 'function' ||
+          document.visibilityState !== 'visible' || !a.isConnected || !a.matches(selector)) return false;
+      window.gtag('event', event, {
+        article_slug: 'garden-review', guide_slug: 'virtual-garden-review', placement: 'service_page'
+      });
+      return true;
+    }
+    a.addEventListener('click', e => {
+      if (e.isTrusted) send('guide_card_click');
+    });
+    if (!window.IntersectionObserver) return;
+    let seen = false;
+    const io = new IntersectionObserver(entries => {
+      if (seen) return;
+      for (const entry of entries) {
+        if (entry.isIntersecting && entry.intersectionRatio >= 0.5 && send('guide_card_view')) {
+          seen = true;
+          io.disconnect();
+          document.removeEventListener('visibilitychange', watch);
+          break;
+        }
+      }
+    }, {threshold: 0.5});
+    function watch() {
+      io.disconnect();
+      if (!seen && document.visibilityState === 'visible') io.observe(a);
+    }
+    document.addEventListener('visibilitychange', watch);
+    watch();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, {once: true});
+  else start();
+})();
+
 // === GARDEN REVIEW CALLOUT ON ABOUT + CONTACT (2026-07-02) ===
 // Show the garden-review card on About and Contact only after its HEAD availability check.
 (function() {
