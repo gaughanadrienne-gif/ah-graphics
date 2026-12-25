@@ -1,7 +1,7 @@
 {
   "version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at": "2026-12-25T17:49:01.488Z",
+  "updated_at": "2026-12-25T23:00:02.374Z",
   "sources": [
     {
       "name": "National Weather Service",
@@ -16,7 +16,7 @@
   ],
   "zones": {
     "santa-cruz": {
-      "updated": "2026-12-25T17:49:01.488Z",
+      "updated": "2026-12-25T23:00:02.374Z",
       "zone": "santa-cruz",
       "zoneName": "Santa Cruz",
       "location": {
@@ -24,20 +24,20 @@
         "longitude": -122.0308
       },
       "current": {
-        "temperature": 56,
+        "temperature": 61,
         "temperatureUnit": "F",
-        "apparentTemperature": 54,
-        "conditions": "Sunny",
-        "detailedForecast": "Sunny. High near 62, with temperatures falling to around 58 in the afternoon. East southeast wind around 7 mph. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "wind": "4 mph",
-        "windSpeed": 4.2,
-        "windGust": 7.2,
+        "apparentTemperature": 58,
+        "conditions": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny. High near 62, with temperatures falling to around 58 in the afternoon. East southeast wind around 6 mph. New rainfall amounts less than a tenth of an inch possible.",
+        "wind": "6 mph",
+        "windSpeed": 6.1,
+        "windGust": 9.8,
         "windDirection": "E",
         "precipitation": 0,
-        "soilTemp": 51,
+        "soilTemp": 58,
         "soilMoisture": 0.307,
-        "humidity": 85,
-        "vapourPressureDeficit": 0.14,
+        "humidity": 63,
+        "vapourPressureDeficit": 0.67,
         "precipitationProbability": 0
       },
       "rainfall": {
@@ -170,43 +170,43 @@
       "gardenMetrics": {
         "today": {
           "date": "2026-12-25",
-          "high": 60.7,
+          "high": 60.9,
           "low": 49,
           "precipitation": 0.193,
           "precipitationProbability": 89,
           "uvIndex": 3.15,
-          "evapotranspiration": 0.062,
+          "evapotranspiration": 0.065,
           "windGust": 30.9
         },
         "upcoming": [
           {
             "date": "2026-12-25",
-            "high": 60.7,
+            "high": 60.9,
             "low": 49,
             "precipitation": 0.193,
             "precipitationProbability": 89,
             "uvIndex": 3.15,
-            "evapotranspiration": 0.062,
+            "evapotranspiration": 0.065,
             "windGust": 30.9
           },
           {
             "date": "2026-12-26",
-            "high": 59.5,
-            "low": 47.4,
-            "precipitation": 0.537,
+            "high": 59.8,
+            "low": 46.9,
+            "precipitation": 0.677,
             "precipitationProbability": 100,
             "uvIndex": 0.6,
-            "evapotranspiration": 0.036,
-            "windGust": 40.9
+            "evapotranspiration": 0.033,
+            "windGust": 36.9
           },
           {
             "date": "2026-12-27",
             "high": 62,
-            "low": 46.8,
+            "low": 45.2,
             "precipitation": 0.012,
-            "precipitationProbability": 6,
+            "precipitationProbability": 5,
             "uvIndex": 3.1,
-            "evapotranspiration": 0.065,
+            "evapotranspiration": 0.066,
             "windGust": 14.5
           },
           {
@@ -214,71 +214,71 @@
             "high": 59,
             "low": 52.3,
             "precipitation": 0.488,
-            "precipitationProbability": 98,
+            "precipitationProbability": 99,
             "uvIndex": 1.45,
             "evapotranspiration": 0.042,
-            "windGust": 36.2
+            "windGust": 41.6
           },
           {
             "date": "2026-12-29",
             "high": 58.5,
             "low": 52.2,
             "precipitation": 0.189,
-            "precipitationProbability": 98,
+            "precipitationProbability": 99,
             "uvIndex": 2.2,
             "evapotranspiration": 0.064,
-            "windGust": 46.3
+            "windGust": 36.9
           },
           {
             "date": "2026-12-30",
             "high": 59.4,
             "low": 56.3,
             "precipitation": 2.48,
-            "precipitationProbability": 98,
+            "precipitationProbability": 99,
             "uvIndex": 0.45,
             "evapotranspiration": 0.042,
-            "windGust": 47.6
+            "windGust": 50.6
           },
           {
             "date": "2026-12-31",
             "high": 57.7,
             "low": 50.9,
             "precipitation": 0.831,
-            "precipitationProbability": 94,
+            "precipitationProbability": 92,
             "uvIndex": 0.5,
             "evapotranspiration": 0.037,
-            "windGust": 27.3
+            "windGust": 24.8
           }
         ]
       },
       "forecast": [
         {
           "name": "Christmas Day",
-          "startTime": "2026-12-25T09:00:00-08:00",
+          "startTime": "2026-12-25T15:00:00-08:00",
           "endTime": "2026-12-25T18:00:00-08:00",
           "temperature": 62,
           "temperatureUnit": "F",
-          "conditions": "Sunny",
-          "detailedForecast": "Sunny. High near 62, with temperatures falling to around 58 in the afternoon. East southeast wind around 7 mph. New rainfall amounts between a tenth and quarter of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+          "conditions": "Mostly Sunny",
+          "detailedForecast": "Mostly sunny. High near 62, with temperatures falling to around 58 in the afternoon. East southeast wind around 6 mph. New rainfall amounts less than a tenth of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
           "isDaytime": true,
-          "precipitation": 0,
-          "wind": "7 mph",
+          "precipitation": 3,
+          "wind": "6 mph",
           "windDirection": "ESE"
         },
         {
           "name": "Tonight",
           "startTime": "2026-12-25T18:00:00-08:00",
           "endTime": "2026-12-26T06:00:00-08:00",
-          "temperature": 49,
+          "temperature": 48,
           "temperatureUnit": "F",
-          "conditions": "Rain Showers Likely then Chance Light Rain",
-          "detailedForecast": "Rain showers likely between 9pm and 4am, then a chance of rain. Mostly cloudy. Low around 49, with temperatures rising to around 52 overnight. South wind 5 to 14 mph, with gusts as high as 32 mph. Chance of precipitation is 60%. New rainfall amounts between a quarter and half of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/night/rain_showers,20/rain,60?size=medium",
+          "conditions": "Chance Light Rain",
+          "detailedForecast": "A chance of rain after 11pm. Mostly cloudy. Low around 48, with temperatures rising to around 52 overnight. South southeast wind 6 to 14 mph, with gusts as high as 30 mph. Chance of precipitation is 40%. New rainfall amounts between a quarter and half of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,20/rain,40?size=medium",
           "isDaytime": false,
-          "precipitation": 57,
-          "wind": "5 to 14 mph",
-          "windDirection": "S"
+          "precipitation": 41,
+          "wind": "6 to 14 mph",
+          "windDirection": "SSE"
         },
         {
           "name": "Saturday",
@@ -286,27 +286,27 @@
           "endTime": "2026-12-26T18:00:00-08:00",
           "temperature": 62,
           "temperatureUnit": "F",
-          "conditions": "Rain",
-          "detailedForecast": "Rain before 3pm. Mostly cloudy. High near 62, with temperatures falling to around 56 in the afternoon. Southwest wind 7 to 22 mph, with gusts as high as 39 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,100?size=medium",
+          "conditions": "Showers And Thunderstorms",
+          "detailedForecast": "Rain likely before 10am, then showers and thunderstorms between 10am and 1pm, then rain between 1pm and 5pm. Mostly cloudy. High near 62, with temperatures falling to around 56 in the afternoon. Southwest wind 6 to 24 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+          "icon": "https://api.weather.gov/icons/land/day/tsra,100?size=medium",
           "isDaytime": true,
           "precipitation": 100,
-          "wind": "7 to 22 mph",
+          "wind": "6 to 24 mph",
           "windDirection": "SW"
         },
         {
           "name": "Saturday Night",
           "startTime": "2026-12-26T18:00:00-08:00",
           "endTime": "2026-12-27T06:00:00-08:00",
-          "temperature": 40,
+          "temperature": 41,
           "temperatureUnit": "F",
           "conditions": "Mostly Clear",
-          "detailedForecast": "Mostly clear, with a low around 40. North wind 3 to 7 mph, with gusts as high as 18 mph. New rainfall amounts less than a tenth of an inch possible.",
+          "detailedForecast": "Mostly clear, with a low around 41. North northeast wind around 6 mph. New rainfall amounts less than a tenth of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
           "isDaytime": false,
-          "precipitation": 13,
-          "wind": "3 to 7 mph",
-          "windDirection": "N"
+          "precipitation": 0,
+          "wind": "6 mph",
+          "windDirection": "NNE"
         },
         {
           "name": "Sunday",
@@ -315,78 +315,78 @@
           "temperature": 62,
           "temperatureUnit": "F",
           "conditions": "Sunny",
-          "detailedForecast": "Sunny, with a high near 62. East wind 2 to 6 mph.",
+          "detailedForecast": "Sunny, with a high near 62. East wind 2 to 7 mph.",
           "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
           "isDaytime": true,
-          "precipitation": 1,
-          "wind": "2 to 6 mph",
+          "precipitation": 0,
+          "wind": "2 to 7 mph",
           "windDirection": "E"
         },
         {
           "name": "Sunday Night",
           "startTime": "2026-12-27T18:00:00-08:00",
           "endTime": "2026-12-28T06:00:00-08:00",
-          "temperature": 45,
+          "temperature": 47,
           "temperatureUnit": "F",
-          "conditions": "Partly Cloudy then Chance Light Rain",
-          "detailedForecast": "A chance of rain after 4am. Partly cloudy, with a low around 45. Chance of precipitation is 50%. New rainfall amounts between a tenth and quarter of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/night/sct/rain,50?size=medium",
+          "conditions": "Partly Cloudy then Light Rain Likely",
+          "detailedForecast": "Rain likely after 4am. Partly cloudy, with a low around 47. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/night/sct/rain,70?size=medium",
           "isDaytime": false,
-          "precipitation": 53,
-          "wind": "2 to 7 mph",
-          "windDirection": "ESE"
+          "precipitation": 73,
+          "wind": "2 to 9 mph",
+          "windDirection": "SE"
         },
         {
           "name": "Monday",
           "startTime": "2026-12-28T06:00:00-08:00",
           "endTime": "2026-12-28T18:00:00-08:00",
-          "temperature": 61,
+          "temperature": 60,
           "temperatureUnit": "F",
-          "conditions": "Rain",
-          "detailedForecast": "Rain. Mostly cloudy, with a high near 61.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,90?size=medium",
+          "conditions": "Showers And Thunderstorms",
+          "detailedForecast": "Rain likely before 10am, then showers and thunderstorms between 10am and 4pm, then rain. Cloudy, with a high near 60.",
+          "icon": "https://api.weather.gov/icons/land/day/tsra,100?size=medium",
           "isDaytime": true,
-          "precipitation": 90,
-          "wind": "7 to 16 mph",
-          "windDirection": "SSE"
+          "precipitation": 98,
+          "wind": "9 to 17 mph",
+          "windDirection": "SSW"
         },
         {
           "name": "Monday Night",
           "startTime": "2026-12-28T18:00:00-08:00",
           "endTime": "2026-12-29T06:00:00-08:00",
-          "temperature": 46,
+          "temperature": 45,
           "temperatureUnit": "F",
           "conditions": "Light Rain",
-          "detailedForecast": "Rain. Cloudy, with a low around 46.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,90/rain,80?size=medium",
+          "detailedForecast": "Rain before 10pm, then rain likely and patchy fog. Mostly cloudy, with a low around 45.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,90/rain,70?size=medium",
           "isDaytime": false,
-          "precipitation": 90,
-          "wind": "3 to 12 mph",
-          "windDirection": "SSW"
+          "precipitation": 88,
+          "wind": "2 to 12 mph",
+          "windDirection": "SW"
         },
         {
           "name": "Tuesday",
           "startTime": "2026-12-29T06:00:00-08:00",
           "endTime": "2026-12-29T18:00:00-08:00",
-          "temperature": 59,
+          "temperature": 60,
           "temperatureUnit": "F",
-          "conditions": "Rain then Showers And Thunderstorms",
-          "detailedForecast": "Rain before 4pm, then showers and thunderstorms. Cloudy, with a high near 59.",
+          "conditions": "Light Rain then Showers And Thunderstorms",
+          "detailedForecast": "Rain before 4pm, then showers and thunderstorms. Cloudy, with a high near 60.",
           "icon": "https://api.weather.gov/icons/land/day/rain,90/tsra,100?size=medium",
           "isDaytime": true,
-          "precipitation": 100,
-          "wind": "5 to 23 mph",
-          "windDirection": "S"
+          "precipitation": 99,
+          "wind": "3 to 23 mph",
+          "windDirection": "SSE"
         },
         {
           "name": "Tuesday Night",
           "startTime": "2026-12-29T18:00:00-08:00",
           "endTime": "2026-12-30T06:00:00-08:00",
-          "temperature": 49,
+          "temperature": 50,
           "temperatureUnit": "F",
-          "conditions": "Showers And Thunderstorms then Rain",
-          "detailedForecast": "Showers and thunderstorms before 10pm, then rain. Cloudy, with a low around 49.",
-          "icon": "https://api.weather.gov/icons/land/night/tsra,100/rain,100?size=medium",
+          "conditions": "Showers And Thunderstorms",
+          "detailedForecast": "Showers and thunderstorms before 4am, then rain. Cloudy, with a low around 50.",
+          "icon": "https://api.weather.gov/icons/land/night/tsra,100?size=medium",
           "isDaytime": false,
           "precipitation": 100,
           "wind": "23 to 28 mph",
@@ -403,21 +403,21 @@
           "icon": "https://api.weather.gov/icons/land/day/rain,100?size=medium",
           "isDaytime": true,
           "precipitation": 98,
-          "wind": "23 to 28 mph",
+          "wind": "24 to 28 mph",
           "windDirection": "SSW"
         },
         {
           "name": "Wednesday Night",
           "startTime": "2026-12-30T18:00:00-08:00",
           "endTime": "2026-12-31T06:00:00-08:00",
-          "temperature": 49,
+          "temperature": 48,
           "temperatureUnit": "F",
-          "conditions": "Rain",
-          "detailedForecast": "Rain. Cloudy, with a low around 49.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,90?size=medium",
+          "conditions": "Light Rain",
+          "detailedForecast": "Rain. Cloudy, with a low around 48.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,100?size=medium",
           "isDaytime": false,
-          "precipitation": 94,
-          "wind": "17 to 23 mph",
+          "precipitation": 97,
+          "wind": "16 to 24 mph",
           "windDirection": "SSW"
         },
         {
@@ -426,31 +426,61 @@
           "endTime": "2026-12-31T18:00:00-08:00",
           "temperature": 60,
           "temperatureUnit": "F",
-          "conditions": "Rain",
+          "conditions": "Light Rain",
           "detailedForecast": "Rain. Cloudy, with a high near 60.",
           "icon": "https://api.weather.gov/icons/land/day/rain,100?size=medium",
           "isDaytime": true,
-          "precipitation": 95,
-          "wind": "16 to 22 mph",
+          "precipitation": 97,
+          "wind": "16 to 20 mph",
           "windDirection": "SSW"
         },
         {
           "name": "Thursday Night",
           "startTime": "2026-12-31T18:00:00-08:00",
           "endTime": "2027-01-01T06:00:00-08:00",
-          "temperature": 46,
+          "temperature": 45,
           "temperatureUnit": "F",
           "conditions": "Rain",
-          "detailedForecast": "Rain. Cloudy, with a low around 46.",
+          "detailedForecast": "Rain. Cloudy, with a low around 45.",
           "icon": "https://api.weather.gov/icons/land/night/rain,100?size=medium",
           "isDaytime": false,
-          "precipitation": 95,
-          "wind": "14 to 18 mph",
-          "windDirection": "SSW"
+          "precipitation": 96,
+          "wind": "12 to 16 mph",
+          "windDirection": "S"
         }
       ],
       "hasActiveAlerts": true,
       "alerts": [
+        {
+          "event": "Coastal Flood Advisory",
+          "headline": "Coastal Flood Advisory issued December 25 at 1:32PM PST until December 26 at 3:00PM PST by NWS San Francisco CA",
+          "severity": "Minor",
+          "urgency": "Expected",
+          "description": "* WHAT...For the Coastal Flood Advisory, up to 2.3 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the Beach Hazards\nStatement, an increased risk for sneaker waves and strong rip\ncurrents with breaking waves of 13 to 20 ft. For the High Surf\nAdvisory, large breaking waves of 20 to 25 ft on well exposed\nbeaches.\n\n* WHERE...The Pacific Coast.\n\n* WHEN...For the Coastal Flood Advisory, until 3 PM PST\nSaturday. For the Beach Hazards Statement, through Saturday\nafternoon. For the High Surf Advisory, from 4 PM Saturday to 4\nPM PST Sunday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Large breaking waves can overpower swimmers, pulling\npeople into the sea from beaches, jetties, and rocks resulting\nin significant physical injury and increasing the risk of\ndrowning. Waves can sweep across the shoreline without\nwarning, pulling people into the sea from beaches, jetties,\nand rocks.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.3 ft above normal (8.1 ft MLLW) at 12:24 PM\nSaturday, 1.2 ft above normal (7.0 ft MLLW) at 1:20 pm Sunday,\n1.2 ft above normal (7.0 ft MLLW) at 2:20 PM Monday, 1.1 ft\nabove normal (6.9 ft MLLW) at 4:04 AM Tuesday, 2.0 ft above\nnormal (7.8 ft MLLW) at 4:49 AM Wednesday, 2.2 ft above normal\n(8.0 ft MLLW) at 5:35 AM Thursday, and 2.2 ft above normal (8.0\nft MLLW) at 6:16 AM Friday. These predictions include up to 2.1\nft of surge that will enhance the astronomical tide and flooding\nthreat. High tide varies up to 90 minutes earlier or later along\nthe Pacific Coast and through the San Francisco Bay,\nrespectively. This is still a long range forecast and it will\nchange as we get closer to the event due to pressure, storm\ntrack, wind, etc.",
+          "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nSwimmers should remain out of the water due to dangerous surf\nconditions.\n\nStay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
+          "expires": "2026-12-26T16:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.228e42efff01e2199b4de70f03adc8fe2f74a937.004.1"
+        },
+        {
+          "event": "Beach Hazards Statement",
+          "headline": "Beach Hazards Statement issued December 25 at 1:32PM PST until December 26 at 4:00PM PST by NWS San Francisco CA",
+          "severity": "Moderate",
+          "urgency": "Expected",
+          "description": "* WHAT...For the Coastal Flood Advisory, up to 2.3 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the Beach Hazards\nStatement, an increased risk for sneaker waves and strong rip\ncurrents with breaking waves of 13 to 20 ft. For the High Surf\nAdvisory, large breaking waves of 20 to 25 ft on well exposed\nbeaches.\n\n* WHERE...The Pacific Coast.\n\n* WHEN...For the Coastal Flood Advisory, until 3 PM PST\nSaturday. For the Beach Hazards Statement, through Saturday\nafternoon. For the High Surf Advisory, from 4 PM Saturday to 4\nPM PST Sunday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Large breaking waves can overpower swimmers, pulling\npeople into the sea from beaches, jetties, and rocks resulting\nin significant physical injury and increasing the risk of\ndrowning. Waves can sweep across the shoreline without\nwarning, pulling people into the sea from beaches, jetties,\nand rocks.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.3 ft above normal (8.1 ft MLLW) at 12:24 PM\nSaturday, 1.2 ft above normal (7.0 ft MLLW) at 1:20 pm Sunday,\n1.2 ft above normal (7.0 ft MLLW) at 2:20 PM Monday, 1.1 ft\nabove normal (6.9 ft MLLW) at 4:04 AM Tuesday, 2.0 ft above\nnormal (7.8 ft MLLW) at 4:49 AM Wednesday, 2.2 ft above normal\n(8.0 ft MLLW) at 5:35 AM Thursday, and 2.2 ft above normal (8.0\nft MLLW) at 6:16 AM Friday. These predictions include up to 2.1\nft of surge that will enhance the astronomical tide and flooding\nthreat. High tide varies up to 90 minutes earlier or later along\nthe Pacific Coast and through the San Francisco Bay,\nrespectively. This is still a long range forecast and it will\nchange as we get closer to the event due to pressure, storm\ntrack, wind, etc.",
+          "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nSwimmers should remain out of the water due to dangerous surf\nconditions.\n\nStay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
+          "expires": "2026-12-26T16:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.228e42efff01e2199b4de70f03adc8fe2f74a937.004.3"
+        },
+        {
+          "event": "High Surf Advisory",
+          "headline": "High Surf Advisory issued December 25 at 1:32PM PST until December 27 at 4:00PM PST by NWS San Francisco CA",
+          "severity": "Minor",
+          "urgency": "Expected",
+          "description": "* WHAT...For the Coastal Flood Advisory, up to 2.3 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the Beach Hazards\nStatement, an increased risk for sneaker waves and strong rip\ncurrents with breaking waves of 13 to 20 ft. For the High Surf\nAdvisory, large breaking waves of 20 to 25 ft on well exposed\nbeaches.\n\n* WHERE...The Pacific Coast.\n\n* WHEN...For the Coastal Flood Advisory, until 3 PM PST\nSaturday. For the Beach Hazards Statement, through Saturday\nafternoon. For the High Surf Advisory, from 4 PM Saturday to 4\nPM PST Sunday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Large breaking waves can overpower swimmers, pulling\npeople into the sea from beaches, jetties, and rocks resulting\nin significant physical injury and increasing the risk of\ndrowning. Waves can sweep across the shoreline without\nwarning, pulling people into the sea from beaches, jetties,\nand rocks.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.3 ft above normal (8.1 ft MLLW) at 12:24 PM\nSaturday, 1.2 ft above normal (7.0 ft MLLW) at 1:20 pm Sunday,\n1.2 ft above normal (7.0 ft MLLW) at 2:20 PM Monday, 1.1 ft\nabove normal (6.9 ft MLLW) at 4:04 AM Tuesday, 2.0 ft above\nnormal (7.8 ft MLLW) at 4:49 AM Wednesday, 2.2 ft above normal\n(8.0 ft MLLW) at 5:35 AM Thursday, and 2.2 ft above normal (8.0\nft MLLW) at 6:16 AM Friday. These predictions include up to 2.1\nft of surge that will enhance the astronomical tide and flooding\nthreat. High tide varies up to 90 minutes earlier or later along\nthe Pacific Coast and through the San Francisco Bay,\nrespectively. This is still a long range forecast and it will\nchange as we get closer to the event due to pressure, storm\ntrack, wind, etc.",
+          "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nSwimmers should remain out of the water due to dangerous surf\nconditions.\n\nStay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
+          "expires": "2026-12-26T16:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.228e42efff01e2199b4de70f03adc8fe2f74a937.004.2"
+        },
         {
           "event": "Wind Advisory",
           "headline": "Wind Advisory issued December 25 at 5:08AM PST until December 26 at 1:00PM PST by NWS San Francisco CA",
@@ -460,41 +490,11 @@
           "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure loose outdoor objects that could be blown around or damaged by\nthe wind.",
           "expires": "2026-12-25T23:00:00-08:00",
           "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e018a9efc2f9ee3d6049d991e87a03e449376a1.001.1"
-        },
-        {
-          "event": "Beach Hazards Statement",
-          "headline": "Beach Hazards Statement issued December 25 at 5:06AM PST until December 26 at 4:00PM PST by NWS San Francisco CA",
-          "severity": "Moderate",
-          "urgency": "Expected",
-          "description": "* WHAT...For the Coastal Flood Advisory, up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the Beach Hazards\nStatement, an increased risk for sneaker waves and strong rip\ncurrents with breaking waves of 13 to 20 ft. For the High Surf\nAdvisory, large breaking waves of 20 to 25 ft on well exposed\nbeaches.\n\n* WHERE...The Pacific Coast.\n\n* WHEN...For the Coastal Flood Advisory, until 3 PM PST Saturday.\nFor the Beach Hazards Statement, through 4 PM PST Saturday\nafternoon. For the High Surf Advisory, from 4 PM Saturday to 4\nPM PST Sunday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Large breaking waves can overpower swimmers, pulling\npeople into the sea from beaches, jetties, and rocks resulting\nin significant physical injury and increasing the risk of\ndrowning. Waves can sweep across the shoreline without\nwarning, pulling people into the sea from beaches, jetties,\nand rocks.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high\ntide is expected to be 2.2 ft above normal (8.0 ft MLLW) at\n11:30 AM Friday, 2.2 ft above normal (8.0 ft MLLW) at 12:24 PM\nSaturday, 1.2 ft above normal (7.0 ft MLLW) at 1:20 pm Sunday,\n1.2 ft above normal (7.0 ft MLLW) at 2:20 PM Monday, 1.1 ft\nabove normal (6.9 ft MLLW) at 4:04 AM Tuesday, 2.0 ft above\nnormal (7.8 ft MLLW) at 4:49 AM Wednesday, and 2.2 ft above\nnormal (8.0 ft MLLW) at 5:35 AM Thursday. These predictions\ninclude up to 2.1 ft of surge that will enhance the\nastronomical tide and flooding threat. High tide varies up to\n90 minutes earlier or later along the Pacific Coast and\nthrough the San Francisco Bay, respectively. This is still a\nlong range forecast and it will change as we get closer to the\nevent due to pressure, storm track, wind, etc.",
-          "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nSwimmers should remain out of the water due to dangerous surf\nconditions.\n\nStay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
-          "expires": "2026-12-25T15:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.303638f01cf43ba64f1bfa191c5ec616cefd0e4c.004.3"
-        },
-        {
-          "event": "High Surf Advisory",
-          "headline": "High Surf Advisory issued December 25 at 5:06AM PST until December 27 at 4:00PM PST by NWS San Francisco CA",
-          "severity": "Minor",
-          "urgency": "Expected",
-          "description": "* WHAT...For the Coastal Flood Advisory, up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the Beach Hazards\nStatement, an increased risk for sneaker waves and strong rip\ncurrents with breaking waves of 13 to 20 ft. For the High Surf\nAdvisory, large breaking waves of 20 to 25 ft on well exposed\nbeaches.\n\n* WHERE...The Pacific Coast.\n\n* WHEN...For the Coastal Flood Advisory, until 3 PM PST Saturday.\nFor the Beach Hazards Statement, through 4 PM PST Saturday\nafternoon. For the High Surf Advisory, from 4 PM Saturday to 4\nPM PST Sunday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Large breaking waves can overpower swimmers, pulling\npeople into the sea from beaches, jetties, and rocks resulting\nin significant physical injury and increasing the risk of\ndrowning. Waves can sweep across the shoreline without\nwarning, pulling people into the sea from beaches, jetties,\nand rocks.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high\ntide is expected to be 2.2 ft above normal (8.0 ft MLLW) at\n11:30 AM Friday, 2.2 ft above normal (8.0 ft MLLW) at 12:24 PM\nSaturday, 1.2 ft above normal (7.0 ft MLLW) at 1:20 pm Sunday,\n1.2 ft above normal (7.0 ft MLLW) at 2:20 PM Monday, 1.1 ft\nabove normal (6.9 ft MLLW) at 4:04 AM Tuesday, 2.0 ft above\nnormal (7.8 ft MLLW) at 4:49 AM Wednesday, and 2.2 ft above\nnormal (8.0 ft MLLW) at 5:35 AM Thursday. These predictions\ninclude up to 2.1 ft of surge that will enhance the\nastronomical tide and flooding threat. High tide varies up to\n90 minutes earlier or later along the Pacific Coast and\nthrough the San Francisco Bay, respectively. This is still a\nlong range forecast and it will change as we get closer to the\nevent due to pressure, storm track, wind, etc.",
-          "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nSwimmers should remain out of the water due to dangerous surf\nconditions.\n\nStay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
-          "expires": "2026-12-25T15:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.303638f01cf43ba64f1bfa191c5ec616cefd0e4c.004.2"
-        },
-        {
-          "event": "Coastal Flood Advisory",
-          "headline": "Coastal Flood Advisory issued December 25 at 5:06AM PST until December 26 at 3:00PM PST by NWS San Francisco CA",
-          "severity": "Minor",
-          "urgency": "Expected",
-          "description": "* WHAT...For the Coastal Flood Advisory, up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the Beach Hazards\nStatement, an increased risk for sneaker waves and strong rip\ncurrents with breaking waves of 13 to 20 ft. For the High Surf\nAdvisory, large breaking waves of 20 to 25 ft on well exposed\nbeaches.\n\n* WHERE...The Pacific Coast.\n\n* WHEN...For the Coastal Flood Advisory, until 3 PM PST Saturday.\nFor the Beach Hazards Statement, through 4 PM PST Saturday\nafternoon. For the High Surf Advisory, from 4 PM Saturday to 4\nPM PST Sunday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Large breaking waves can overpower swimmers, pulling\npeople into the sea from beaches, jetties, and rocks resulting\nin significant physical injury and increasing the risk of\ndrowning. Waves can sweep across the shoreline without\nwarning, pulling people into the sea from beaches, jetties,\nand rocks.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high\ntide is expected to be 2.2 ft above normal (8.0 ft MLLW) at\n11:30 AM Friday, 2.2 ft above normal (8.0 ft MLLW) at 12:24 PM\nSaturday, 1.2 ft above normal (7.0 ft MLLW) at 1:20 pm Sunday,\n1.2 ft above normal (7.0 ft MLLW) at 2:20 PM Monday, 1.1 ft\nabove normal (6.9 ft MLLW) at 4:04 AM Tuesday, 2.0 ft above\nnormal (7.8 ft MLLW) at 4:49 AM Wednesday, and 2.2 ft above\nnormal (8.0 ft MLLW) at 5:35 AM Thursday. These predictions\ninclude up to 2.1 ft of surge that will enhance the\nastronomical tide and flooding threat. High tide varies up to\n90 minutes earlier or later along the Pacific Coast and\nthrough the San Francisco Bay, respectively. This is still a\nlong range forecast and it will change as we get closer to the\nevent due to pressure, storm track, wind, etc.",
-          "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nSwimmers should remain out of the water due to dangerous surf\nconditions.\n\nStay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
-          "expires": "2026-12-25T15:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.303638f01cf43ba64f1bfa191c5ec616cefd0e4c.004.1"
         }
       ]
     },
     "slv": {
-      "updated": "2026-12-25T17:49:01.488Z",
+      "updated": "2026-12-25T23:00:02.374Z",
       "zone": "slv",
       "zoneName": "San Lorenzo Valley",
       "location": {
@@ -502,21 +502,21 @@
         "longitude": -122.1222
       },
       "current": {
-        "temperature": 54,
+        "temperature": 59,
         "temperatureUnit": "F",
-        "apparentTemperature": 53,
-        "conditions": "Patchy Fog then Sunny",
-        "detailedForecast": "Patchy fog before noon. Sunny. High near 61, with temperatures falling to around 56 in the afternoon. East wind around 2 mph. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "wind": "3 mph",
-        "windSpeed": 2.5,
-        "windGust": 6.5,
+        "apparentTemperature": 56,
+        "conditions": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny. High near 61, with temperatures falling to around 55 in the afternoon. Southeast wind around 2 mph. New rainfall amounts less than a tenth of an inch possible.",
+        "wind": "6 mph",
+        "windSpeed": 5.7,
+        "windGust": 8.1,
         "windDirection": "SE",
         "precipitation": 0,
-        "soilTemp": 49,
+        "soilTemp": 56,
         "soilMoisture": 0.307,
-        "humidity": 81,
-        "vapourPressureDeficit": 0.29,
-        "precipitationProbability": 1
+        "humidity": 64,
+        "vapourPressureDeficit": 0.61,
+        "precipitationProbability": 0
       },
       "rainfall": {
         "today": 0.457,
@@ -648,44 +648,44 @@
       "gardenMetrics": {
         "today": {
           "date": "2026-12-25",
-          "high": 58.7,
+          "high": 59.3,
           "low": 48.3,
           "precipitation": 0.457,
           "precipitationProbability": 93,
           "uvIndex": 3.1,
-          "evapotranspiration": 0.059,
+          "evapotranspiration": 0.062,
           "windGust": 29.5
         },
         "upcoming": [
           {
             "date": "2026-12-25",
-            "high": 58.7,
+            "high": 59.3,
             "low": 48.3,
             "precipitation": 0.457,
             "precipitationProbability": 93,
             "uvIndex": 3.1,
-            "evapotranspiration": 0.059,
+            "evapotranspiration": 0.062,
             "windGust": 29.5
           },
           {
             "date": "2026-12-26",
-            "high": 57.6,
-            "low": 45.8,
-            "precipitation": 1.618,
+            "high": 58,
+            "low": 46,
+            "precipitation": 1.933,
             "precipitationProbability": 100,
             "uvIndex": 0.25,
-            "evapotranspiration": 0.032,
-            "windGust": 39.8
+            "evapotranspiration": 0.029,
+            "windGust": 39.4
           },
           {
             "date": "2026-12-27",
             "high": 61.4,
-            "low": 45.3,
+            "low": 44.7,
             "precipitation": 0.004,
             "precipitationProbability": 5,
             "uvIndex": 3.1,
-            "evapotranspiration": 0.057,
-            "windGust": 9.6
+            "evapotranspiration": 0.061,
+            "windGust": 7.8
           },
           {
             "date": "2026-12-28",
@@ -695,54 +695,54 @@
             "precipitationProbability": 99,
             "uvIndex": 1.4,
             "evapotranspiration": 0.019,
-            "windGust": 37.8
+            "windGust": 39.4
           },
           {
             "date": "2026-12-29",
             "high": 53.6,
             "low": 46.1,
             "precipitation": 0.256,
-            "precipitationProbability": 97,
+            "precipitationProbability": 98,
             "uvIndex": 2.05,
             "evapotranspiration": 0.032,
-            "windGust": 44.5
+            "windGust": 37.1
           },
           {
             "date": "2026-12-30",
             "high": 56.2,
             "low": 51.5,
             "precipitation": 2.752,
-            "precipitationProbability": 97,
+            "precipitationProbability": 98,
             "uvIndex": 0.5,
             "evapotranspiration": 0.016,
-            "windGust": 47.4
+            "windGust": 48.8
           },
           {
             "date": "2026-12-31",
             "high": 52.5,
             "low": 47.3,
             "precipitation": 0.866,
-            "precipitationProbability": 93,
+            "precipitationProbability": 91,
             "uvIndex": 0.5,
             "evapotranspiration": 0.014,
-            "windGust": 23.3
+            "windGust": 25.1
           }
         ]
       },
       "forecast": [
         {
           "name": "Christmas Day",
-          "startTime": "2026-12-25T09:00:00-08:00",
+          "startTime": "2026-12-25T15:00:00-08:00",
           "endTime": "2026-12-25T18:00:00-08:00",
           "temperature": 61,
           "temperatureUnit": "F",
-          "conditions": "Patchy Fog then Sunny",
-          "detailedForecast": "Patchy fog before noon. Sunny. High near 61, with temperatures falling to around 56 in the afternoon. East wind around 2 mph. New rainfall amounts between a tenth and quarter of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/day/fog/few?size=medium",
+          "conditions": "Mostly Sunny",
+          "detailedForecast": "Mostly sunny. High near 61, with temperatures falling to around 55 in the afternoon. Southeast wind around 2 mph. New rainfall amounts less than a tenth of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
           "isDaytime": true,
-          "precipitation": 0,
+          "precipitation": 4,
           "wind": "2 mph",
-          "windDirection": "E"
+          "windDirection": "SE"
         },
         {
           "name": "Tonight",
@@ -750,11 +750,11 @@
           "endTime": "2026-12-26T06:00:00-08:00",
           "temperature": 47,
           "temperatureUnit": "F",
-          "conditions": "Rain Showers Likely then Chance Light Rain",
-          "detailedForecast": "Rain showers likely between 9pm and 4am, then a chance of rain. Mostly cloudy. Low around 47, with temperatures rising to around 51 overnight. South southeast wind 2 to 10 mph, with gusts as high as 30 mph. Chance of precipitation is 60%. New rainfall amounts between a half and three quarters of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/night/rain_showers,30/rain,60?size=medium",
+          "conditions": "Chance Light Rain",
+          "detailedForecast": "A chance of rain after 9pm. Mostly cloudy. Low around 47, with temperatures rising to around 51 overnight. South southeast wind 2 to 10 mph, with gusts as high as 29 mph. Chance of precipitation is 50%. New rainfall amounts between a half and three quarters of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,20/rain,50?size=medium",
           "isDaytime": false,
-          "precipitation": 60,
+          "precipitation": 52,
           "wind": "2 to 10 mph",
           "windDirection": "SSE"
         },
@@ -764,26 +764,26 @@
           "endTime": "2026-12-26T18:00:00-08:00",
           "temperature": 59,
           "temperatureUnit": "F",
-          "conditions": "Rain",
-          "detailedForecast": "Rain before 3pm. Mostly cloudy. High near 59, with temperatures falling to around 53 in the afternoon. Southwest wind 3 to 13 mph, with gusts as high as 31 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,100?size=medium",
+          "conditions": "Showers And Thunderstorms",
+          "detailedForecast": "Rain before 10am, then showers and thunderstorms between 10am and 1pm, then rain between 1pm and 5pm. Mostly cloudy. High near 59, with temperatures falling to around 54 in the afternoon. Southwest wind 2 to 15 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+          "icon": "https://api.weather.gov/icons/land/day/tsra,100?size=medium",
           "isDaytime": true,
           "precipitation": 100,
-          "wind": "3 to 13 mph",
+          "wind": "2 to 15 mph",
           "windDirection": "SW"
         },
         {
           "name": "Saturday Night",
           "startTime": "2026-12-26T18:00:00-08:00",
           "endTime": "2026-12-27T06:00:00-08:00",
-          "temperature": 39,
+          "temperature": 38,
           "temperatureUnit": "F",
           "conditions": "Areas Of Fog",
-          "detailedForecast": "Areas of fog after 8pm. Mostly clear, with a low around 39. North wind 0 to 3 mph. New rainfall amounts less than a tenth of an inch possible.",
+          "detailedForecast": "Areas of fog after 7pm. Mostly clear, with a low around 38. North wind around 2 mph. New rainfall amounts less than a tenth of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/night/fog?size=medium",
           "isDaytime": false,
-          "precipitation": 12,
-          "wind": "0 to 3 mph",
+          "precipitation": 2,
+          "wind": "2 mph",
           "windDirection": "N"
         },
         {
@@ -792,11 +792,11 @@
           "endTime": "2026-12-27T18:00:00-08:00",
           "temperature": 62,
           "temperatureUnit": "F",
-          "conditions": "Patchy Fog then Sunny",
-          "detailedForecast": "Patchy fog before 10am. Sunny, with a high near 62. East wind around 2 mph.",
+          "conditions": "Areas Of Fog then Sunny",
+          "detailedForecast": "Areas of fog before 10am. Sunny, with a high near 62. East wind around 2 mph.",
           "icon": "https://api.weather.gov/icons/land/day/fog/few?size=medium",
           "isDaytime": true,
-          "precipitation": 1,
+          "precipitation": 0,
           "wind": "2 mph",
           "windDirection": "E"
         },
@@ -804,15 +804,15 @@
           "name": "Sunday Night",
           "startTime": "2026-12-27T18:00:00-08:00",
           "endTime": "2026-12-28T06:00:00-08:00",
-          "temperature": 43,
+          "temperature": 45,
           "temperatureUnit": "F",
-          "conditions": "Partly Cloudy then Light Rain Likely",
-          "detailedForecast": "Rain likely after 4am. Partly cloudy, with a low around 43. Chance of precipitation is 60%. New rainfall amounts between a tenth and quarter of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/night/sct/rain,60?size=medium",
+          "conditions": "Patchy Fog then Light Rain",
+          "detailedForecast": "Patchy fog between 7pm and 10pm, then rain. Partly cloudy, with a low around 45. Chance of precipitation is 80%. New rainfall amounts between a quarter and half of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/night/fog/rain,80?size=medium",
           "isDaytime": false,
-          "precipitation": 55,
-          "wind": "1 to 6 mph",
-          "windDirection": "SE"
+          "precipitation": 75,
+          "wind": "1 to 7 mph",
+          "windDirection": "SSE"
         },
         {
           "name": "Monday",
@@ -820,13 +820,13 @@
           "endTime": "2026-12-28T18:00:00-08:00",
           "temperature": 58,
           "temperatureUnit": "F",
-          "conditions": "Rain",
-          "detailedForecast": "Rain. Mostly cloudy, with a high near 58.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,90?size=medium",
+          "conditions": "Showers And Thunderstorms",
+          "detailedForecast": "Rain before 10am, then showers and thunderstorms between 10am and 4pm, then rain. Cloudy, with a high near 58.",
+          "icon": "https://api.weather.gov/icons/land/day/tsra,100?size=medium",
           "isDaytime": true,
-          "precipitation": 88,
-          "wind": "5 to 9 mph",
-          "windDirection": "S"
+          "precipitation": 99,
+          "wind": "5 to 10 mph",
+          "windDirection": "SSW"
         },
         {
           "name": "Monday Night",
@@ -835,39 +835,39 @@
           "temperature": 42,
           "temperatureUnit": "F",
           "conditions": "Light Rain",
-          "detailedForecast": "Rain before 11pm, then rain and patchy fog. Mostly cloudy, with a low around 42.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,90/rain,80?size=medium",
+          "detailedForecast": "Rain before midnight, then rain likely and patchy fog. Mostly cloudy, with a low around 42.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,90/rain,70?size=medium",
           "isDaytime": false,
-          "precipitation": 88,
-          "wind": "5 mph",
+          "precipitation": 89,
+          "wind": "1 to 5 mph",
           "windDirection": "SSW"
         },
         {
           "name": "Tuesday",
           "startTime": "2026-12-29T06:00:00-08:00",
           "endTime": "2026-12-29T18:00:00-08:00",
-          "temperature": 57,
+          "temperature": 58,
           "temperatureUnit": "F",
           "conditions": "Rain then Showers And Thunderstorms",
-          "detailedForecast": "Rain and patchy fog before 4pm, then showers and thunderstorms. Cloudy, with a high near 57.",
+          "detailedForecast": "Rain and patchy fog before 4pm, then showers and thunderstorms. Cloudy, with a high near 58.",
           "icon": "https://api.weather.gov/icons/land/day/rain,90/tsra,100?size=medium",
           "isDaytime": true,
           "precipitation": 99,
-          "wind": "3 to 14 mph",
+          "wind": "2 to 15 mph",
           "windDirection": "S"
         },
         {
           "name": "Tuesday Night",
           "startTime": "2026-12-29T18:00:00-08:00",
           "endTime": "2026-12-30T06:00:00-08:00",
-          "temperature": 46,
+          "temperature": 47,
           "temperatureUnit": "F",
           "conditions": "Showers And Thunderstorms then Rain",
-          "detailedForecast": "Showers and thunderstorms before 10pm, then rain. Cloudy, with a low around 46.",
+          "detailedForecast": "Showers and thunderstorms before 10pm, then rain. Cloudy, with a low around 47.",
           "icon": "https://api.weather.gov/icons/land/night/tsra,100/rain,100?size=medium",
           "isDaytime": false,
-          "precipitation": 100,
-          "wind": "14 to 21 mph",
+          "precipitation": 99,
+          "wind": "15 to 22 mph",
           "windDirection": "S"
         },
         {
@@ -880,7 +880,7 @@
           "detailedForecast": "Rain. Cloudy, with a high near 60.",
           "icon": "https://api.weather.gov/icons/land/day/rain,100?size=medium",
           "isDaytime": true,
-          "precipitation": 97,
+          "precipitation": 98,
           "wind": "12 to 20 mph",
           "windDirection": "SSW"
         },
@@ -888,13 +888,13 @@
           "name": "Wednesday Night",
           "startTime": "2026-12-30T18:00:00-08:00",
           "endTime": "2026-12-31T06:00:00-08:00",
-          "temperature": 46,
+          "temperature": 45,
           "temperatureUnit": "F",
-          "conditions": "Rain",
-          "detailedForecast": "Rain. Cloudy, with a low around 46.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,90?size=medium",
+          "conditions": "Light Rain",
+          "detailedForecast": "Rain. Cloudy, with a low around 45.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,90/rain,100?size=medium",
           "isDaytime": false,
-          "precipitation": 93,
+          "precipitation": 96,
           "wind": "13 mph",
           "windDirection": "SSW"
         },
@@ -902,36 +902,36 @@
           "name": "Thursday",
           "startTime": "2026-12-31T06:00:00-08:00",
           "endTime": "2026-12-31T18:00:00-08:00",
-          "temperature": 58,
+          "temperature": 57,
           "temperatureUnit": "F",
-          "conditions": "Rain",
-          "detailedForecast": "Rain. Cloudy, with a high near 58.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,90/rain,100?size=medium",
+          "conditions": "Light Rain",
+          "detailedForecast": "Rain. Cloudy, with a high near 57.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,100?size=medium",
           "isDaytime": true,
-          "precipitation": 95,
-          "wind": "12 mph",
+          "precipitation": 96,
+          "wind": "10 mph",
           "windDirection": "SSW"
         },
         {
           "name": "Thursday Night",
           "startTime": "2026-12-31T18:00:00-08:00",
           "endTime": "2027-01-01T06:00:00-08:00",
-          "temperature": 43,
+          "temperature": 42,
           "temperatureUnit": "F",
           "conditions": "Rain",
-          "detailedForecast": "Rain. Cloudy, with a low around 43.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,100/rain,90?size=medium",
+          "detailedForecast": "Rain. Cloudy, with a low around 42.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,100?size=medium",
           "isDaytime": false,
           "precipitation": 95,
           "wind": "9 mph",
-          "windDirection": "SSW"
+          "windDirection": "S"
         }
       ],
       "hasActiveAlerts": false,
       "alerts": []
     },
     "watsonville": {
-      "updated": "2026-12-25T17:49:01.488Z",
+      "updated": "2026-12-25T23:00:02.374Z",
       "zone": "watsonville",
       "zoneName": "Watsonville",
       "location": {
@@ -939,21 +939,21 @@
         "longitude": -121.7569
       },
       "current": {
-        "temperature": 55,
+        "temperature": 61,
         "temperatureUnit": "F",
-        "apparentTemperature": 52,
-        "conditions": "Sunny",
-        "detailedForecast": "Sunny. High near 62, with temperatures falling to around 58 in the afternoon. East wind around 6 mph. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "wind": "6 mph",
-        "windSpeed": 6.2,
-        "windGust": 11,
+        "apparentTemperature": 58,
+        "conditions": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny. High near 62, with temperatures falling to around 58 in the afternoon. East wind around 6 mph.",
+        "wind": "5 mph",
+        "windSpeed": 5,
+        "windGust": 7.8,
         "windDirection": "E",
         "precipitation": 0,
-        "soilTemp": 47,
-        "soilMoisture": 0.308,
-        "humidity": 87,
-        "vapourPressureDeficit": 0.15,
-        "precipitationProbability": 7
+        "soilTemp": 57,
+        "soilMoisture": 0.319,
+        "humidity": 64,
+        "vapourPressureDeficit": 0.66,
+        "precipitationProbability": 0
       },
       "rainfall": {
         "today": 0.476,
@@ -1085,74 +1085,74 @@
       "gardenMetrics": {
         "today": {
           "date": "2026-12-25",
-          "high": 61.1,
+          "high": 61,
           "low": 47.6,
           "precipitation": 0.476,
           "precipitationProbability": 69,
           "uvIndex": 3.15,
-          "evapotranspiration": 0.056,
+          "evapotranspiration": 0.057,
           "windGust": 22.8
         },
         "upcoming": [
           {
             "date": "2026-12-25",
-            "high": 61.1,
+            "high": 61,
             "low": 47.6,
             "precipitation": 0.476,
             "precipitationProbability": 69,
             "uvIndex": 3.15,
-            "evapotranspiration": 0.056,
+            "evapotranspiration": 0.057,
             "windGust": 22.8
           },
           {
             "date": "2026-12-26",
-            "high": 58.6,
-            "low": 45.7,
-            "precipitation": 1.358,
+            "high": 58.2,
+            "low": 46.4,
+            "precipitation": 0.606,
             "precipitationProbability": 100,
             "uvIndex": 0.95,
-            "evapotranspiration": 0.022,
-            "windGust": 36.7
+            "evapotranspiration": 0.021,
+            "windGust": 35.8
           },
           {
             "date": "2026-12-27",
             "high": 63.2,
-            "low": 44.6,
+            "low": 41.6,
             "precipitation": 0,
             "precipitationProbability": 1,
             "uvIndex": 3.1,
-            "evapotranspiration": 0.055,
-            "windGust": 9.4
+            "evapotranspiration": 0.057,
+            "windGust": 12.4
           },
           {
             "date": "2026-12-28",
             "high": 59.3,
             "low": 46.7,
             "precipitation": 0.516,
-            "precipitationProbability": 92,
+            "precipitationProbability": 95,
             "uvIndex": 2.2,
             "evapotranspiration": 0.036,
-            "windGust": 27.3
+            "windGust": 31.8
           },
           {
             "date": "2026-12-29",
             "high": 56.3,
             "low": 46.9,
             "precipitation": 0.071,
-            "precipitationProbability": 97,
+            "precipitationProbability": 96,
             "uvIndex": 2.65,
             "evapotranspiration": 0.04,
-            "windGust": 34.7
+            "windGust": 18.8
           },
           {
             "date": "2026-12-30",
             "high": 59.1,
             "low": 49.4,
             "precipitation": 2.236,
-            "precipitationProbability": 97,
+            "precipitationProbability": 98,
             "uvIndex": 0.4,
             "evapotranspiration": 0.036,
-            "windGust": 45.4
+            "windGust": 44.5
           },
           {
             "date": "2026-12-31",
@@ -1162,20 +1162,20 @@
             "precipitationProbability": 89,
             "uvIndex": 0.65,
             "evapotranspiration": 0.022,
-            "windGust": 20.1
+            "windGust": 25.7
           }
         ]
       },
       "forecast": [
         {
           "name": "Christmas Day",
-          "startTime": "2026-12-25T09:00:00-08:00",
+          "startTime": "2026-12-25T15:00:00-08:00",
           "endTime": "2026-12-25T18:00:00-08:00",
           "temperature": 62,
           "temperatureUnit": "F",
-          "conditions": "Sunny",
-          "detailedForecast": "Sunny. High near 62, with temperatures falling to around 58 in the afternoon. East wind around 6 mph. New rainfall amounts between a tenth and quarter of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+          "conditions": "Mostly Sunny",
+          "detailedForecast": "Mostly sunny. High near 62, with temperatures falling to around 58 in the afternoon. East wind around 6 mph.",
+          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
           "isDaytime": true,
           "precipitation": 0,
           "wind": "6 mph",
@@ -1188,40 +1188,40 @@
           "temperature": 46,
           "temperatureUnit": "F",
           "conditions": "Mostly Cloudy then Chance Light Rain",
-          "detailedForecast": "A chance of rain showers between 1am and 4am, then a chance of rain. Mostly cloudy. Low around 46, with temperatures rising to around 50 overnight. East southeast wind around 7 mph, with gusts as high as 23 mph. Chance of precipitation is 40%. New rainfall amounts between a tenth and quarter of an inch possible.",
+          "detailedForecast": "A chance of rain after 1am. Mostly cloudy. Low around 46, with temperatures rising to around 50 overnight. Southeast wind around 7 mph, with gusts as high as 23 mph. Chance of precipitation is 40%. New rainfall amounts between a tenth and quarter of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/night/bkn/rain,40?size=medium",
           "isDaytime": false,
-          "precipitation": 41,
+          "precipitation": 42,
           "wind": "7 mph",
-          "windDirection": "ESE"
+          "windDirection": "SE"
         },
         {
           "name": "Saturday",
           "startTime": "2026-12-26T06:00:00-08:00",
           "endTime": "2026-12-26T18:00:00-08:00",
-          "temperature": 60,
+          "temperature": 61,
           "temperatureUnit": "F",
-          "conditions": "Rain",
-          "detailedForecast": "Rain. Mostly cloudy. High near 60, with temperatures falling to around 56 in the afternoon. South southwest wind 7 to 17 mph, with gusts as high as 33 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,100?size=medium",
+          "conditions": "Showers And Thunderstorms",
+          "detailedForecast": "A chance of rain before 10am, then showers and thunderstorms between 10am and 4pm, then a chance of rain. Mostly cloudy. High near 61, with temperatures falling to around 57 in the afternoon. South southwest wind 7 to 20 mph, with gusts as high as 36 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
+          "icon": "https://api.weather.gov/icons/land/day/tsra,100?size=medium",
           "isDaytime": true,
           "precipitation": 100,
-          "wind": "7 to 17 mph",
+          "wind": "7 to 20 mph",
           "windDirection": "SSW"
         },
         {
           "name": "Saturday Night",
           "startTime": "2026-12-26T18:00:00-08:00",
           "endTime": "2026-12-27T06:00:00-08:00",
-          "temperature": 40,
+          "temperature": 41,
           "temperatureUnit": "F",
-          "conditions": "Slight Chance Light Rain then Mostly Clear",
-          "detailedForecast": "A slight chance of rain before 10pm. Mostly clear, with a low around 40. North wind 3 to 7 mph, with gusts as high as 18 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,20/few?size=medium",
+          "conditions": "Mostly Clear",
+          "detailedForecast": "Mostly clear, with a low around 41. North northeast wind 3 to 7 mph, with gusts as high as 18 mph. New rainfall amounts less than a tenth of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
           "isDaytime": false,
-          "precipitation": 16,
+          "precipitation": 0,
           "wind": "3 to 7 mph",
-          "windDirection": "N"
+          "windDirection": "NNE"
         },
         {
           "name": "Sunday",
@@ -1241,13 +1241,13 @@
           "name": "Sunday Night",
           "startTime": "2026-12-27T18:00:00-08:00",
           "endTime": "2026-12-28T06:00:00-08:00",
-          "temperature": 42,
+          "temperature": 44,
           "temperatureUnit": "F",
           "conditions": "Partly Cloudy then Chance Light Rain",
-          "detailedForecast": "A chance of rain after 4am. Partly cloudy, with a low around 42. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/night/sct/rain,30?size=medium",
+          "detailedForecast": "A chance of rain after 4am. Partly cloudy, with a low around 44. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/night/sct/rain,50?size=medium",
           "isDaytime": false,
-          "precipitation": 34,
+          "precipitation": 54,
           "wind": "2 to 6 mph",
           "windDirection": "E"
         },
@@ -1257,13 +1257,13 @@
           "endTime": "2026-12-28T18:00:00-08:00",
           "temperature": 60,
           "temperatureUnit": "F",
-          "conditions": "Light Rain",
+          "conditions": "Rain",
           "detailedForecast": "Rain. Mostly cloudy, with a high near 60.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,80/rain,90?size=medium",
+          "icon": "https://api.weather.gov/icons/land/day/rain,90?size=medium",
           "isDaytime": true,
-          "precipitation": 89,
-          "wind": "5 to 9 mph",
-          "windDirection": "SE"
+          "precipitation": 93,
+          "wind": "5 to 14 mph",
+          "windDirection": "SSE"
         },
         {
           "name": "Monday Night",
@@ -1272,11 +1272,11 @@
           "temperature": 44,
           "temperatureUnit": "F",
           "conditions": "Light Rain",
-          "detailedForecast": "Rain. Mostly cloudy, with a low around 44.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,90/rain,70?size=medium",
+          "detailedForecast": "Rain before 1am, then a chance of rain and patchy fog. Mostly cloudy, with a low around 44.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,90/rain,50?size=medium",
           "isDaytime": false,
-          "precipitation": 89,
-          "wind": "3 to 9 mph",
+          "precipitation": 93,
+          "wind": "2 to 12 mph",
           "windDirection": "S"
         },
         {
@@ -1285,26 +1285,26 @@
           "endTime": "2026-12-29T18:00:00-08:00",
           "temperature": 59,
           "temperatureUnit": "F",
-          "conditions": "Rain",
-          "detailedForecast": "Rain. Cloudy, with a high near 59.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,90/rain,100?size=medium",
+          "conditions": "Light Rain then Showers And Thunderstorms",
+          "detailedForecast": "Rain before 4pm, then showers and thunderstorms. Cloudy, with a high near 59.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,80/tsra,100?size=medium",
           "isDaytime": true,
           "precipitation": 97,
-          "wind": "3 to 17 mph",
-          "windDirection": "S"
+          "wind": "3 to 16 mph",
+          "windDirection": "SE"
         },
         {
           "name": "Tuesday Night",
           "startTime": "2026-12-29T18:00:00-08:00",
           "endTime": "2026-12-30T06:00:00-08:00",
-          "temperature": 48,
+          "temperature": 49,
           "temperatureUnit": "F",
           "conditions": "Showers And Thunderstorms",
-          "detailedForecast": "Rain before 10pm, then showers and thunderstorms between 10pm and 4am, then rain. Cloudy, with a low around 48.",
+          "detailedForecast": "Showers and thunderstorms before 4am, then rain. Cloudy, with a low around 49.",
           "icon": "https://api.weather.gov/icons/land/night/tsra,100?size=medium",
           "isDaytime": false,
           "precipitation": 99,
-          "wind": "17 to 21 mph",
+          "wind": "16 to 21 mph",
           "windDirection": "S"
         },
         {
@@ -1317,7 +1317,7 @@
           "detailedForecast": "Rain. Cloudy, with a high near 62.",
           "icon": "https://api.weather.gov/icons/land/day/rain,100?size=medium",
           "isDaytime": true,
-          "precipitation": 99,
+          "precipitation": 98,
           "wind": "18 to 24 mph",
           "windDirection": "SSW"
         },
@@ -1325,47 +1325,77 @@
           "name": "Wednesday Night",
           "startTime": "2026-12-30T18:00:00-08:00",
           "endTime": "2026-12-31T06:00:00-08:00",
-          "temperature": 48,
+          "temperature": 47,
           "temperatureUnit": "F",
           "conditions": "Light Rain",
-          "detailedForecast": "Rain. Cloudy, with a low around 48.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,90?size=medium",
+          "detailedForecast": "Rain. Cloudy, with a low around 47.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,90/rain,100?size=medium",
           "isDaytime": false,
-          "precipitation": 92,
-          "wind": "14 to 20 mph",
+          "precipitation": 95,
+          "wind": "13 to 22 mph",
           "windDirection": "SSW"
         },
         {
           "name": "Thursday",
           "startTime": "2026-12-31T06:00:00-08:00",
           "endTime": "2026-12-31T18:00:00-08:00",
-          "temperature": 61,
+          "temperature": 60,
           "temperatureUnit": "F",
-          "conditions": "Rain",
-          "detailedForecast": "Rain. Cloudy, with a high near 61.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,90?size=medium",
+          "conditions": "Light Rain",
+          "detailedForecast": "Rain. Cloudy, with a high near 60.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,100?size=medium",
           "isDaytime": true,
-          "precipitation": 93,
-          "wind": "14 to 21 mph",
+          "precipitation": 95,
+          "wind": "13 to 20 mph",
           "windDirection": "SSW"
         },
         {
           "name": "Thursday Night",
           "startTime": "2026-12-31T18:00:00-08:00",
           "endTime": "2027-01-01T06:00:00-08:00",
-          "temperature": 45,
+          "temperature": 44,
           "temperatureUnit": "F",
-          "conditions": "Rain",
-          "detailedForecast": "Rain. Cloudy, with a low around 45.",
+          "conditions": "Light Rain",
+          "detailedForecast": "Rain. Cloudy, with a low around 44.",
           "icon": "https://api.weather.gov/icons/land/night/rain,90?size=medium",
           "isDaytime": false,
-          "precipitation": 93,
-          "wind": "13 to 18 mph",
+          "precipitation": 91,
+          "wind": "7 to 14 mph",
           "windDirection": "SSW"
         }
       ],
       "hasActiveAlerts": true,
       "alerts": [
+        {
+          "event": "Coastal Flood Advisory",
+          "headline": "Coastal Flood Advisory issued December 25 at 1:32PM PST until December 26 at 3:00PM PST by NWS San Francisco CA",
+          "severity": "Minor",
+          "urgency": "Expected",
+          "description": "* WHAT...For the Coastal Flood Advisory, up to 2.3 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the Beach Hazards\nStatement, an increased risk for sneaker waves and strong rip\ncurrents with breaking waves of 13 to 20 ft. For the High Surf\nAdvisory, large breaking waves of 20 to 25 ft on well exposed\nbeaches.\n\n* WHERE...The Pacific Coast.\n\n* WHEN...For the Coastal Flood Advisory, until 3 PM PST\nSaturday. For the Beach Hazards Statement, through Saturday\nafternoon. For the High Surf Advisory, from 4 PM Saturday to 4\nPM PST Sunday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Large breaking waves can overpower swimmers, pulling\npeople into the sea from beaches, jetties, and rocks resulting\nin significant physical injury and increasing the risk of\ndrowning. Waves can sweep across the shoreline without\nwarning, pulling people into the sea from beaches, jetties,\nand rocks.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.3 ft above normal (8.1 ft MLLW) at 12:24 PM\nSaturday, 1.2 ft above normal (7.0 ft MLLW) at 1:20 pm Sunday,\n1.2 ft above normal (7.0 ft MLLW) at 2:20 PM Monday, 1.1 ft\nabove normal (6.9 ft MLLW) at 4:04 AM Tuesday, 2.0 ft above\nnormal (7.8 ft MLLW) at 4:49 AM Wednesday, 2.2 ft above normal\n(8.0 ft MLLW) at 5:35 AM Thursday, and 2.2 ft above normal (8.0\nft MLLW) at 6:16 AM Friday. These predictions include up to 2.1\nft of surge that will enhance the astronomical tide and flooding\nthreat. High tide varies up to 90 minutes earlier or later along\nthe Pacific Coast and through the San Francisco Bay,\nrespectively. This is still a long range forecast and it will\nchange as we get closer to the event due to pressure, storm\ntrack, wind, etc.",
+          "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nSwimmers should remain out of the water due to dangerous surf\nconditions.\n\nStay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
+          "expires": "2026-12-26T16:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.228e42efff01e2199b4de70f03adc8fe2f74a937.004.1"
+        },
+        {
+          "event": "Beach Hazards Statement",
+          "headline": "Beach Hazards Statement issued December 25 at 1:32PM PST until December 26 at 4:00PM PST by NWS San Francisco CA",
+          "severity": "Moderate",
+          "urgency": "Expected",
+          "description": "* WHAT...For the Coastal Flood Advisory, up to 2.3 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the Beach Hazards\nStatement, an increased risk for sneaker waves and strong rip\ncurrents with breaking waves of 13 to 20 ft. For the High Surf\nAdvisory, large breaking waves of 20 to 25 ft on well exposed\nbeaches.\n\n* WHERE...The Pacific Coast.\n\n* WHEN...For the Coastal Flood Advisory, until 3 PM PST\nSaturday. For the Beach Hazards Statement, through Saturday\nafternoon. For the High Surf Advisory, from 4 PM Saturday to 4\nPM PST Sunday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Large breaking waves can overpower swimmers, pulling\npeople into the sea from beaches, jetties, and rocks resulting\nin significant physical injury and increasing the risk of\ndrowning. Waves can sweep across the shoreline without\nwarning, pulling people into the sea from beaches, jetties,\nand rocks.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.3 ft above normal (8.1 ft MLLW) at 12:24 PM\nSaturday, 1.2 ft above normal (7.0 ft MLLW) at 1:20 pm Sunday,\n1.2 ft above normal (7.0 ft MLLW) at 2:20 PM Monday, 1.1 ft\nabove normal (6.9 ft MLLW) at 4:04 AM Tuesday, 2.0 ft above\nnormal (7.8 ft MLLW) at 4:49 AM Wednesday, 2.2 ft above normal\n(8.0 ft MLLW) at 5:35 AM Thursday, and 2.2 ft above normal (8.0\nft MLLW) at 6:16 AM Friday. These predictions include up to 2.1\nft of surge that will enhance the astronomical tide and flooding\nthreat. High tide varies up to 90 minutes earlier or later along\nthe Pacific Coast and through the San Francisco Bay,\nrespectively. This is still a long range forecast and it will\nchange as we get closer to the event due to pressure, storm\ntrack, wind, etc.",
+          "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nSwimmers should remain out of the water due to dangerous surf\nconditions.\n\nStay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
+          "expires": "2026-12-26T16:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.228e42efff01e2199b4de70f03adc8fe2f74a937.004.3"
+        },
+        {
+          "event": "High Surf Advisory",
+          "headline": "High Surf Advisory issued December 25 at 1:32PM PST until December 27 at 4:00PM PST by NWS San Francisco CA",
+          "severity": "Minor",
+          "urgency": "Expected",
+          "description": "* WHAT...For the Coastal Flood Advisory, up to 2.3 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the Beach Hazards\nStatement, an increased risk for sneaker waves and strong rip\ncurrents with breaking waves of 13 to 20 ft. For the High Surf\nAdvisory, large breaking waves of 20 to 25 ft on well exposed\nbeaches.\n\n* WHERE...The Pacific Coast.\n\n* WHEN...For the Coastal Flood Advisory, until 3 PM PST\nSaturday. For the Beach Hazards Statement, through Saturday\nafternoon. For the High Surf Advisory, from 4 PM Saturday to 4\nPM PST Sunday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Large breaking waves can overpower swimmers, pulling\npeople into the sea from beaches, jetties, and rocks resulting\nin significant physical injury and increasing the risk of\ndrowning. Waves can sweep across the shoreline without\nwarning, pulling people into the sea from beaches, jetties,\nand rocks.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.3 ft above normal (8.1 ft MLLW) at 12:24 PM\nSaturday, 1.2 ft above normal (7.0 ft MLLW) at 1:20 pm Sunday,\n1.2 ft above normal (7.0 ft MLLW) at 2:20 PM Monday, 1.1 ft\nabove normal (6.9 ft MLLW) at 4:04 AM Tuesday, 2.0 ft above\nnormal (7.8 ft MLLW) at 4:49 AM Wednesday, 2.2 ft above normal\n(8.0 ft MLLW) at 5:35 AM Thursday, and 2.2 ft above normal (8.0\nft MLLW) at 6:16 AM Friday. These predictions include up to 2.1\nft of surge that will enhance the astronomical tide and flooding\nthreat. High tide varies up to 90 minutes earlier or later along\nthe Pacific Coast and through the San Francisco Bay,\nrespectively. This is still a long range forecast and it will\nchange as we get closer to the event due to pressure, storm\ntrack, wind, etc.",
+          "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nSwimmers should remain out of the water due to dangerous surf\nconditions.\n\nStay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
+          "expires": "2026-12-26T16:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.228e42efff01e2199b4de70f03adc8fe2f74a937.004.2"
+        },
         {
           "event": "Wind Advisory",
           "headline": "Wind Advisory issued December 25 at 5:08AM PST until December 26 at 1:00PM PST by NWS San Francisco CA",
@@ -1375,36 +1405,6 @@
           "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure loose outdoor objects that could be blown around or damaged by\nthe wind.",
           "expires": "2026-12-25T23:00:00-08:00",
           "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e018a9efc2f9ee3d6049d991e87a03e449376a1.001.1"
-        },
-        {
-          "event": "Beach Hazards Statement",
-          "headline": "Beach Hazards Statement issued December 25 at 5:06AM PST until December 26 at 4:00PM PST by NWS San Francisco CA",
-          "severity": "Moderate",
-          "urgency": "Expected",
-          "description": "* WHAT...For the Coastal Flood Advisory, up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the Beach Hazards\nStatement, an increased risk for sneaker waves and strong rip\ncurrents with breaking waves of 13 to 20 ft. For the High Surf\nAdvisory, large breaking waves of 20 to 25 ft on well exposed\nbeaches.\n\n* WHERE...The Pacific Coast.\n\n* WHEN...For the Coastal Flood Advisory, until 3 PM PST Saturday.\nFor the Beach Hazards Statement, through 4 PM PST Saturday\nafternoon. For the High Surf Advisory, from 4 PM Saturday to 4\nPM PST Sunday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Large breaking waves can overpower swimmers, pulling\npeople into the sea from beaches, jetties, and rocks resulting\nin significant physical injury and increasing the risk of\ndrowning. Waves can sweep across the shoreline without\nwarning, pulling people into the sea from beaches, jetties,\nand rocks.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high\ntide is expected to be 2.2 ft above normal (8.0 ft MLLW) at\n11:30 AM Friday, 2.2 ft above normal (8.0 ft MLLW) at 12:24 PM\nSaturday, 1.2 ft above normal (7.0 ft MLLW) at 1:20 pm Sunday,\n1.2 ft above normal (7.0 ft MLLW) at 2:20 PM Monday, 1.1 ft\nabove normal (6.9 ft MLLW) at 4:04 AM Tuesday, 2.0 ft above\nnormal (7.8 ft MLLW) at 4:49 AM Wednesday, and 2.2 ft above\nnormal (8.0 ft MLLW) at 5:35 AM Thursday. These predictions\ninclude up to 2.1 ft of surge that will enhance the\nastronomical tide and flooding threat. High tide varies up to\n90 minutes earlier or later along the Pacific Coast and\nthrough the San Francisco Bay, respectively. This is still a\nlong range forecast and it will change as we get closer to the\nevent due to pressure, storm track, wind, etc.",
-          "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nSwimmers should remain out of the water due to dangerous surf\nconditions.\n\nStay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
-          "expires": "2026-12-25T15:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.303638f01cf43ba64f1bfa191c5ec616cefd0e4c.004.3"
-        },
-        {
-          "event": "High Surf Advisory",
-          "headline": "High Surf Advisory issued December 25 at 5:06AM PST until December 27 at 4:00PM PST by NWS San Francisco CA",
-          "severity": "Minor",
-          "urgency": "Expected",
-          "description": "* WHAT...For the Coastal Flood Advisory, up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the Beach Hazards\nStatement, an increased risk for sneaker waves and strong rip\ncurrents with breaking waves of 13 to 20 ft. For the High Surf\nAdvisory, large breaking waves of 20 to 25 ft on well exposed\nbeaches.\n\n* WHERE...The Pacific Coast.\n\n* WHEN...For the Coastal Flood Advisory, until 3 PM PST Saturday.\nFor the Beach Hazards Statement, through 4 PM PST Saturday\nafternoon. For the High Surf Advisory, from 4 PM Saturday to 4\nPM PST Sunday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Large breaking waves can overpower swimmers, pulling\npeople into the sea from beaches, jetties, and rocks resulting\nin significant physical injury and increasing the risk of\ndrowning. Waves can sweep across the shoreline without\nwarning, pulling people into the sea from beaches, jetties,\nand rocks.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high\ntide is expected to be 2.2 ft above normal (8.0 ft MLLW) at\n11:30 AM Friday, 2.2 ft above normal (8.0 ft MLLW) at 12:24 PM\nSaturday, 1.2 ft above normal (7.0 ft MLLW) at 1:20 pm Sunday,\n1.2 ft above normal (7.0 ft MLLW) at 2:20 PM Monday, 1.1 ft\nabove normal (6.9 ft MLLW) at 4:04 AM Tuesday, 2.0 ft above\nnormal (7.8 ft MLLW) at 4:49 AM Wednesday, and 2.2 ft above\nnormal (8.0 ft MLLW) at 5:35 AM Thursday. These predictions\ninclude up to 2.1 ft of surge that will enhance the\nastronomical tide and flooding threat. High tide varies up to\n90 minutes earlier or later along the Pacific Coast and\nthrough the San Francisco Bay, respectively. This is still a\nlong range forecast and it will change as we get closer to the\nevent due to pressure, storm track, wind, etc.",
-          "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nSwimmers should remain out of the water due to dangerous surf\nconditions.\n\nStay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
-          "expires": "2026-12-25T15:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.303638f01cf43ba64f1bfa191c5ec616cefd0e4c.004.2"
-        },
-        {
-          "event": "Coastal Flood Advisory",
-          "headline": "Coastal Flood Advisory issued December 25 at 5:06AM PST until December 26 at 3:00PM PST by NWS San Francisco CA",
-          "severity": "Minor",
-          "urgency": "Expected",
-          "description": "* WHAT...For the Coastal Flood Advisory, up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the Beach Hazards\nStatement, an increased risk for sneaker waves and strong rip\ncurrents with breaking waves of 13 to 20 ft. For the High Surf\nAdvisory, large breaking waves of 20 to 25 ft on well exposed\nbeaches.\n\n* WHERE...The Pacific Coast.\n\n* WHEN...For the Coastal Flood Advisory, until 3 PM PST Saturday.\nFor the Beach Hazards Statement, through 4 PM PST Saturday\nafternoon. For the High Surf Advisory, from 4 PM Saturday to 4\nPM PST Sunday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Large breaking waves can overpower swimmers, pulling\npeople into the sea from beaches, jetties, and rocks resulting\nin significant physical injury and increasing the risk of\ndrowning. Waves can sweep across the shoreline without\nwarning, pulling people into the sea from beaches, jetties,\nand rocks.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high\ntide is expected to be 2.2 ft above normal (8.0 ft MLLW) at\n11:30 AM Friday, 2.2 ft above normal (8.0 ft MLLW) at 12:24 PM\nSaturday, 1.2 ft above normal (7.0 ft MLLW) at 1:20 pm Sunday,\n1.2 ft above normal (7.0 ft MLLW) at 2:20 PM Monday, 1.1 ft\nabove normal (6.9 ft MLLW) at 4:04 AM Tuesday, 2.0 ft above\nnormal (7.8 ft MLLW) at 4:49 AM Wednesday, and 2.2 ft above\nnormal (8.0 ft MLLW) at 5:35 AM Thursday. These predictions\ninclude up to 2.1 ft of surge that will enhance the\nastronomical tide and flooding threat. High tide varies up to\n90 minutes earlier or later along the Pacific Coast and\nthrough the San Francisco Bay, respectively. This is still a\nlong range forecast and it will change as we get closer to the\nevent due to pressure, storm track, wind, etc.",
-          "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nSwimmers should remain out of the water due to dangerous surf\nconditions.\n\nStay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
-          "expires": "2026-12-25T15:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.303638f01cf43ba64f1bfa191c5ec616cefd0e4c.004.1"
         }
       ]
     }
