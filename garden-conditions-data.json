@@ -1,7 +1,7 @@
 {
   "version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at": "2026-12-30T06:40:13.256Z",
+  "updated_at": "2026-12-30T15:15:10.814Z",
   "sources": [
     {
       "name": "National Weather Service",
@@ -16,7 +16,7 @@
   ],
   "zones": {
     "santa-cruz": {
-      "updated": "2026-12-30T06:40:13.256Z",
+      "updated": "2026-12-30T15:15:10.814Z",
       "zone": "santa-cruz",
       "zoneName": "Santa Cruz",
       "location": {
@@ -26,29 +26,25 @@
       "current": {
         "temperature": 58,
         "temperatureUnit": "F",
-        "apparentTemperature": 49,
+        "apparentTemperature": 50,
         "conditions": "Showers And Thunderstorms then Light Rain",
         "detailedForecast": "Showers and thunderstorms before 10am, then rain. Cloudy. High near 61, with temperatures falling to around 55 in the afternoon. Southwest wind 14 to 22 mph, with gusts as high as 41 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
-        "wind": "24 mph",
-        "windSpeed": 24,
-        "windGust": 45.9,
-        "windDirection": "SW",
-        "precipitation": 0.028,
+        "wind": "21 mph",
+        "windSpeed": 21.2,
+        "windGust": 39.6,
+        "windDirection": "SSW",
+        "precipitation": 0,
         "soilTemp": 57,
-        "soilMoisture": 0.401,
-        "humidity": 87,
-        "vapourPressureDeficit": 0.16,
-        "precipitationProbability": 100
+        "soilMoisture": 0.371,
+        "humidity": 76,
+        "vapourPressureDeficit": 0.4,
+        "precipitationProbability": 28
       },
       "rainfall": {
-        "today": 0.724,
-        "last7Days": 1.941,
-        "last30Days": 2.359,
+        "today": 1.473,
+        "last7Days": 3.454,
+        "last30Days": 3.848,
         "dailyData": [
-          {
-            "date": "2026-11-30",
-            "amount": 0.024
-          },
           {
             "date": "2026-12-01",
             "amount": 0
@@ -163,112 +159,102 @@
           },
           {
             "date": "2026-12-29",
-            "amount": 0.724
+            "amount": 0.764
+          },
+          {
+            "date": "2026-12-30",
+            "amount": 1.473
           }
         ]
       },
       "gardenMetrics": {
         "today": {
-          "date": "2026-12-29",
-          "high": 58.3,
-          "low": 48.4,
-          "precipitation": 0.724,
-          "precipitationProbability": 100,
-          "uvIndex": 1.5,
-          "evapotranspiration": 0.03,
-          "windGust": 59.3
+          "date": "2026-12-30",
+          "high": 59.7,
+          "low": 52.2,
+          "precipitation": 1.473,
+          "precipitationProbability": 83,
+          "uvIndex": 0.4,
+          "evapotranspiration": 0.045,
+          "windGust": 47.6
         },
         "upcoming": [
           {
-            "date": "2026-12-29",
-            "high": 58.3,
-            "low": 48.4,
-            "precipitation": 0.724,
-            "precipitationProbability": 100,
-            "uvIndex": 1.5,
-            "evapotranspiration": 0.03,
-            "windGust": 59.3
-          },
-          {
             "date": "2026-12-30",
-            "high": 59,
-            "low": 49.7,
-            "precipitation": 1.021,
-            "precipitationProbability": 84,
-            "uvIndex": 0.7,
-            "evapotranspiration": 0.05,
-            "windGust": 47.4
+            "high": 59.7,
+            "low": 52.2,
+            "precipitation": 1.473,
+            "precipitationProbability": 83,
+            "uvIndex": 0.4,
+            "evapotranspiration": 0.045,
+            "windGust": 47.6
           },
           {
             "date": "2026-12-31",
-            "high": 54.6,
-            "low": 49.9,
-            "precipitation": 0.146,
-            "precipitationProbability": 78,
-            "uvIndex": 1.2,
-            "evapotranspiration": 0.044,
-            "windGust": 29.5
+            "high": 56.4,
+            "low": 47.1,
+            "precipitation": 1.051,
+            "precipitationProbability": 74,
+            "uvIndex": 1.75,
+            "evapotranspiration": 0.046,
+            "windGust": 25.9
           },
           {
             "date": "2027-01-01",
-            "high": 57.7,
-            "low": 49.3,
-            "precipitation": 0.016,
-            "precipitationProbability": 90,
-            "uvIndex": 2.5,
-            "evapotranspiration": 0.062,
-            "windGust": 21.5
+            "high": 57.1,
+            "low": 49,
+            "precipitation": 1.013,
+            "precipitationProbability": 70,
+            "uvIndex": 2.75,
+            "evapotranspiration": 0.064,
+            "windGust": 22.8
           },
           {
             "date": "2027-01-02",
-            "high": 55.9,
-            "low": 49.9,
+            "high": 56.2,
+            "low": 50,
             "precipitation": 0,
-            "precipitationProbability": 48,
-            "uvIndex": 2.65,
-            "evapotranspiration": 0.083,
-            "windGust": 28.2
+            "precipitationProbability": 60,
+            "uvIndex": 3.1,
+            "evapotranspiration": 0.09,
+            "windGust": 27.7
           },
           {
             "date": "2027-01-03",
-            "high": 58.6,
-            "low": 49.4,
-            "precipitation": 1.118,
-            "precipitationProbability": 93,
-            "uvIndex": 1.5,
-            "evapotranspiration": 0.028,
+            "high": 59.1,
+            "low": 47,
+            "precipitation": 1.906,
+            "precipitationProbability": 91,
+            "uvIndex": 0.85,
+            "evapotranspiration": 0.023,
             "windGust": 27.5
           },
           {
             "date": "2027-01-04",
-            "high": 58.7,
-            "low": 51.9,
+            "high": 57.8,
+            "low": 52.7,
             "precipitation": 0.154,
-            "precipitationProbability": 43,
+            "precipitationProbability": 21,
             "uvIndex": 1.8,
-            "evapotranspiration": 0.044,
-            "windGust": 13.4
+            "evapotranspiration": 0.04,
+            "windGust": 21
+          },
+          {
+            "date": "2027-01-05",
+            "high": 60.8,
+            "low": 55,
+            "precipitation": 1.354,
+            "precipitationProbability": 41,
+            "uvIndex": 0.25,
+            "evapotranspiration": 0.016,
+            "windGust": 24.6
           }
         ]
       },
       "forecast": [
         {
-          "name": "Tonight",
-          "startTime": "2026-12-29T22:00:00-08:00",
-          "endTime": "2026-12-30T06:00:00-08:00",
-          "temperature": 51,
-          "temperatureUnit": "F",
-          "conditions": "Showers And Thunderstorms",
-          "detailedForecast": "Showers and thunderstorms before 1am, then a chance of rain between 1am and 4am, then a chance of showers and thunderstorms. Cloudy. Low around 51, with temperatures rising to around 55 overnight. South southwest wind 21 to 30 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
-          "icon": "https://api.weather.gov/icons/land/night/tsra,100/tsra,70?size=medium",
-          "isDaytime": false,
-          "precipitation": 98,
-          "wind": "21 to 30 mph",
-          "windDirection": "SSW"
-        },
-        {
-          "name": "Wednesday",
-          "startTime": "2026-12-30T06:00:00-08:00",
+          "name": "Today",
+          "startTime": "2026-12-30T07:00:00-08:00",
           "endTime": "2026-12-30T18:00:00-08:00",
           "temperature": 61,
           "temperatureUnit": "F",
@@ -281,7 +267,7 @@
           "windDirection": "SW"
         },
         {
-          "name": "Wednesday Night",
+          "name": "Tonight",
           "startTime": "2026-12-30T18:00:00-08:00",
           "endTime": "2026-12-31T06:00:00-08:00",
           "temperature": 47,
@@ -301,7 +287,7 @@
           "temperature": 58,
           "temperatureUnit": "F",
           "conditions": "Light Rain",
-          "detailedForecast": "Rain. Cloudy, with a high near 58. South southwest wind 3 to 9 mph, with gusts as high as 25 mph. Chance of precipitation is 80%. New rainfall amounts between a quarter and half of an inch possible.",
+          "detailedForecast": "Rain. Cloudy. High near 58, with temperatures falling to around 53 in the afternoon. South southwest wind 3 to 9 mph, with gusts as high as 25 mph. Chance of precipitation is 80%. New rainfall amounts between a quarter and half of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/day/rain,80?size=medium",
           "isDaytime": true,
           "precipitation": 79,
@@ -329,7 +315,7 @@
           "temperature": 57,
           "temperatureUnit": "F",
           "conditions": "Rain",
-          "detailedForecast": "Rain. Cloudy, with a high near 57. Chance of precipitation is 90%. New rainfall amounts between a half and three quarters of an inch possible.",
+          "detailedForecast": "Rain. Cloudy, with a high near 57. East wind 9 to 16 mph, with gusts as high as 26 mph. Chance of precipitation is 90%. New rainfall amounts between a half and three quarters of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/day/rain,90?size=medium",
           "isDaytime": true,
           "precipitation": 93,
@@ -343,7 +329,7 @@
           "temperature": 43,
           "temperatureUnit": "F",
           "conditions": "Light Rain Likely",
-          "detailedForecast": "Rain likely. Mostly cloudy, with a low around 43.",
+          "detailedForecast": "Rain likely. Mostly cloudy, with a low around 43. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/night/rain,70/rain,60?size=medium",
           "isDaytime": false,
           "precipitation": 74,
@@ -447,69 +433,73 @@
           "precipitation": 31,
           "wind": "2 to 6 mph",
           "windDirection": "SE"
+        },
+        {
+          "name": "Tuesday Night",
+          "startTime": "2027-01-05T18:00:00-08:00",
+          "endTime": "2027-01-06T06:00:00-08:00",
+          "temperature": 48,
+          "temperatureUnit": "F",
+          "conditions": "Chance Light Rain",
+          "detailedForecast": "A chance of rain. Mostly cloudy, with a low around 48.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,40/rain,50?size=medium",
+          "isDaytime": false,
+          "precipitation": 49,
+          "wind": "2 to 6 mph",
+          "windDirection": "SSE"
         }
       ],
       "hasActiveAlerts": true,
       "alerts": [
         {
-          "event": "Flash Flood Warning",
-          "headline": "Flash Flood Warning issued December 29 at 9:55PM PST until December 30 at 1:00AM PST by NWS San Francisco CA",
-          "severity": "Severe",
-          "urgency": "Immediate",
-          "description": "FFWMTR\n\nThe National Weather Service in San Francisco has issued a\n\n* Flash Flood Warning for...\nSoutheastern San Mateo County in northern California...\nSouthwestern Santa Clara County in northern California...\nSanta Cruz County in northern California...\n\n* Until 100 AM PST.\n\n* At 955 PM PST, Doppler radar indicated heavy rain across the warned\narea. Flash flooding is ongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nPalo Alto, Santa Cruz, Cupertino, Saratoga, Los Gatos, Los Altos,\nCorralitos, Scotts Valley, Capitola, Live Oak, Los Altos Hills,\nBoulder Creek, Ben Lomond, Felton, Twin Lakes and Soquel.",
-          "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
-          "expires": "2026-12-30T01:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a0e5ee82140bea376d5c52d46400bd0483ad05d.001.1"
-        },
-        {
-          "event": "Flood Warning",
-          "headline": "Flood Warning issued December 29 at 9:12PM PST until December 30 at 9:15AM PST by NWS San Francisco CA",
-          "severity": "Severe",
-          "urgency": "Expected",
-          "description": "* WHAT...Small stream flooding caused by excessive rainfall is\nexpected.\n\n* WHERE...Santa Cruz County in northern California...\n\n* WHEN...Until 915 AM PST Wednesday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Streams\ncontinue to rise due to excess runoff from earlier rainfall.\n\n* ADDITIONAL DETAILS...\n- At 912 PM PST, Doppler radar indicated heavy rain. Flooding is\nongoing or expected to begin shortly in the warned area.\n- Some locations that will experience flooding include...\nSanta Cruz, Watsonville, Corralitos, Scotts Valley, Capitola,\nLive Oak, Soquel, Aptos, Rio Del Mar, Opal Cliffs, Twin Lakes,\nEureka Canyon Road, Felton, Brown Valley Road, Freedom, Amesti,\nBen Lomond, Interlaken, Day Valley and Aptos Hills-Larkin Valley.\n- http://www.weather.gov/safety/flood",
-          "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
-          "expires": "2026-12-30T09:15:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6f1bdca04af1e6e6e68e86a1764ed6952be9420f.001.1"
-        },
-        {
-          "event": "High Wind Warning",
-          "headline": "High Wind Warning issued December 29 at 6:35PM PST until December 30 at 1:00AM PST by NWS San Francisco CA",
-          "severity": "Severe",
-          "urgency": "Expected",
-          "description": "* WHAT...South winds 30 to 40 mph with gusts of 80 to 90 mph\nexpected, especially across the higher terrain.\n\n* WHERE...The Bay Area and Central Coast.\n\n* WHEN...Until 1 AM PST Wednesday.\n\n* IMPACTS...Destructive winds will blow down trees and power lines,\ncausing property damage and widespread, prolonged power outages.\nTravel will become dangerous, especially for high-profile vehicles.\nThe combination of wind and moist soils will increase the risk for\ndowned trees.",
-          "instruction": "People are urged to secure loose objects that could be blown around\nor damaged by the wind. Be prepared for possible power outages.\nEnsure that critical electronic devices are charged and to use\nportable generators appropriately.\n\nWinds this strong can make driving extremely difficult, especially\nfor high profile vehicles such as tractor trailers or RVs. Use extra\ncaution and consider delaying unnecessary travel until winds subside.",
-          "expires": "2026-12-30T01:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f8fa795212b7170b0994b482ba3d67a898c08ff8.002.1"
-        },
-        {
-          "event": "Coastal Flood Advisory",
-          "headline": "Coastal Flood Advisory issued December 29 at 5:51PM PST until January 1 at 10:00AM PST by NWS San Francisco CA",
+          "event": "Flood Advisory",
+          "headline": "Flood Advisory issued December 30 at 7:05AM PST until December 30 at 9:00AM PST by NWS San Francisco CA",
           "severity": "Minor",
           "urgency": "Expected",
-          "description": "* WHAT...For the High Surf Advisory, Large breaking waves of 25 to\n30 ft. For the Coastal Flood Advisory, Up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf Warning,\nDangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...Coastal North Bay Including Point Reyes National\nSeashore, San Francisco Peninsula Coast and Northern Monterey\nBay.\n\n* WHEN...For the High Surf Advisory, until 10 AM PST Thursday.\nFor the Coastal Flood Advisory, from 1 AM Wednesday to 10 AM\nPST Friday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
-          "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nEveryone should remain out of the water due to life-threatening\nsurf conditions. Stay off of jetties, piers, and other waterside\ninfrastructure.",
-          "expires": "2026-12-30T02:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.003.3"
+          "description": "* WHAT...Urban area and small stream flooding caused by excessive\nrainfall is expected.\n\n* WHERE...Santa Cruz County in northern California...\n\n* WHEN...Until 900 AM PST.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas.\n\n* ADDITIONAL DETAILS...\n- At 705 AM PST, Doppler radar and automated rain gauges indicated\nheavy rain. This  is causing urban and small stream flooding.\n- Some locations that will experience flooding include...\nSanta Cruz, Watsonville, Corralitos, Scotts Valley, Capitola,\nLive Oak, Soquel, Aptos, Rio Del Mar, Opal Cliffs, Twin Lakes,\nEureka Canyon Road, Felton, Brown Valley Road, Freedom, Amesti,\nBen Lomond, Interlaken, Day Valley and Aptos Hills-Larkin Valley.\n- http://www.weather.gov/safety/flood",
+          "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+          "expires": "2026-12-30T09:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bdc241c916041b416b406e880858193e32704289.001.1"
+        },
+        {
+          "event": "Wind Advisory",
+          "headline": "Wind Advisory issued December 30 at 3:45AM PST until December 30 at 1:00PM PST by NWS San Francisco CA",
+          "severity": "Moderate",
+          "urgency": "Expected",
+          "description": "* WHAT...Southwest winds 15 to 25 mph with gusts up to 50 mph.\n\n* WHERE...Santa Clara Valley and Interior Central Coast.\n\n* WHEN...Until 1 PM PST this afternoon.\n\n* IMPACTS...Strong winds will blow around unsecured objects. Tree\nlimbs will be blown down, causing property damage and localized\npower outages. Travel will become difficult, especially for\nhigh-profile vehicles. The combination of wind and moist soils will\nincrease the risk for downed trees.",
+          "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
+          "expires": "2026-12-30T13:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2f293739b0af8e7452edb1edcff41e13ba28e181.002.1"
         },
         {
           "event": "High Surf Warning",
-          "headline": "High Surf Warning issued December 29 at 5:51PM PST until January 1 at 10:00AM PST by NWS San Francisco CA",
+          "headline": "High Surf Warning issued December 30 at 1:32AM PST until January 1 at 10:00AM PST by NWS San Francisco CA",
           "severity": "Moderate",
           "urgency": "Expected",
-          "description": "* WHAT...For the High Surf Advisory, Large breaking waves of 25 to\n30 ft. For the Coastal Flood Advisory, Up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf Warning,\nDangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...Coastal North Bay Including Point Reyes National\nSeashore, San Francisco Peninsula Coast and Northern Monterey\nBay.\n\n* WHEN...For the High Surf Advisory, until 10 AM PST Thursday.\nFor the Coastal Flood Advisory, from 1 AM Wednesday to 10 AM\nPST Friday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
+          "description": "* WHAT...For the High Surf Advisory, Large breaking waves of 25\nto 30 ft. For the Coastal Flood Advisory, Up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf\nWarning, Dangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...Coastal North Bay Including Point Reyes National\nSeashore, San Francisco Peninsula Coast and Northern Monterey\nBay.\n\n* WHEN...For the High Surf Advisory, until 10 AM PST Thursday.\nFor the Coastal Flood Advisory, from 1 AM Wednesday to 10 AM\nPST Friday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday, 2.0 ft above normal (7.8 ft MLLW) at 5:35 AM\nThursday, and 1.9 ft above normal (7.8 ft MLLW) at 6:16 AM\nFriday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
           "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nEveryone should remain out of the water due to life-threatening\nsurf conditions. Stay off of jetties, piers, and other waterside\ninfrastructure.",
-          "expires": "2026-12-30T02:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.003.1"
+          "expires": "2026-12-30T09:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d4f95d0072e47c1502596d1c6cedf232b14fd243.002.1"
+        },
+        {
+          "event": "Coastal Flood Advisory",
+          "headline": "Coastal Flood Advisory issued December 30 at 1:32AM PST until January 1 at 10:00AM PST by NWS San Francisco CA",
+          "severity": "Minor",
+          "urgency": "Expected",
+          "description": "* WHAT...For the High Surf Advisory, Large breaking waves of 25\nto 30 ft. For the Coastal Flood Advisory, Up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf\nWarning, Dangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...Coastal North Bay Including Point Reyes National\nSeashore, San Francisco Peninsula Coast and Northern Monterey\nBay.\n\n* WHEN...For the High Surf Advisory, until 10 AM PST Thursday.\nFor the Coastal Flood Advisory, from 1 AM Wednesday to 10 AM\nPST Friday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday, 2.0 ft above normal (7.8 ft MLLW) at 5:35 AM\nThursday, and 1.9 ft above normal (7.8 ft MLLW) at 6:16 AM\nFriday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
+          "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nEveryone should remain out of the water due to life-threatening\nsurf conditions. Stay off of jetties, piers, and other waterside\ninfrastructure.",
+          "expires": "2026-12-30T09:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d4f95d0072e47c1502596d1c6cedf232b14fd243.002.2"
         },
         {
           "event": "High Surf Advisory",
-          "headline": "High Surf Advisory issued December 29 at 5:51PM PST until December 31 at 10:00AM PST by NWS San Francisco CA",
+          "headline": "High Surf Advisory issued December 30 at 1:32AM PST until December 31 at 10:00AM PST by NWS San Francisco CA",
           "severity": "Minor",
           "urgency": "Expected",
-          "description": "* WHAT...For the High Surf Advisory, Large breaking waves of 25 to\n30 ft. For the Coastal Flood Advisory, Up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf Warning,\nDangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...Coastal North Bay Including Point Reyes National\nSeashore, San Francisco Peninsula Coast and Northern Monterey\nBay.\n\n* WHEN...For the High Surf Advisory, until 10 AM PST Thursday.\nFor the Coastal Flood Advisory, from 1 AM Wednesday to 10 AM\nPST Friday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
+          "description": "* WHAT...For the High Surf Advisory, Large breaking waves of 25\nto 30 ft. For the Coastal Flood Advisory, Up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf\nWarning, Dangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...Coastal North Bay Including Point Reyes National\nSeashore, San Francisco Peninsula Coast and Northern Monterey\nBay.\n\n* WHEN...For the High Surf Advisory, until 10 AM PST Thursday.\nFor the Coastal Flood Advisory, from 1 AM Wednesday to 10 AM\nPST Friday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday, 2.0 ft above normal (7.8 ft MLLW) at 5:35 AM\nThursday, and 1.9 ft above normal (7.8 ft MLLW) at 6:16 AM\nFriday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
           "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nEveryone should remain out of the water due to life-threatening\nsurf conditions. Stay off of jetties, piers, and other waterside\ninfrastructure.",
-          "expires": "2026-12-30T02:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.003.2"
+          "expires": "2026-12-30T09:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d4f95d0072e47c1502596d1c6cedf232b14fd243.002.3"
         },
         {
           "event": "Flood Watch",
@@ -524,7 +514,7 @@
       ]
     },
     "slv": {
-      "updated": "2026-12-30T06:40:13.256Z",
+      "updated": "2026-12-30T15:15:10.814Z",
       "zone": "slv",
       "zoneName": "San Lorenzo Valley",
       "location": {
@@ -532,31 +522,27 @@
         "longitude": -122.1222
       },
       "current": {
-        "temperature": 55,
+        "temperature": 56,
         "temperatureUnit": "F",
         "apparentTemperature": 51,
         "conditions": "Showers And Thunderstorms then Rain",
-        "detailedForecast": "Showers and thunderstorms before 10am, then rain. Cloudy. High near 58, with temperatures falling to around 52 in the afternoon. Southwest wind 7 to 15 mph, with gusts as high as 36 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
+        "detailedForecast": "Showers and thunderstorms before 10am, then rain. Cloudy. High near 58, with temperatures falling to around 52 in the afternoon. Southwest wind 7 to 14 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
         "wind": "12 mph",
-        "windSpeed": 11.9,
-        "windGust": 39.8,
+        "windSpeed": 11.6,
+        "windGust": 37.4,
         "windDirection": "SSW",
-        "precipitation": 0.102,
-        "soilTemp": 55,
-        "soilMoisture": 0.401,
-        "humidity": 89,
-        "vapourPressureDeficit": 0.18,
-        "precipitationProbability": 100
+        "precipitation": 0,
+        "soilTemp": 56,
+        "soilMoisture": 0.371,
+        "humidity": 78,
+        "vapourPressureDeficit": 0.33,
+        "precipitationProbability": 26
       },
       "rainfall": {
-        "today": 2.567,
-        "last7Days": 5.205,
-        "last30Days": 6.154,
+        "today": 1.256,
+        "last7Days": 6.548,
+        "last30Days": 7.351,
         "dailyData": [
-          {
-            "date": "2026-11-30",
-            "amount": 0.146
-          },
           {
             "date": "2026-12-01",
             "amount": 0
@@ -671,125 +657,115 @@
           },
           {
             "date": "2026-12-29",
-            "amount": 2.567
+            "amount": 2.654
+          },
+          {
+            "date": "2026-12-30",
+            "amount": 1.256
           }
         ]
       },
       "gardenMetrics": {
         "today": {
-          "date": "2026-12-29",
-          "high": 55.5,
-          "low": 45.6,
-          "precipitation": 2.567,
-          "precipitationProbability": 100,
-          "uvIndex": 1.5,
-          "evapotranspiration": 0.028,
-          "windGust": 48.5
+          "date": "2026-12-30",
+          "high": 57.7,
+          "low": 48.6,
+          "precipitation": 1.256,
+          "precipitationProbability": 85,
+          "uvIndex": 0.4,
+          "evapotranspiration": 0.038,
+          "windGust": 46.5
         },
         "upcoming": [
           {
-            "date": "2026-12-29",
-            "high": 55.5,
-            "low": 45.6,
-            "precipitation": 2.567,
-            "precipitationProbability": 100,
-            "uvIndex": 1.5,
-            "evapotranspiration": 0.028,
-            "windGust": 48.5
-          },
-          {
             "date": "2026-12-30",
-            "high": 56.6,
-            "low": 46.5,
-            "precipitation": 2.235,
+            "high": 57.7,
+            "low": 48.6,
+            "precipitation": 1.256,
             "precipitationProbability": 85,
-            "uvIndex": 0.55,
-            "evapotranspiration": 0.031,
-            "windGust": 46.8
+            "uvIndex": 0.4,
+            "evapotranspiration": 0.038,
+            "windGust": 46.5
           },
           {
             "date": "2026-12-31",
-            "high": 51.8,
-            "low": 45.7,
-            "precipitation": 0.045,
+            "high": 54.1,
+            "low": 44.5,
+            "precipitation": 2.244,
             "precipitationProbability": 73,
-            "uvIndex": 1.6,
-            "evapotranspiration": 0.03,
-            "windGust": 31.8
+            "uvIndex": 2,
+            "evapotranspiration": 0.044,
+            "windGust": 29.3
           },
           {
             "date": "2027-01-01",
-            "high": 56.2,
-            "low": 43.1,
-            "precipitation": 0,
-            "precipitationProbability": 88,
-            "uvIndex": 2.55,
-            "evapotranspiration": 0.046,
-            "windGust": 20.8
+            "high": 55,
+            "low": 43.2,
+            "precipitation": 0.678,
+            "precipitationProbability": 73,
+            "uvIndex": 2.8,
+            "evapotranspiration": 0.05,
+            "windGust": 24.8
           },
           {
             "date": "2027-01-02",
-            "high": 52.5,
+            "high": 53.6,
             "low": 42.5,
-            "precipitation": 0,
-            "precipitationProbability": 47,
-            "uvIndex": 2.85,
-            "evapotranspiration": 0.055,
-            "windGust": 24.6
+            "precipitation": 0.004,
+            "precipitationProbability": 61,
+            "uvIndex": 3.1,
+            "evapotranspiration": 0.065,
+            "windGust": 23.9
           },
           {
             "date": "2027-01-03",
-            "high": 56.2,
-            "low": 46.7,
-            "precipitation": 1.161,
-            "precipitationProbability": 93,
-            "uvIndex": 2.1,
-            "evapotranspiration": 0.018,
-            "windGust": 28.6
+            "high": 56,
+            "low": 43.8,
+            "precipitation": 2.106,
+            "precipitationProbability": 91,
+            "uvIndex": 0.65,
+            "evapotranspiration": 0.009,
+            "windGust": 27.7
           },
           {
             "date": "2027-01-04",
-            "high": 56.4,
-            "low": 46.2,
-            "precipitation": 0.24,
-            "precipitationProbability": 40,
-            "uvIndex": 2.15,
-            "evapotranspiration": 0.035,
-            "windGust": 11.2
+            "high": 54.5,
+            "low": 48.1,
+            "precipitation": 0.193,
+            "precipitationProbability": 21,
+            "uvIndex": 1.7,
+            "evapotranspiration": 0.027,
+            "windGust": 23
+          },
+          {
+            "date": "2027-01-05",
+            "high": 59.5,
+            "low": 51.2,
+            "precipitation": 1.142,
+            "precipitationProbability": 42,
+            "uvIndex": 0.2,
+            "evapotranspiration": 0.008,
+            "windGust": 23.5
           }
         ]
       },
       "forecast": [
         {
-          "name": "Tonight",
-          "startTime": "2026-12-29T22:00:00-08:00",
-          "endTime": "2026-12-30T06:00:00-08:00",
-          "temperature": 49,
-          "temperatureUnit": "F",
-          "conditions": "Rain then Chance Showers And Thunderstorms",
-          "detailedForecast": "Rain before 4am, then a chance of showers and thunderstorms. Cloudy. Low around 49, with temperatures rising to around 52 overnight. South southwest wind 10 to 18 mph, with gusts as high as 41 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,100/tsra,70?size=medium",
-          "isDaytime": false,
-          "precipitation": 97,
-          "wind": "10 to 18 mph",
-          "windDirection": "SSW"
-        },
-        {
-          "name": "Wednesday",
-          "startTime": "2026-12-30T06:00:00-08:00",
+          "name": "Today",
+          "startTime": "2026-12-30T07:00:00-08:00",
           "endTime": "2026-12-30T18:00:00-08:00",
           "temperature": 58,
           "temperatureUnit": "F",
           "conditions": "Showers And Thunderstorms then Rain",
-          "detailedForecast": "Showers and thunderstorms before 10am, then rain. Cloudy. High near 58, with temperatures falling to around 52 in the afternoon. Southwest wind 7 to 15 mph, with gusts as high as 36 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
+          "detailedForecast": "Showers and thunderstorms before 10am, then rain. Cloudy. High near 58, with temperatures falling to around 52 in the afternoon. Southwest wind 7 to 14 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
           "icon": "https://api.weather.gov/icons/land/day/tsra,100/rain,100?size=medium",
           "isDaytime": true,
           "precipitation": 98,
-          "wind": "7 to 15 mph",
+          "wind": "7 to 14 mph",
           "windDirection": "SW"
         },
         {
-          "name": "Wednesday Night",
+          "name": "Tonight",
           "startTime": "2026-12-30T18:00:00-08:00",
           "endTime": "2026-12-31T06:00:00-08:00",
           "temperature": 44,
@@ -809,7 +785,7 @@
           "temperature": 54,
           "temperatureUnit": "F",
           "conditions": "Light Rain",
-          "detailedForecast": "Rain. Cloudy, with a high near 54. South southwest wind 1 to 5 mph, with gusts as high as 18 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible.",
+          "detailedForecast": "Rain. Cloudy. High near 54, with temperatures falling to around 50 in the afternoon. South southwest wind 1 to 5 mph, with gusts as high as 18 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/day/rain,70/rain,90?size=medium",
           "isDaytime": true,
           "precipitation": 85,
@@ -837,7 +813,7 @@
           "temperature": 54,
           "temperatureUnit": "F",
           "conditions": "Rain",
-          "detailedForecast": "Rain. Cloudy, with a high near 54. Chance of precipitation is 90%. New rainfall amounts between three quarters and one inch possible.",
+          "detailedForecast": "Rain. Cloudy, with a high near 54. East northeast wind 2 to 7 mph, with gusts as high as 20 mph. Chance of precipitation is 90%. New rainfall amounts between three quarters and one inch possible.",
           "icon": "https://api.weather.gov/icons/land/day/rain,90?size=medium",
           "isDaytime": true,
           "precipitation": 92,
@@ -851,7 +827,7 @@
           "temperature": 41,
           "temperatureUnit": "F",
           "conditions": "Light Rain Likely",
-          "detailedForecast": "Rain likely. Mostly cloudy, with a low around 41.",
+          "detailedForecast": "Rain likely. Mostly cloudy, with a low around 41. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/night/rain,70/rain,50?size=medium",
           "isDaytime": false,
           "precipitation": 71,
@@ -955,29 +931,33 @@
           "precipitation": 33,
           "wind": "3 mph",
           "windDirection": "SE"
+        },
+        {
+          "name": "Tuesday Night",
+          "startTime": "2027-01-05T18:00:00-08:00",
+          "endTime": "2027-01-06T06:00:00-08:00",
+          "temperature": 45,
+          "temperatureUnit": "F",
+          "conditions": "Chance Light Rain",
+          "detailedForecast": "A chance of rain. Mostly cloudy, with a low around 45.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,40/rain,50?size=medium",
+          "isDaytime": false,
+          "precipitation": 50,
+          "wind": "1 to 5 mph",
+          "windDirection": "SSE"
         }
       ],
       "hasActiveAlerts": true,
       "alerts": [
         {
-          "event": "Flash Flood Warning",
-          "headline": "Flash Flood Warning issued December 29 at 9:55PM PST until December 30 at 1:00AM PST by NWS San Francisco CA",
-          "severity": "Severe",
-          "urgency": "Immediate",
-          "description": "FFWMTR\n\nThe National Weather Service in San Francisco has issued a\n\n* Flash Flood Warning for...\nSoutheastern San Mateo County in northern California...\nSouthwestern Santa Clara County in northern California...\nSanta Cruz County in northern California...\n\n* Until 100 AM PST.\n\n* At 955 PM PST, Doppler radar indicated heavy rain across the warned\narea. Flash flooding is ongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nPalo Alto, Santa Cruz, Cupertino, Saratoga, Los Gatos, Los Altos,\nCorralitos, Scotts Valley, Capitola, Live Oak, Los Altos Hills,\nBoulder Creek, Ben Lomond, Felton, Twin Lakes and Soquel.",
-          "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
-          "expires": "2026-12-30T01:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a0e5ee82140bea376d5c52d46400bd0483ad05d.001.1"
-        },
-        {
-          "event": "High Wind Warning",
-          "headline": "High Wind Warning issued December 29 at 6:35PM PST until December 30 at 1:00AM PST by NWS San Francisco CA",
-          "severity": "Severe",
+          "event": "Wind Advisory",
+          "headline": "Wind Advisory issued December 30 at 3:45AM PST until December 30 at 1:00PM PST by NWS San Francisco CA",
+          "severity": "Moderate",
           "urgency": "Expected",
-          "description": "* WHAT...South winds 30 to 40 mph with gusts of 80 to 90 mph\nexpected, especially across the higher terrain.\n\n* WHERE...The Bay Area and Central Coast.\n\n* WHEN...Until 1 AM PST Wednesday.\n\n* IMPACTS...Destructive winds will blow down trees and power lines,\ncausing property damage and widespread, prolonged power outages.\nTravel will become dangerous, especially for high-profile vehicles.\nThe combination of wind and moist soils will increase the risk for\ndowned trees.",
-          "instruction": "People are urged to secure loose objects that could be blown around\nor damaged by the wind. Be prepared for possible power outages.\nEnsure that critical electronic devices are charged and to use\nportable generators appropriately.\n\nWinds this strong can make driving extremely difficult, especially\nfor high profile vehicles such as tractor trailers or RVs. Use extra\ncaution and consider delaying unnecessary travel until winds subside.",
-          "expires": "2026-12-30T01:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f8fa795212b7170b0994b482ba3d67a898c08ff8.002.1"
+          "description": "* WHAT...Southwest winds 15 to 25 mph with gusts up to 50 mph.\n\n* WHERE...Santa Clara Valley and Interior Central Coast.\n\n* WHEN...Until 1 PM PST this afternoon.\n\n* IMPACTS...Strong winds will blow around unsecured objects. Tree\nlimbs will be blown down, causing property damage and localized\npower outages. Travel will become difficult, especially for\nhigh-profile vehicles. The combination of wind and moist soils will\nincrease the risk for downed trees.",
+          "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
+          "expires": "2026-12-30T13:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2f293739b0af8e7452edb1edcff41e13ba28e181.002.1"
         },
         {
           "event": "Flood Watch",
@@ -992,7 +972,7 @@
       ]
     },
     "watsonville": {
-      "updated": "2026-12-30T06:40:13.256Z",
+      "updated": "2026-12-30T15:15:10.814Z",
       "zone": "watsonville",
       "zoneName": "Watsonville",
       "location": {
@@ -1000,31 +980,27 @@
         "longitude": -121.7569
       },
       "current": {
-        "temperature": 57,
+        "temperature": 58,
         "temperatureUnit": "F",
-        "apparentTemperature": 47,
+        "apparentTemperature": 50,
         "conditions": "Showers And Thunderstorms",
-        "detailedForecast": "Showers and thunderstorms likely before 7am, then rain between 7am and 10am, then showers and thunderstorms between 10am and 1pm, then rain. Cloudy. High near 61, with temperatures falling to around 56 in the afternoon. Southwest wind 15 to 22 mph, with gusts as high as 41 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
-        "wind": "25 mph",
-        "windSpeed": 24.8,
-        "windGust": 50.3,
-        "windDirection": "SSW",
-        "precipitation": 0.02,
-        "soilTemp": 54,
-        "soilMoisture": 0.401,
-        "humidity": 89,
-        "vapourPressureDeficit": 0.11,
-        "precipitationProbability": 100
+        "detailedForecast": "Rain before 10am, then showers and thunderstorms between 10am and 1pm, then rain. Cloudy. High near 61, with temperatures falling to around 56 in the afternoon. Southwest wind 15 to 22 mph, with gusts as high as 41 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
+        "wind": "22 mph",
+        "windSpeed": 21.5,
+        "windGust": 43,
+        "windDirection": "SW",
+        "precipitation": 0,
+        "soilTemp": 56,
+        "soilMoisture": 0.386,
+        "humidity": 79,
+        "vapourPressureDeficit": 0.35,
+        "precipitationProbability": 29
       },
       "rainfall": {
-        "today": 0.614,
-        "last7Days": 3.2039999999999997,
-        "last30Days": 3.464,
+        "today": 2.406,
+        "last7Days": 6.0120000000000005,
+        "last30Days": 6.264,
         "dailyData": [
-          {
-            "date": "2026-11-30",
-            "amount": 0.008
-          },
           {
             "date": "2026-12-01",
             "amount": 0.004
@@ -1139,117 +1115,107 @@
           },
           {
             "date": "2026-12-29",
-            "amount": 0.614
+            "amount": 1.016
+          },
+          {
+            "date": "2026-12-30",
+            "amount": 2.406
           }
         ]
       },
       "gardenMetrics": {
         "today": {
-          "date": "2026-12-29",
-          "high": 57.6,
-          "low": 45,
-          "precipitation": 0.614,
-          "precipitationProbability": 100,
-          "uvIndex": 2.4,
-          "evapotranspiration": 0.028,
-          "windGust": 51.7
+          "date": "2026-12-30",
+          "high": 60.8,
+          "low": 50.3,
+          "precipitation": 2.406,
+          "precipitationProbability": 89,
+          "uvIndex": 0.65,
+          "evapotranspiration": 0.035,
+          "windGust": 46.5
         },
         "upcoming": [
           {
-            "date": "2026-12-29",
-            "high": 57.6,
-            "low": 45,
-            "precipitation": 0.614,
-            "precipitationProbability": 100,
-            "uvIndex": 2.4,
-            "evapotranspiration": 0.028,
-            "windGust": 51.7
-          },
-          {
             "date": "2026-12-30",
-            "high": 58.9,
-            "low": 49.2,
-            "precipitation": 1.129,
-            "precipitationProbability": 96,
-            "uvIndex": 0.55,
-            "evapotranspiration": 0.043,
-            "windGust": 46.8
+            "high": 60.8,
+            "low": 50.3,
+            "precipitation": 2.406,
+            "precipitationProbability": 89,
+            "uvIndex": 0.65,
+            "evapotranspiration": 0.035,
+            "windGust": 46.5
           },
           {
             "date": "2026-12-31",
-            "high": 53.2,
-            "low": 46.6,
-            "precipitation": 0.178,
-            "precipitationProbability": 100,
-            "uvIndex": 1,
+            "high": 55.3,
+            "low": 45.7,
+            "precipitation": 1.114,
+            "precipitationProbability": 87,
+            "uvIndex": 1.7,
             "evapotranspiration": 0.03,
-            "windGust": 27.7
+            "windGust": 23.7
           },
           {
             "date": "2027-01-01",
-            "high": 56,
-            "low": 43.4,
-            "precipitation": 0,
-            "precipitationProbability": 89,
-            "uvIndex": 2.55,
-            "evapotranspiration": 0.044,
-            "windGust": 14.8
+            "high": 55.3,
+            "low": 43.2,
+            "precipitation": 0.394,
+            "precipitationProbability": 69,
+            "uvIndex": 2.65,
+            "evapotranspiration": 0.046,
+            "windGust": 23.5
           },
           {
             "date": "2027-01-02",
-            "high": 56.1,
-            "low": 43.7,
+            "high": 57,
+            "low": 42.8,
             "precipitation": 0,
-            "precipitationProbability": 39,
+            "precipitationProbability": 43,
             "uvIndex": 3.1,
             "evapotranspiration": 0.062,
-            "windGust": 20.8
+            "windGust": 19
           },
           {
             "date": "2027-01-03",
-            "high": 55.5,
-            "low": 45.3,
-            "precipitation": 0.882,
-            "precipitationProbability": 94,
-            "uvIndex": 0.4,
-            "evapotranspiration": 0.01,
-            "windGust": 18.8
+            "high": 58.1,
+            "low": 44.1,
+            "precipitation": 1.539,
+            "precipitationProbability": 91,
+            "uvIndex": 0.55,
+            "evapotranspiration": 0.012,
+            "windGust": 23.5
           },
           {
             "date": "2027-01-04",
-            "high": 58.7,
-            "low": 46.2,
-            "precipitation": 0.02,
-            "precipitationProbability": 49,
-            "uvIndex": 2.25,
-            "evapotranspiration": 0.036,
-            "windGust": 5.4
+            "high": 57.6,
+            "low": 48.1,
+            "precipitation": 0.051,
+            "precipitationProbability": 19,
+            "uvIndex": 1.95,
+            "evapotranspiration": 0.031,
+            "windGust": 5.6
+          },
+          {
+            "date": "2027-01-05",
+            "high": 60.5,
+            "low": 52.6,
+            "precipitation": 1.004,
+            "precipitationProbability": 26,
+            "uvIndex": 0.3,
+            "evapotranspiration": 0.01,
+            "windGust": 18.1
           }
         ]
       },
       "forecast": [
         {
-          "name": "Tonight",
-          "startTime": "2026-12-29T22:00:00-08:00",
-          "endTime": "2026-12-30T06:00:00-08:00",
-          "temperature": 52,
-          "temperatureUnit": "F",
-          "conditions": "Showers And Thunderstorms",
-          "detailedForecast": "Showers and thunderstorms before 1am, then rain likely between 1am and 4am, then showers and thunderstorms likely. Cloudy. Low around 52, with temperatures rising to around 55 overnight. South southwest wind 18 to 23 mph, with gusts as high as 46 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
-          "icon": "https://api.weather.gov/icons/land/night/tsra,100/tsra,80?size=medium",
-          "isDaytime": false,
-          "precipitation": 99,
-          "wind": "18 to 23 mph",
-          "windDirection": "SSW"
-        },
-        {
-          "name": "Wednesday",
-          "startTime": "2026-12-30T06:00:00-08:00",
+          "name": "Today",
+          "startTime": "2026-12-30T07:00:00-08:00",
           "endTime": "2026-12-30T18:00:00-08:00",
           "temperature": 61,
           "temperatureUnit": "F",
           "conditions": "Showers And Thunderstorms",
-          "detailedForecast": "Showers and thunderstorms likely before 7am, then rain between 7am and 10am, then showers and thunderstorms between 10am and 1pm, then rain. Cloudy. High near 61, with temperatures falling to around 56 in the afternoon. Southwest wind 15 to 22 mph, with gusts as high as 41 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
+          "detailedForecast": "Rain before 10am, then showers and thunderstorms between 10am and 1pm, then rain. Cloudy. High near 61, with temperatures falling to around 56 in the afternoon. Southwest wind 15 to 22 mph, with gusts as high as 41 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/day/tsra,100?size=medium",
           "isDaytime": true,
           "precipitation": 98,
@@ -1257,7 +1223,7 @@
           "windDirection": "SW"
         },
         {
-          "name": "Wednesday Night",
+          "name": "Tonight",
           "startTime": "2026-12-30T18:00:00-08:00",
           "endTime": "2026-12-31T06:00:00-08:00",
           "temperature": 48,
@@ -1277,7 +1243,7 @@
           "temperature": 58,
           "temperatureUnit": "F",
           "conditions": "Rain",
-          "detailedForecast": "Rain. Cloudy, with a high near 58. South southwest wind 3 to 7 mph, with gusts as high as 23 mph. Chance of precipitation is 80%. New rainfall amounts between a half and three quarters of an inch possible.",
+          "detailedForecast": "Rain. Cloudy. High near 58, with temperatures falling to around 54 in the afternoon. South southwest wind 3 to 7 mph, with gusts as high as 23 mph. Chance of precipitation is 80%. New rainfall amounts between a half and three quarters of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/day/rain,80/rain,70?size=medium",
           "isDaytime": true,
           "precipitation": 83,
@@ -1305,7 +1271,7 @@
           "temperature": 57,
           "temperatureUnit": "F",
           "conditions": "Rain",
-          "detailedForecast": "Rain. Cloudy, with a high near 57. Chance of precipitation is 90%. New rainfall amounts between a half and three quarters of an inch possible.",
+          "detailedForecast": "Rain. Cloudy, with a high near 57. East southeast wind 7 to 13 mph, with gusts as high as 24 mph. Chance of precipitation is 90%. New rainfall amounts between a half and three quarters of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/day/rain,90?size=medium",
           "isDaytime": true,
           "precipitation": 93,
@@ -1319,7 +1285,7 @@
           "temperature": 42,
           "temperatureUnit": "F",
           "conditions": "Light Rain Likely",
-          "detailedForecast": "Rain likely. Mostly cloudy, with a low around 42.",
+          "detailedForecast": "Rain likely. Mostly cloudy, with a low around 42. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/night/rain,70/rain,50?size=medium",
           "isDaytime": false,
           "precipitation": 69,
@@ -1423,59 +1389,73 @@
           "precipitation": 20,
           "wind": "5 mph",
           "windDirection": "ESE"
+        },
+        {
+          "name": "Tuesday Night",
+          "startTime": "2027-01-05T18:00:00-08:00",
+          "endTime": "2027-01-06T06:00:00-08:00",
+          "temperature": 45,
+          "temperatureUnit": "F",
+          "conditions": "Chance Light Rain",
+          "detailedForecast": "A chance of rain. Mostly cloudy, with a low around 45.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,20/rain,40?size=medium",
+          "isDaytime": false,
+          "precipitation": 35,
+          "wind": "3 mph",
+          "windDirection": "SE"
         }
       ],
       "hasActiveAlerts": true,
       "alerts": [
         {
-          "event": "Flood Warning",
-          "headline": "Flood Warning issued December 29 at 9:12PM PST until December 30 at 9:15AM PST by NWS San Francisco CA",
-          "severity": "Severe",
-          "urgency": "Expected",
-          "description": "* WHAT...Small stream flooding caused by excessive rainfall is\nexpected.\n\n* WHERE...Santa Cruz County in northern California...\n\n* WHEN...Until 915 AM PST Wednesday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Streams\ncontinue to rise due to excess runoff from earlier rainfall.\n\n* ADDITIONAL DETAILS...\n- At 912 PM PST, Doppler radar indicated heavy rain. Flooding is\nongoing or expected to begin shortly in the warned area.\n- Some locations that will experience flooding include...\nSanta Cruz, Watsonville, Corralitos, Scotts Valley, Capitola,\nLive Oak, Soquel, Aptos, Rio Del Mar, Opal Cliffs, Twin Lakes,\nEureka Canyon Road, Felton, Brown Valley Road, Freedom, Amesti,\nBen Lomond, Interlaken, Day Valley and Aptos Hills-Larkin Valley.\n- http://www.weather.gov/safety/flood",
-          "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
-          "expires": "2026-12-30T09:15:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6f1bdca04af1e6e6e68e86a1764ed6952be9420f.001.1"
-        },
-        {
-          "event": "High Wind Warning",
-          "headline": "High Wind Warning issued December 29 at 6:35PM PST until December 30 at 1:00AM PST by NWS San Francisco CA",
-          "severity": "Severe",
-          "urgency": "Expected",
-          "description": "* WHAT...South winds 30 to 40 mph with gusts of 80 to 90 mph\nexpected, especially across the higher terrain.\n\n* WHERE...The Bay Area and Central Coast.\n\n* WHEN...Until 1 AM PST Wednesday.\n\n* IMPACTS...Destructive winds will blow down trees and power lines,\ncausing property damage and widespread, prolonged power outages.\nTravel will become dangerous, especially for high-profile vehicles.\nThe combination of wind and moist soils will increase the risk for\ndowned trees.",
-          "instruction": "People are urged to secure loose objects that could be blown around\nor damaged by the wind. Be prepared for possible power outages.\nEnsure that critical electronic devices are charged and to use\nportable generators appropriately.\n\nWinds this strong can make driving extremely difficult, especially\nfor high profile vehicles such as tractor trailers or RVs. Use extra\ncaution and consider delaying unnecessary travel until winds subside.",
-          "expires": "2026-12-30T01:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f8fa795212b7170b0994b482ba3d67a898c08ff8.002.1"
-        },
-        {
-          "event": "Coastal Flood Advisory",
-          "headline": "Coastal Flood Advisory issued December 29 at 5:51PM PST until January 1 at 10:00AM PST by NWS San Francisco CA",
+          "event": "Flood Advisory",
+          "headline": "Flood Advisory issued December 30 at 7:05AM PST until December 30 at 9:00AM PST by NWS San Francisco CA",
           "severity": "Minor",
           "urgency": "Expected",
-          "description": "* WHAT...For the High Surf Advisory, Large breaking waves of 25 to\n30 ft. For the Coastal Flood Advisory, Up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf Warning,\nDangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...Coastal North Bay Including Point Reyes National\nSeashore, San Francisco Peninsula Coast and Northern Monterey\nBay.\n\n* WHEN...For the High Surf Advisory, until 10 AM PST Thursday.\nFor the Coastal Flood Advisory, from 1 AM Wednesday to 10 AM\nPST Friday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
-          "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nEveryone should remain out of the water due to life-threatening\nsurf conditions. Stay off of jetties, piers, and other waterside\ninfrastructure.",
-          "expires": "2026-12-30T02:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.003.3"
+          "description": "* WHAT...Urban area and small stream flooding caused by excessive\nrainfall is expected.\n\n* WHERE...Santa Cruz County in northern California...\n\n* WHEN...Until 900 AM PST.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas.\n\n* ADDITIONAL DETAILS...\n- At 705 AM PST, Doppler radar and automated rain gauges indicated\nheavy rain. This  is causing urban and small stream flooding.\n- Some locations that will experience flooding include...\nSanta Cruz, Watsonville, Corralitos, Scotts Valley, Capitola,\nLive Oak, Soquel, Aptos, Rio Del Mar, Opal Cliffs, Twin Lakes,\nEureka Canyon Road, Felton, Brown Valley Road, Freedom, Amesti,\nBen Lomond, Interlaken, Day Valley and Aptos Hills-Larkin Valley.\n- http://www.weather.gov/safety/flood",
+          "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+          "expires": "2026-12-30T09:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bdc241c916041b416b406e880858193e32704289.001.1"
+        },
+        {
+          "event": "Wind Advisory",
+          "headline": "Wind Advisory issued December 30 at 3:45AM PST until December 30 at 1:00PM PST by NWS San Francisco CA",
+          "severity": "Moderate",
+          "urgency": "Expected",
+          "description": "* WHAT...Southwest winds 15 to 25 mph with gusts up to 50 mph.\n\n* WHERE...Santa Clara Valley and Interior Central Coast.\n\n* WHEN...Until 1 PM PST this afternoon.\n\n* IMPACTS...Strong winds will blow around unsecured objects. Tree\nlimbs will be blown down, causing property damage and localized\npower outages. Travel will become difficult, especially for\nhigh-profile vehicles. The combination of wind and moist soils will\nincrease the risk for downed trees.",
+          "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
+          "expires": "2026-12-30T13:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2f293739b0af8e7452edb1edcff41e13ba28e181.002.1"
         },
         {
           "event": "High Surf Warning",
-          "headline": "High Surf Warning issued December 29 at 5:51PM PST until January 1 at 10:00AM PST by NWS San Francisco CA",
+          "headline": "High Surf Warning issued December 30 at 1:32AM PST until January 1 at 10:00AM PST by NWS San Francisco CA",
           "severity": "Moderate",
           "urgency": "Expected",
-          "description": "* WHAT...For the High Surf Advisory, Large breaking waves of 25 to\n30 ft. For the Coastal Flood Advisory, Up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf Warning,\nDangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...Coastal North Bay Including Point Reyes National\nSeashore, San Francisco Peninsula Coast and Northern Monterey\nBay.\n\n* WHEN...For the High Surf Advisory, until 10 AM PST Thursday.\nFor the Coastal Flood Advisory, from 1 AM Wednesday to 10 AM\nPST Friday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
+          "description": "* WHAT...For the High Surf Advisory, Large breaking waves of 25\nto 30 ft. For the Coastal Flood Advisory, Up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf\nWarning, Dangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...Coastal North Bay Including Point Reyes National\nSeashore, San Francisco Peninsula Coast and Northern Monterey\nBay.\n\n* WHEN...For the High Surf Advisory, until 10 AM PST Thursday.\nFor the Coastal Flood Advisory, from 1 AM Wednesday to 10 AM\nPST Friday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday, 2.0 ft above normal (7.8 ft MLLW) at 5:35 AM\nThursday, and 1.9 ft above normal (7.8 ft MLLW) at 6:16 AM\nFriday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
           "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nEveryone should remain out of the water due to life-threatening\nsurf conditions. Stay off of jetties, piers, and other waterside\ninfrastructure.",
-          "expires": "2026-12-30T02:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.003.1"
+          "expires": "2026-12-30T09:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d4f95d0072e47c1502596d1c6cedf232b14fd243.002.1"
+        },
+        {
+          "event": "Coastal Flood Advisory",
+          "headline": "Coastal Flood Advisory issued December 30 at 1:32AM PST until January 1 at 10:00AM PST by NWS San Francisco CA",
+          "severity": "Minor",
+          "urgency": "Expected",
+          "description": "* WHAT...For the High Surf Advisory, Large breaking waves of 25\nto 30 ft. For the Coastal Flood Advisory, Up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf\nWarning, Dangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...Coastal North Bay Including Point Reyes National\nSeashore, San Francisco Peninsula Coast and Northern Monterey\nBay.\n\n* WHEN...For the High Surf Advisory, until 10 AM PST Thursday.\nFor the Coastal Flood Advisory, from 1 AM Wednesday to 10 AM\nPST Friday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday, 2.0 ft above normal (7.8 ft MLLW) at 5:35 AM\nThursday, and 1.9 ft above normal (7.8 ft MLLW) at 6:16 AM\nFriday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
+          "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nEveryone should remain out of the water due to life-threatening\nsurf conditions. Stay off of jetties, piers, and other waterside\ninfrastructure.",
+          "expires": "2026-12-30T09:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d4f95d0072e47c1502596d1c6cedf232b14fd243.002.2"
         },
         {
           "event": "High Surf Advisory",
-          "headline": "High Surf Advisory issued December 29 at 5:51PM PST until December 31 at 10:00AM PST by NWS San Francisco CA",
+          "headline": "High Surf Advisory issued December 30 at 1:32AM PST until December 31 at 10:00AM PST by NWS San Francisco CA",
           "severity": "Minor",
           "urgency": "Expected",
-          "description": "* WHAT...For the High Surf Advisory, Large breaking waves of 25 to\n30 ft. For the Coastal Flood Advisory, Up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf Warning,\nDangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...Coastal North Bay Including Point Reyes National\nSeashore, San Francisco Peninsula Coast and Northern Monterey\nBay.\n\n* WHEN...For the High Surf Advisory, until 10 AM PST Thursday.\nFor the Coastal Flood Advisory, from 1 AM Wednesday to 10 AM\nPST Friday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
+          "description": "* WHAT...For the High Surf Advisory, Large breaking waves of 25\nto 30 ft. For the Coastal Flood Advisory, Up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf\nWarning, Dangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...Coastal North Bay Including Point Reyes National\nSeashore, San Francisco Peninsula Coast and Northern Monterey\nBay.\n\n* WHEN...For the High Surf Advisory, until 10 AM PST Thursday.\nFor the Coastal Flood Advisory, from 1 AM Wednesday to 10 AM\nPST Friday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday, 2.0 ft above normal (7.8 ft MLLW) at 5:35 AM\nThursday, and 1.9 ft above normal (7.8 ft MLLW) at 6:16 AM\nFriday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
           "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nEveryone should remain out of the water due to life-threatening\nsurf conditions. Stay off of jetties, piers, and other waterside\ninfrastructure.",
-          "expires": "2026-12-30T02:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.003.2"
+          "expires": "2026-12-30T09:00:00-08:00",
+          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d4f95d0072e47c1502596d1c6cedf232b14fd243.002.3"
         },
         {
           "event": "Flood Watch",
