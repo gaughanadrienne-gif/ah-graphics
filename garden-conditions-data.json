@@ -1,7 +1,7 @@
 {
   "version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at": "2027-01-01T00:44:46.572Z",
+  "updated_at": "2027-01-01T08:28:49.682Z",
   "sources": [
     {
       "name": "National Weather Service",
@@ -16,7 +16,7 @@
   ],
   "zones": {
     "santa-cruz": {
-      "updated": "2027-01-01T00:44:46.572Z",
+      "updated": "2027-01-01T08:28:49.682Z",
       "zone": "santa-cruz",
       "zoneName": "Santa Cruz",
       "location": {
@@ -24,31 +24,27 @@
         "longitude": -122.0308
       },
       "current": {
-        "temperature": 54,
+        "temperature": 50,
         "temperatureUnit": "F",
-        "apparentTemperature": 53,
-        "conditions": "Slight Chance Light Rain",
-        "detailedForecast": "A slight chance of rain. Cloudy. High near 58, with temperatures falling to around 54 in the afternoon. South southwest wind around 2 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
-        "wind": "2 mph",
-        "windSpeed": 1.7,
-        "windGust": 6.5,
-        "windDirection": "ESE",
+        "apparentTemperature": 45,
+        "conditions": "Light Rain Likely",
+        "detailedForecast": "Rain likely. Mostly cloudy. High near 56, with temperatures falling to around 52 in the afternoon. North northeast wind 5 to 8 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible.",
+        "wind": "6 mph",
+        "windSpeed": 6,
+        "windGust": 12.8,
+        "windDirection": "N",
         "precipitation": 0,
-        "soilTemp": 55,
-        "soilMoisture": 0.345,
-        "humidity": 79,
-        "vapourPressureDeficit": 0.31,
-        "precipitationProbability": 2
+        "soilTemp": 51,
+        "soilMoisture": 0.333,
+        "humidity": 77,
+        "vapourPressureDeficit": 0.28,
+        "precipitationProbability": 3
       },
       "rainfall": {
-        "today": 0.205,
-        "last7Days": 2.8240000000000003,
-        "last30Days": 3.218,
+        "today": 0.93,
+        "last7Days": 3.5610000000000004,
+        "last30Days": 4.148,
         "dailyData": [
-          {
-            "date": "2026-12-02",
-            "amount": 0
-          },
           {
             "date": "2026-12-03",
             "amount": 0.122
@@ -164,149 +160,139 @@
           {
             "date": "2026-12-31",
             "amount": 0.205
+          },
+          {
+            "date": "2027-01-01",
+            "amount": 0.93
           }
         ]
       },
       "gardenMetrics": {
         "today": {
-          "date": "2026-12-31",
-          "high": 57.3,
-          "low": 49.8,
-          "precipitation": 0.205,
-          "precipitationProbability": 83,
-          "uvIndex": 1.95,
-          "evapotranspiration": 0.042,
-          "windGust": 27.1
+          "date": "2027-01-01",
+          "high": 52.8,
+          "low": 47.1,
+          "precipitation": 0.93,
+          "precipitationProbability": 69,
+          "uvIndex": 1.85,
+          "evapotranspiration": 0.036,
+          "windGust": 42.5
         },
         "upcoming": [
           {
-            "date": "2026-12-31",
-            "high": 57.3,
-            "low": 49.8,
-            "precipitation": 0.205,
-            "precipitationProbability": 83,
-            "uvIndex": 1.95,
-            "evapotranspiration": 0.042,
-            "windGust": 27.1
-          },
-          {
             "date": "2027-01-01",
-            "high": 56,
-            "low": 46.6,
-            "precipitation": 0.009,
-            "precipitationProbability": 31,
-            "uvIndex": 2.55,
-            "evapotranspiration": 0.062,
-            "windGust": 30.4
+            "high": 52.8,
+            "low": 47.1,
+            "precipitation": 0.93,
+            "precipitationProbability": 69,
+            "uvIndex": 1.85,
+            "evapotranspiration": 0.036,
+            "windGust": 42.5
           },
           {
             "date": "2027-01-02",
-            "high": 56.6,
-            "low": 44.8,
+            "high": 54.6,
+            "low": 47.2,
             "precipitation": 0,
-            "precipitationProbability": 84,
-            "uvIndex": 2.85,
-            "evapotranspiration": 0.076,
-            "windGust": 36
+            "precipitationProbability": 88,
+            "uvIndex": 2.9,
+            "evapotranspiration": 0.068,
+            "windGust": 39.6
           },
           {
             "date": "2027-01-03",
-            "high": 57.8,
-            "low": 47.5,
-            "precipitation": 1.819,
+            "high": 58.5,
+            "low": 46.9,
+            "precipitation": 2.138,
             "precipitationProbability": 100,
-            "uvIndex": 1.25,
-            "evapotranspiration": 0.027,
-            "windGust": 24.8
+            "uvIndex": 1.1,
+            "evapotranspiration": 0.04,
+            "windGust": 38.5
           },
           {
             "date": "2027-01-04",
-            "high": 57.4,
-            "low": 51.6,
+            "high": 57.2,
+            "low": 49.8,
             "precipitation": 0,
-            "precipitationProbability": 52,
-            "uvIndex": 3.05,
-            "evapotranspiration": 0.055,
-            "windGust": 7.4
+            "precipitationProbability": 59,
+            "uvIndex": 2.95,
+            "evapotranspiration": 0.052,
+            "windGust": 10.1
           },
           {
             "date": "2027-01-05",
-            "high": 59.7,
-            "low": 53.2,
-            "precipitation": 0.059,
-            "precipitationProbability": 56,
-            "uvIndex": 1.75,
-            "evapotranspiration": 0.042,
-            "windGust": 21
+            "high": 58.9,
+            "low": 51.7,
+            "precipitation": 0,
+            "precipitationProbability": 74,
+            "uvIndex": 1.3,
+            "evapotranspiration": 0.037,
+            "windGust": 19.7
           },
           {
             "date": "2027-01-06",
-            "high": 61.5,
-            "low": 57,
-            "precipitation": 0.15,
-            "precipitationProbability": 65,
-            "uvIndex": 1.55,
-            "evapotranspiration": 0.03,
-            "windGust": 21.3
+            "high": 61.1,
+            "low": 55.3,
+            "precipitation": 0.205,
+            "precipitationProbability": 80,
+            "uvIndex": 0.8,
+            "evapotranspiration": 0.025,
+            "windGust": 26.2
+          },
+          {
+            "date": "2027-01-07",
+            "high": 61.3,
+            "low": 52.6,
+            "precipitation": 0.752,
+            "precipitationProbability": 75,
+            "uvIndex": 3.05,
+            "evapotranspiration": 0.077,
+            "windGust": 40.3
           }
         ]
       },
       "forecast": [
         {
-          "name": "This Afternoon",
-          "startTime": "2026-12-31T16:00:00-08:00",
-          "endTime": "2026-12-31T18:00:00-08:00",
-          "temperature": 58,
-          "temperatureUnit": "F",
-          "conditions": "Slight Chance Light Rain",
-          "detailedForecast": "A slight chance of rain. Cloudy. High near 58, with temperatures falling to around 54 in the afternoon. South southwest wind around 2 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,20?size=medium",
-          "isDaytime": true,
-          "precipitation": 16,
-          "wind": "2 mph",
-          "windDirection": "SSW"
-        },
-        {
-          "name": "Tonight",
-          "startTime": "2026-12-31T18:00:00-08:00",
+          "name": "Overnight",
+          "startTime": "2027-01-01T00:00:00-08:00",
           "endTime": "2027-01-01T06:00:00-08:00",
           "temperature": 42,
           "temperatureUnit": "F",
-          "conditions": "Light Rain Likely",
-          "detailedForecast": "Rain likely. Cloudy. Low around 42, with temperatures rising to around 44 overnight. East wind 1 to 5 mph. Chance of precipitation is 60%. New rainfall amounts between a tenth and quarter of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,60/rain,50?size=medium",
+          "conditions": "Chance Light Rain",
+          "detailedForecast": "A chance of rain. Cloudy. Low around 42, with temperatures rising to around 44 overnight. East northeast wind around 5 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,40?size=medium",
           "isDaytime": false,
-          "precipitation": 55,
-          "wind": "1 to 5 mph",
-          "windDirection": "E"
+          "precipitation": 39,
+          "wind": "5 mph",
+          "windDirection": "ENE"
         },
         {
           "name": "New Year's Day",
           "startTime": "2027-01-01T06:00:00-08:00",
           "endTime": "2027-01-01T18:00:00-08:00",
-          "temperature": 55,
+          "temperature": 56,
           "temperatureUnit": "F",
           "conditions": "Light Rain Likely",
-          "detailedForecast": "Rain likely. Mostly cloudy. High near 55, with temperatures falling to around 51 in the afternoon. Northeast wind 5 to 9 mph, with gusts as high as 18 mph. Chance of precipitation is 60%. New rainfall amounts between a quarter and half of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,60/rain,50?size=medium",
+          "detailedForecast": "Rain likely. Mostly cloudy. High near 56, with temperatures falling to around 52 in the afternoon. North northeast wind 5 to 8 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,60/rain,40?size=medium",
           "isDaytime": true,
-          "precipitation": 64,
-          "wind": "5 to 9 mph",
-          "windDirection": "NE"
+          "precipitation": 60,
+          "wind": "5 to 8 mph",
+          "windDirection": "NNE"
         },
         {
           "name": "Friday Night",
           "startTime": "2027-01-01T18:00:00-08:00",
           "endTime": "2027-01-02T06:00:00-08:00",
-          "temperature": 41,
+          "temperature": 42,
           "temperatureUnit": "F",
           "conditions": "Chance Light Rain",
-          "detailedForecast": "A chance of rain. Partly cloudy, with a low around 41. North northwest wind 7 to 13 mph, with gusts as high as 30 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,30/rain,40?size=medium",
+          "detailedForecast": "A chance of rain. Partly cloudy, with a low around 42. Northwest wind 6 to 13 mph, with gusts as high as 30 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,20/rain,30?size=medium",
           "isDaytime": false,
-          "precipitation": 35,
-          "wind": "7 to 13 mph",
-          "windDirection": "NNW"
+          "precipitation": 31,
+          "wind": "6 to 13 mph",
+          "windDirection": "NW"
         },
         {
           "name": "Saturday",
@@ -314,12 +300,12 @@
           "endTime": "2027-01-02T18:00:00-08:00",
           "temperature": 58,
           "temperatureUnit": "F",
-          "conditions": "Slight Chance Light Rain then Mostly Sunny",
-          "detailedForecast": "A slight chance of rain before 10am. Mostly sunny, with a high near 58. Northwest wind 7 to 13 mph, with gusts as high as 29 mph. Chance of precipitation is 20%.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,20/sct?size=medium",
+          "conditions": "Chance Light Rain then Mostly Sunny",
+          "detailedForecast": "A chance of rain before noon. Mostly sunny, with a high near 58. Northwest wind 7 to 14 mph, with gusts as high as 29 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,40/sct?size=medium",
           "isDaytime": true,
-          "precipitation": 19,
-          "wind": "7 to 13 mph",
+          "precipitation": 35,
+          "wind": "7 to 14 mph",
           "windDirection": "NW"
         },
         {
@@ -329,12 +315,12 @@
           "temperature": 44,
           "temperatureUnit": "F",
           "conditions": "Rain",
-          "detailedForecast": "Rain after 10pm. Mostly cloudy, with a low around 44. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,80/rain,100?size=medium",
+          "detailedForecast": "Rain after 10pm. Mostly cloudy, with a low around 44. Southwest wind 2 to 12 mph, with gusts as high as 28 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,90/rain,100?size=medium",
           "isDaytime": false,
           "precipitation": 100,
           "wind": "2 to 12 mph",
-          "windDirection": "SSW"
+          "windDirection": "SW"
         },
         {
           "name": "Sunday",
@@ -342,27 +328,27 @@
           "endTime": "2027-01-03T18:00:00-08:00",
           "temperature": 60,
           "temperatureUnit": "F",
-          "conditions": "Showers And Thunderstorms then Light Rain",
-          "detailedForecast": "Rain before 7am, then showers and thunderstorms between 7am and 10am, then rain. Mostly cloudy, with a high near 60.",
-          "icon": "https://api.weather.gov/icons/land/day/tsra,100/rain,80?size=medium",
+          "conditions": "Rain",
+          "detailedForecast": "Rain. Mostly cloudy, with a high near 60. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,100/rain,60?size=medium",
           "isDaytime": true,
           "precipitation": 100,
-          "wind": "6 to 14 mph",
+          "wind": "5 to 14 mph",
           "windDirection": "SW"
         },
         {
           "name": "Sunday Night",
           "startTime": "2027-01-03T18:00:00-08:00",
           "endTime": "2027-01-04T06:00:00-08:00",
-          "temperature": 44,
+          "temperature": 43,
           "temperatureUnit": "F",
-          "conditions": "Chance Light Rain",
-          "detailedForecast": "A chance of rain before 1am, then a chance of rain and patchy fog. Mostly cloudy, with a low around 44.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,40/rain,50?size=medium",
+          "conditions": "Slight Chance Light Rain then Patchy Fog",
+          "detailedForecast": "A slight chance of rain before 10pm, then patchy fog and a slight chance of rain. Mostly cloudy, with a low around 43.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,20?size=medium",
           "isDaytime": false,
-          "precipitation": 51,
-          "wind": "2 to 6 mph",
-          "windDirection": "ENE"
+          "precipitation": 23,
+          "wind": "5 mph",
+          "windDirection": "NE"
         },
         {
           "name": "Monday",
@@ -370,26 +356,26 @@
           "endTime": "2027-01-04T18:00:00-08:00",
           "temperature": 60,
           "temperatureUnit": "F",
-          "conditions": "Light Rain Likely",
-          "detailedForecast": "Rain likely. Mostly cloudy, with a high near 60.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,60?size=medium",
+          "conditions": "Chance Light Rain",
+          "detailedForecast": "A chance of rain. Mostly cloudy, with a high near 60.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,40/rain,50?size=medium",
           "isDaytime": true,
-          "precipitation": 58,
-          "wind": "2 to 7 mph",
-          "windDirection": "SE"
+          "precipitation": 48,
+          "wind": "2 to 6 mph",
+          "windDirection": "ESE"
         },
         {
           "name": "Monday Night",
           "startTime": "2027-01-04T18:00:00-08:00",
           "endTime": "2027-01-05T06:00:00-08:00",
-          "temperature": 48,
+          "temperature": 49,
           "temperatureUnit": "F",
-          "conditions": "Light Rain Likely",
-          "detailedForecast": "Rain likely. Mostly cloudy, with a low around 48.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,60/rain,70?size=medium",
+          "conditions": "Light Rain",
+          "detailedForecast": "Rain. Mostly cloudy, with a low around 49.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,60/rain,80?size=medium",
           "isDaytime": false,
-          "precipitation": 70,
-          "wind": "5 to 9 mph",
+          "precipitation": 76,
+          "wind": "5 to 10 mph",
           "windDirection": "SSE"
         },
         {
@@ -402,8 +388,8 @@
           "detailedForecast": "Rain. Mostly cloudy, with a high near 63.",
           "icon": "https://api.weather.gov/icons/land/day/rain,80?size=medium",
           "isDaytime": true,
-          "precipitation": 75,
-          "wind": "9 to 13 mph",
+          "precipitation": 83,
+          "wind": "10 to 15 mph",
           "windDirection": "S"
         },
         {
@@ -412,12 +398,12 @@
           "endTime": "2027-01-06T06:00:00-08:00",
           "temperature": 52,
           "temperatureUnit": "F",
-          "conditions": "Light Rain Likely",
-          "detailedForecast": "Rain likely. Mostly cloudy, with a low around 52.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,70?size=medium",
+          "conditions": "Light Rain",
+          "detailedForecast": "Rain. Cloudy, with a low around 52.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,80/rain,90?size=medium",
           "isDaytime": false,
-          "precipitation": 74,
-          "wind": "9 mph",
+          "precipitation": 87,
+          "wind": "12 mph",
           "windDirection": "S"
         },
         {
@@ -426,41 +412,45 @@
           "endTime": "2027-01-06T18:00:00-08:00",
           "temperature": 64,
           "temperatureUnit": "F",
-          "conditions": "Light Rain Likely",
-          "detailedForecast": "Rain likely. Mostly cloudy, with a high near 64.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,70?size=medium",
+          "conditions": "Light Rain",
+          "detailedForecast": "Rain. Cloudy, with a high near 64.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,90?size=medium",
           "isDaytime": true,
-          "precipitation": 74,
-          "wind": "8 to 17 mph",
+          "precipitation": 87,
+          "wind": "10 to 20 mph",
           "windDirection": "S"
         },
         {
           "name": "Wednesday Night",
           "startTime": "2027-01-06T18:00:00-08:00",
           "endTime": "2027-01-07T06:00:00-08:00",
-          "temperature": 51,
+          "temperature": 52,
+          "temperatureUnit": "F",
+          "conditions": "Rain",
+          "detailedForecast": "Rain. Mostly cloudy, with a low around 52.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,80?size=medium",
+          "isDaytime": false,
+          "precipitation": 84,
+          "wind": "16 mph",
+          "windDirection": "SSW"
+        },
+        {
+          "name": "Thursday",
+          "startTime": "2027-01-07T06:00:00-08:00",
+          "endTime": "2027-01-07T18:00:00-08:00",
+          "temperature": 64,
           "temperatureUnit": "F",
           "conditions": "Light Rain",
-          "detailedForecast": "Rain. Mostly cloudy, with a low around 51.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,70/rain,80?size=medium",
-          "isDaytime": false,
-          "precipitation": 83,
-          "wind": "8 to 12 mph",
-          "windDirection": "SSW"
+          "detailedForecast": "Rain. Mostly cloudy, with a high near 64.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,80/rain,50?size=medium",
+          "isDaytime": true,
+          "precipitation": 76,
+          "wind": "6 to 16 mph",
+          "windDirection": "WSW"
         }
       ],
       "hasActiveAlerts": true,
       "alerts": [
-        {
-          "event": "Flood Watch",
-          "headline": "Flood Watch issued December 31 at 2:08PM PST until January 2 at 4:00AM PST by NWS San Francisco CA",
-          "severity": "Severe",
-          "urgency": "Future",
-          "description": "* WHAT...Flooding caused by excessive rainfall remains possible.\n\n* WHERE...The Bay Area and Central Coast.\n\n* WHEN...Through late Friday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nFlooding may occur in poor drainage and urban areas. Low-water\ncrossings may be flooded.\n\n* ADDITIONAL DETAILS...\n- Multiple rounds of moderate to heavy rainfall are expected now\nthrough late Friday night. An additional 2 to 4 inches are\npossible for many locations over that time frame, with locally\nhigher amounts up to 6 inches or more for heaviest impacted\ncoastal ranges. Rises in creeks and mainstream rivers are\nexpected to lead to additional flooding concerns. Increasingly\nsaturated soils may lead to flash flooding, landslides and debris\nflows, especially for the Pickett, Timber and Plaskett Fire burn\nscars.\n- http://www.weather.gov/safety/flood",
-          "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
-          "expires": "2027-01-01T06:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b2756f7b34873ba5040a6c6a57aa1f8c7b347758.001.1"
-        },
         {
           "event": "Coastal Flood Advisory",
           "headline": "Coastal Flood Advisory issued December 31 at 10:56AM PST until January 1 at 10:00AM PST by NWS San Francisco CA",
@@ -484,7 +474,7 @@
       ]
     },
     "slv": {
-      "updated": "2027-01-01T00:44:46.572Z",
+      "updated": "2027-01-01T08:28:49.682Z",
       "zone": "slv",
       "zoneName": "San Lorenzo Valley",
       "location": {
@@ -492,31 +482,27 @@
         "longitude": -122.1222
       },
       "current": {
-        "temperature": 52,
+        "temperature": 48,
         "temperatureUnit": "F",
-        "apparentTemperature": 50,
-        "conditions": "Slight Chance Light Rain",
-        "detailedForecast": "A slight chance of rain before 5pm. Mostly cloudy. High near 55, with temperatures falling to around 50 in the afternoon. Southwest wind around 1 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
+        "apparentTemperature": 45,
+        "conditions": "Chance Light Rain",
+        "detailedForecast": "A chance of rain and patchy fog. Mostly cloudy. High near 52, with temperatures falling to around 48 in the afternoon. North wind around 3 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
         "wind": "3 mph",
-        "windSpeed": 3.1,
-        "windGust": 8.7,
-        "windDirection": "SE",
+        "windSpeed": 2.9,
+        "windGust": 6.7,
+        "windDirection": "WSW",
         "precipitation": 0,
-        "soilTemp": 53,
-        "soilMoisture": 0.345,
-        "humidity": 79,
-        "vapourPressureDeficit": 0.33,
-        "precipitationProbability": 1
+        "soilTemp": 49,
+        "soilMoisture": 0.333,
+        "humidity": 76,
+        "vapourPressureDeficit": 0.26,
+        "precipitationProbability": 2
       },
       "rainfall": {
-        "today": 0.626,
-        "last7Days": 6.312,
-        "last30Days": 7.154,
+        "today": 1.132,
+        "last7Days": 6.986999999999999,
+        "last30Days": 8.286,
         "dailyData": [
-          {
-            "date": "2026-12-02",
-            "amount": 0
-          },
           {
             "date": "2026-12-03",
             "amount": 0.291
@@ -632,121 +618,111 @@
           {
             "date": "2026-12-31",
             "amount": 0.626
+          },
+          {
+            "date": "2027-01-01",
+            "amount": 1.132
           }
         ]
       },
       "gardenMetrics": {
         "today": {
-          "date": "2026-12-31",
-          "high": 55.3,
-          "low": 48.4,
-          "precipitation": 0.626,
-          "precipitationProbability": 83,
-          "uvIndex": 2.3,
-          "evapotranspiration": 0.039,
-          "windGust": 27.7
+          "date": "2027-01-01",
+          "high": 51,
+          "low": 45.4,
+          "precipitation": 1.132,
+          "precipitationProbability": 68,
+          "uvIndex": 2.55,
+          "evapotranspiration": 0.027,
+          "windGust": 32.7
         },
         "upcoming": [
           {
-            "date": "2026-12-31",
-            "high": 55.3,
-            "low": 48.4,
-            "precipitation": 0.626,
-            "precipitationProbability": 83,
-            "uvIndex": 2.3,
-            "evapotranspiration": 0.039,
-            "windGust": 27.7
-          },
-          {
             "date": "2027-01-01",
-            "high": 53.1,
-            "low": 46.2,
-            "precipitation": 0,
-            "precipitationProbability": 22,
-            "uvIndex": 2.15,
-            "evapotranspiration": 0.056,
-            "windGust": 33.1
+            "high": 51,
+            "low": 45.4,
+            "precipitation": 1.132,
+            "precipitationProbability": 68,
+            "uvIndex": 2.55,
+            "evapotranspiration": 0.027,
+            "windGust": 32.7
           },
           {
             "date": "2027-01-02",
-            "high": 54,
-            "low": 42.4,
-            "precipitation": 0,
-            "precipitationProbability": 86,
-            "uvIndex": 3.1,
-            "evapotranspiration": 0.057,
-            "windGust": 36.7
+            "high": 52.4,
+            "low": 45.1,
+            "precipitation": 0.007,
+            "precipitationProbability": 89,
+            "uvIndex": 2.85,
+            "evapotranspiration": 0.068,
+            "windGust": 41.6
           },
           {
             "date": "2027-01-03",
-            "high": 55.3,
-            "low": 43.2,
-            "precipitation": 2.13,
+            "high": 55.8,
+            "low": 42.9,
+            "precipitation": 2.047,
             "precipitationProbability": 100,
             "uvIndex": 1.45,
-            "evapotranspiration": 0.018,
-            "windGust": 29.8
+            "evapotranspiration": 0.019,
+            "windGust": 36.9
           },
           {
             "date": "2027-01-04",
-            "high": 57.9,
-            "low": 46.3,
+            "high": 56.9,
+            "low": 44.3,
             "precipitation": 0,
-            "precipitationProbability": 53,
-            "uvIndex": 3.05,
-            "evapotranspiration": 0.047,
-            "windGust": 8.5
+            "precipitationProbability": 62,
+            "uvIndex": 2.7,
+            "evapotranspiration": 0.042,
+            "windGust": 12.5
           },
           {
             "date": "2027-01-05",
-            "high": 58.1,
-            "low": 47.6,
-            "precipitation": 0.063,
-            "precipitationProbability": 61,
-            "uvIndex": 1.55,
-            "evapotranspiration": 0.027,
-            "windGust": 20.4
+            "high": 56.3,
+            "low": 46.3,
+            "precipitation": 0.004,
+            "precipitationProbability": 77,
+            "uvIndex": 1.2,
+            "evapotranspiration": 0.025,
+            "windGust": 24.2
           },
           {
             "date": "2027-01-06",
-            "high": 58.8,
-            "low": 54.1,
-            "precipitation": 0.165,
-            "precipitationProbability": 65,
-            "uvIndex": 0.7,
-            "evapotranspiration": 0.012,
-            "windGust": 18.1
+            "high": 59.3,
+            "low": 52.4,
+            "precipitation": 0.339,
+            "precipitationProbability": 82,
+            "uvIndex": 0.45,
+            "evapotranspiration": 0.011,
+            "windGust": 26.4
+          },
+          {
+            "date": "2027-01-07",
+            "high": 57.9,
+            "low": 46.1,
+            "precipitation": 0.937,
+            "precipitationProbability": 72,
+            "uvIndex": 2.95,
+            "evapotranspiration": 0.051,
+            "windGust": 38.5
           }
         ]
       },
       "forecast": [
         {
-          "name": "This Afternoon",
-          "startTime": "2026-12-31T16:00:00-08:00",
-          "endTime": "2026-12-31T18:00:00-08:00",
-          "temperature": 55,
-          "temperatureUnit": "F",
-          "conditions": "Slight Chance Light Rain",
-          "detailedForecast": "A slight chance of rain before 5pm. Mostly cloudy. High near 55, with temperatures falling to around 50 in the afternoon. Southwest wind around 1 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,20?size=medium",
-          "isDaytime": true,
-          "precipitation": 16,
-          "wind": "1 mph",
-          "windDirection": "SW"
-        },
-        {
-          "name": "Tonight",
-          "startTime": "2026-12-31T18:00:00-08:00",
+          "name": "Overnight",
+          "startTime": "2027-01-01T00:00:00-08:00",
           "endTime": "2027-01-01T06:00:00-08:00",
           "temperature": 39,
           "temperatureUnit": "F",
-          "conditions": "Chance Light Rain",
-          "detailedForecast": "A chance of rain before 9pm, then a chance of rain and patchy fog between 9pm and 4am, then patchy fog and a slight chance of rain. Cloudy. Low around 39, with temperatures rising to around 42 overnight. Southeast wind around 1 mph. Chance of precipitation is 50%. New rainfall amounts between a tenth and quarter of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,50/rain,40?size=medium",
+          "conditions": "Patchy Fog",
+          "detailedForecast": "Patchy fog and a slight chance of rain before 2am, then a chance of rain and patchy fog between 2am and 4am, then areas of fog and a slight chance of rain. Mostly cloudy. Low around 39, with temperatures rising to around 42 overnight. East northeast wind around 1 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,40?size=medium",
           "isDaytime": false,
-          "precipitation": 46,
+          "precipitation": 37,
           "wind": "1 mph",
-          "windDirection": "SE"
+          "windDirection": "ENE"
         },
         {
           "name": "New Year's Day",
@@ -755,12 +731,12 @@
           "temperature": 52,
           "temperatureUnit": "F",
           "conditions": "Chance Light Rain",
-          "detailedForecast": "A chance of rain and patchy fog. Mostly cloudy. High near 52, with temperatures falling to around 48 in the afternoon. Northeast wind 1 to 5 mph. Chance of precipitation is 50%. New rainfall amounts between a quarter and half of an inch possible.",
+          "detailedForecast": "A chance of rain and patchy fog. Mostly cloudy. High near 52, with temperatures falling to around 48 in the afternoon. North wind around 3 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
           "icon": "https://api.weather.gov/icons/land/day/rain,50/rain,40?size=medium",
           "isDaytime": true,
-          "precipitation": 52,
-          "wind": "1 to 5 mph",
-          "windDirection": "NE"
+          "precipitation": 54,
+          "wind": "3 mph",
+          "windDirection": "N"
         },
         {
           "name": "Friday Night",
@@ -768,12 +744,12 @@
           "endTime": "2027-01-02T06:00:00-08:00",
           "temperature": 40,
           "temperatureUnit": "F",
-          "conditions": "Slight Chance Light Rain",
-          "detailedForecast": "A slight chance of rain before 2am. Partly cloudy, with a low around 40. Northwest wind 5 to 8 mph, with gusts as high as 28 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,20?size=medium",
+          "conditions": "Partly Cloudy then Slight Chance Light Rain",
+          "detailedForecast": "A slight chance of rain between 3am and 4am. Partly cloudy. Low around 40, with temperatures rising to around 42 overnight. Northwest wind 2 to 8 mph, with gusts as high as 28 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/night/sct/rain,20?size=medium",
           "isDaytime": false,
-          "precipitation": 22,
-          "wind": "5 to 8 mph",
+          "precipitation": 24,
+          "wind": "2 to 8 mph",
           "windDirection": "NW"
         },
         {
@@ -782,13 +758,13 @@
           "endTime": "2027-01-02T18:00:00-08:00",
           "temperature": 55,
           "temperatureUnit": "F",
-          "conditions": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny, with a high near 55. West northwest wind 2 to 7 mph, with gusts as high as 26 mph.",
-          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
+          "conditions": "Chance Light Rain then Mostly Sunny",
+          "detailedForecast": "A chance of rain before noon. Mostly sunny, with a high near 55. Northwest wind 2 to 8 mph, with gusts as high as 26 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,30/sct?size=medium",
           "isDaytime": true,
-          "precipitation": 14,
-          "wind": "2 to 7 mph",
-          "windDirection": "WNW"
+          "precipitation": 34,
+          "wind": "2 to 8 mph",
+          "windDirection": "NW"
         },
         {
           "name": "Saturday Night",
@@ -796,9 +772,9 @@
           "endTime": "2027-01-03T06:00:00-08:00",
           "temperature": 42,
           "temperatureUnit": "F",
-          "conditions": "Rain then Showers And Thunderstorms",
-          "detailedForecast": "Rain between 10pm and 4am, then showers and thunderstorms. Mostly cloudy, with a low around 42. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,90/tsra_sct,100?size=medium",
+          "conditions": "Rain",
+          "detailedForecast": "Rain after 10pm. Mostly cloudy, with a low around 42. South southwest wind 0 to 8 mph, with gusts as high as 26 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,90/rain,100?size=medium",
           "isDaytime": false,
           "precipitation": 100,
           "wind": "0 to 8 mph",
@@ -810,27 +786,27 @@
           "endTime": "2027-01-03T18:00:00-08:00",
           "temperature": 57,
           "temperatureUnit": "F",
-          "conditions": "Showers And Thunderstorms then Light Rain",
-          "detailedForecast": "Showers and thunderstorms before 10am, then rain. Mostly cloudy, with a high near 57.",
-          "icon": "https://api.weather.gov/icons/land/day/tsra,100/rain,80?size=medium",
+          "conditions": "Rain",
+          "detailedForecast": "Rain. Mostly cloudy, with a high near 57. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,100/rain,60?size=medium",
           "isDaytime": true,
           "precipitation": 100,
-          "wind": "2 to 8 mph",
-          "windDirection": "SSW"
+          "wind": "2 to 9 mph",
+          "windDirection": "SW"
         },
         {
           "name": "Sunday Night",
           "startTime": "2027-01-03T18:00:00-08:00",
           "endTime": "2027-01-04T06:00:00-08:00",
-          "temperature": 42,
+          "temperature": 41,
           "temperatureUnit": "F",
-          "conditions": "Chance Light Rain",
-          "detailedForecast": "A chance of rain before 8pm, then a chance of rain and patchy fog between 8pm and 1am, then areas of fog and a chance of rain between 1am and 2am, then a chance of rain and patchy fog. Mostly cloudy, with a low around 42.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,40/rain,50?size=medium",
+          "conditions": "Slight Chance Light Rain then Patchy Fog",
+          "detailedForecast": "A slight chance of rain before 11pm, then patchy fog and a slight chance of rain. Mostly cloudy, with a low around 41.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,20?size=medium",
           "isDaytime": false,
-          "precipitation": 46,
+          "precipitation": 20,
           "wind": "2 mph",
-          "windDirection": "NE"
+          "windDirection": "W"
         },
         {
           "name": "Monday",
@@ -838,13 +814,13 @@
           "endTime": "2027-01-04T18:00:00-08:00",
           "temperature": 58,
           "temperatureUnit": "F",
-          "conditions": "Light Rain Likely",
-          "detailedForecast": "A chance of rain and patchy fog before 8am, then areas of fog and a chance of rain between 8am and 10am, then rain likely and patchy fog. Mostly cloudy, with a high near 58.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,60?size=medium",
+          "conditions": "Chance Light Rain",
+          "detailedForecast": "A chance of rain and patchy fog. Mostly cloudy, with a high near 58.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,40/rain,50?size=medium",
           "isDaytime": true,
-          "precipitation": 61,
-          "wind": "3 mph",
-          "windDirection": "SE"
+          "precipitation": 49,
+          "wind": "0 to 3 mph",
+          "windDirection": "SSE"
         },
         {
           "name": "Monday Night",
@@ -852,26 +828,26 @@
           "endTime": "2027-01-05T06:00:00-08:00",
           "temperature": 46,
           "temperatureUnit": "F",
-          "conditions": "Light Rain Likely",
-          "detailedForecast": "Rain likely. Mostly cloudy, with a low around 46.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,60/rain,70?size=medium",
+          "conditions": "Light Rain",
+          "detailedForecast": "Rain. Mostly cloudy, with a low around 46.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,60/rain,80?size=medium",
           "isDaytime": false,
-          "precipitation": 71,
-          "wind": "2 to 7 mph",
-          "windDirection": "S"
+          "precipitation": 78,
+          "wind": "3 to 8 mph",
+          "windDirection": "SSE"
         },
         {
           "name": "Tuesday",
           "startTime": "2027-01-05T06:00:00-08:00",
           "endTime": "2027-01-05T18:00:00-08:00",
-          "temperature": 61,
+          "temperature": 62,
           "temperatureUnit": "F",
           "conditions": "Light Rain",
-          "detailedForecast": "Rain. Mostly cloudy, with a high near 61.",
+          "detailedForecast": "Rain. Mostly cloudy, with a high near 62.",
           "icon": "https://api.weather.gov/icons/land/day/rain,80?size=medium",
           "isDaytime": true,
-          "precipitation": 75,
-          "wind": "5 to 8 mph",
+          "precipitation": 82,
+          "wind": "8 mph",
           "windDirection": "S"
         },
         {
@@ -880,12 +856,12 @@
           "endTime": "2027-01-06T06:00:00-08:00",
           "temperature": 50,
           "temperatureUnit": "F",
-          "conditions": "Light Rain Likely",
-          "detailedForecast": "Rain likely. Mostly cloudy, with a low around 50.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,70?size=medium",
+          "conditions": "Light Rain",
+          "detailedForecast": "Rain. Cloudy, with a low around 50.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,80/rain,90?size=medium",
           "isDaytime": false,
-          "precipitation": 72,
-          "wind": "6 mph",
+          "precipitation": 87,
+          "wind": "7 mph",
           "windDirection": "S"
         },
         {
@@ -894,45 +870,48 @@
           "endTime": "2027-01-06T18:00:00-08:00",
           "temperature": 63,
           "temperatureUnit": "F",
-          "conditions": "Light Rain Likely",
-          "detailedForecast": "Rain likely. Mostly cloudy, with a high near 63.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,70?size=medium",
+          "conditions": "Rain",
+          "detailedForecast": "Rain. Cloudy, with a high near 63.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,90?size=medium",
           "isDaytime": true,
-          "precipitation": 73,
-          "wind": "8 mph",
+          "precipitation": 88,
+          "wind": "9 mph",
           "windDirection": "S"
         },
         {
           "name": "Wednesday Night",
           "startTime": "2027-01-06T18:00:00-08:00",
           "endTime": "2027-01-07T06:00:00-08:00",
-          "temperature": 49,
+          "temperature": 50,
           "temperatureUnit": "F",
-          "conditions": "Light Rain",
-          "detailedForecast": "Rain. Mostly cloudy, with a low around 49.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,70/rain,80?size=medium",
+          "conditions": "Rain",
+          "detailedForecast": "Rain. Mostly cloudy, with a low around 50.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,80?size=medium",
           "isDaytime": false,
-          "precipitation": 81,
-          "wind": "5 to 8 mph",
-          "windDirection": "S"
+          "precipitation": 83,
+          "wind": "9 mph",
+          "windDirection": "SSW"
+        },
+        {
+          "name": "Thursday",
+          "startTime": "2027-01-07T06:00:00-08:00",
+          "endTime": "2027-01-07T18:00:00-08:00",
+          "temperature": 64,
+          "temperatureUnit": "F",
+          "conditions": "Light Rain Likely",
+          "detailedForecast": "Rain likely. Partly sunny, with a high near 64.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,70/rain,50?size=medium",
+          "isDaytime": true,
+          "precipitation": 74,
+          "wind": "3 to 9 mph",
+          "windDirection": "SW"
         }
       ],
-      "hasActiveAlerts": true,
-      "alerts": [
-        {
-          "event": "Flood Watch",
-          "headline": "Flood Watch issued December 31 at 2:08PM PST until January 2 at 4:00AM PST by NWS San Francisco CA",
-          "severity": "Severe",
-          "urgency": "Future",
-          "description": "* WHAT...Flooding caused by excessive rainfall remains possible.\n\n* WHERE...The Bay Area and Central Coast.\n\n* WHEN...Through late Friday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nFlooding may occur in poor drainage and urban areas. Low-water\ncrossings may be flooded.\n\n* ADDITIONAL DETAILS...\n- Multiple rounds of moderate to heavy rainfall are expected now\nthrough late Friday night. An additional 2 to 4 inches are\npossible for many locations over that time frame, with locally\nhigher amounts up to 6 inches or more for heaviest impacted\ncoastal ranges. Rises in creeks and mainstream rivers are\nexpected to lead to additional flooding concerns. Increasingly\nsaturated soils may lead to flash flooding, landslides and debris\nflows, especially for the Pickett, Timber and Plaskett Fire burn\nscars.\n- http://www.weather.gov/safety/flood",
-          "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
-          "expires": "2027-01-01T06:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b2756f7b34873ba5040a6c6a57aa1f8c7b347758.001.1"
-        }
-      ]
+      "hasActiveAlerts": false,
+      "alerts": []
     },
     "watsonville": {
-      "updated": "2027-01-01T00:44:46.572Z",
+      "updated": "2027-01-01T08:28:49.682Z",
       "zone": "watsonville",
       "zoneName": "Watsonville",
       "location": {
@@ -940,31 +919,27 @@
         "longitude": -121.7569
       },
       "current": {
-        "temperature": 54,
+        "temperature": 49,
         "temperatureUnit": "F",
-        "apparentTemperature": 52,
-        "conditions": "Slight Chance Light Rain",
-        "detailedForecast": "A slight chance of rain. Cloudy. High near 58, with temperatures falling to around 54 in the afternoon. South wind around 2 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
-        "wind": "3 mph",
-        "windSpeed": 3,
-        "windGust": 4.9,
-        "windDirection": "ESE",
+        "apparentTemperature": 45,
+        "conditions": "Light Rain Likely",
+        "detailedForecast": "Rain likely. Mostly cloudy. High near 54, with temperatures falling to around 51 in the afternoon. North northeast wind 3 to 8 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
+        "wind": "5 mph",
+        "windSpeed": 5.2,
+        "windGust": 14.1,
+        "windDirection": "E",
         "precipitation": 0,
-        "soilTemp": 54,
-        "soilMoisture": 0.364,
-        "humidity": 82,
-        "vapourPressureDeficit": 0.32,
-        "precipitationProbability": 4
+        "soilTemp": 49,
+        "soilMoisture": 0.35,
+        "humidity": 86,
+        "vapourPressureDeficit": 0.16,
+        "precipitationProbability": 3
       },
       "rainfall": {
-        "today": 0.72,
-        "last7Days": 6.184,
-        "last30Days": 6.4319999999999995,
+        "today": 0.285,
+        "last7Days": 5.992999999999999,
+        "last30Days": 6.717,
         "dailyData": [
-          {
-            "date": "2026-12-02",
-            "amount": 0
-          },
           {
             "date": "2026-12-03",
             "amount": 0.181
@@ -1080,121 +1055,111 @@
           {
             "date": "2026-12-31",
             "amount": 0.72
+          },
+          {
+            "date": "2027-01-01",
+            "amount": 0.285
           }
         ]
       },
       "gardenMetrics": {
         "today": {
-          "date": "2026-12-31",
-          "high": 56.3,
-          "low": 49.2,
-          "precipitation": 0.72,
-          "precipitationProbability": 92,
-          "uvIndex": 2.2,
-          "evapotranspiration": 0.035,
-          "windGust": 23.5
+          "date": "2027-01-01",
+          "high": 54.8,
+          "low": 47.5,
+          "precipitation": 0.285,
+          "precipitationProbability": 69,
+          "uvIndex": 2.15,
+          "evapotranspiration": 0.026,
+          "windGust": 34.9
         },
         "upcoming": [
           {
-            "date": "2026-12-31",
-            "high": 56.3,
-            "low": 49.2,
-            "precipitation": 0.72,
-            "precipitationProbability": 92,
-            "uvIndex": 2.2,
-            "evapotranspiration": 0.035,
-            "windGust": 23.5
-          },
-          {
             "date": "2027-01-01",
-            "high": 55.4,
-            "low": 43.9,
-            "precipitation": 0.02,
-            "precipitationProbability": 31,
-            "uvIndex": 0.75,
-            "evapotranspiration": 0.052,
-            "windGust": 21.5
+            "high": 54.8,
+            "low": 47.5,
+            "precipitation": 0.285,
+            "precipitationProbability": 69,
+            "uvIndex": 2.15,
+            "evapotranspiration": 0.026,
+            "windGust": 34.9
           },
           {
             "date": "2027-01-02",
-            "high": 56.4,
-            "low": 42.2,
-            "precipitation": 0,
-            "precipitationProbability": 64,
-            "uvIndex": 2.7,
-            "evapotranspiration": 0.05,
-            "windGust": 25.5
+            "high": 54.7,
+            "low": 43,
+            "precipitation": 0.055,
+            "precipitationProbability": 73,
+            "uvIndex": 3,
+            "evapotranspiration": 0.058,
+            "windGust": 35.6
           },
           {
             "date": "2027-01-03",
-            "high": 50.1,
-            "low": 44.4,
-            "precipitation": 1.126,
+            "high": 58.1,
+            "low": 43,
+            "precipitation": 1.752,
             "precipitationProbability": 100,
-            "uvIndex": 0.7,
-            "evapotranspiration": 0.01,
-            "windGust": 19.5
+            "uvIndex": 0.75,
+            "evapotranspiration": 0.016,
+            "windGust": 27.3
           },
           {
             "date": "2027-01-04",
-            "high": 59,
-            "low": 45.5,
+            "high": 58.1,
+            "low": 44.5,
             "precipitation": 0,
-            "precipitationProbability": 39,
-            "uvIndex": 2.8,
-            "evapotranspiration": 0.045,
-            "windGust": 6.7
+            "precipitationProbability": 47,
+            "uvIndex": 2.9,
+            "evapotranspiration": 0.042,
+            "windGust": 3.6
           },
           {
             "date": "2027-01-05",
-            "high": 59.4,
-            "low": 49.3,
-            "precipitation": 0.035,
-            "precipitationProbability": 45,
-            "uvIndex": 1.65,
-            "evapotranspiration": 0.03,
-            "windGust": 6.5
+            "high": 57.4,
+            "low": 46.2,
+            "precipitation": 0,
+            "precipitationProbability": 57,
+            "uvIndex": 1.9,
+            "evapotranspiration": 0.026,
+            "windGust": 5.8
           },
           {
             "date": "2027-01-06",
-            "high": 62.5,
-            "low": 52.4,
-            "precipitation": 0.063,
-            "precipitationProbability": 53,
-            "uvIndex": 2.1,
-            "evapotranspiration": 0.036,
-            "windGust": 11.4
+            "high": 63,
+            "low": 52.3,
+            "precipitation": 0.154,
+            "precipitationProbability": 70,
+            "uvIndex": 1.65,
+            "evapotranspiration": 0.032,
+            "windGust": 25.3
+          },
+          {
+            "date": "2027-01-07",
+            "high": 59.6,
+            "low": 46.8,
+            "precipitation": 0.65,
+            "precipitationProbability": 66,
+            "uvIndex": 3.05,
+            "evapotranspiration": 0.066,
+            "windGust": 36
           }
         ]
       },
       "forecast": [
         {
-          "name": "This Afternoon",
-          "startTime": "2026-12-31T16:00:00-08:00",
-          "endTime": "2026-12-31T18:00:00-08:00",
-          "temperature": 58,
-          "temperatureUnit": "F",
-          "conditions": "Slight Chance Light Rain",
-          "detailedForecast": "A slight chance of rain. Cloudy. High near 58, with temperatures falling to around 54 in the afternoon. South wind around 2 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,20?size=medium",
-          "isDaytime": true,
-          "precipitation": 23,
-          "wind": "2 mph",
-          "windDirection": "S"
-        },
-        {
           "name": "Tonight",
-          "startTime": "2026-12-31T18:00:00-08:00",
+          "startTime": "2026-12-31T23:00:00-08:00",
           "endTime": "2027-01-01T06:00:00-08:00",
           "temperature": 42,
           "temperatureUnit": "F",
           "conditions": "Chance Light Rain",
-          "detailedForecast": "A chance of rain. Cloudy. Low around 42, with temperatures rising to around 44 overnight. East wind around 3 mph. Chance of precipitation is 50%. New rainfall amounts between a tenth and quarter of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,50/rain,40?size=medium",
+          "detailedForecast": "A chance of rain. Cloudy. Low around 42, with temperatures rising to around 45 overnight. Northeast wind around 3 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,20/rain,40?size=medium",
           "isDaytime": false,
-          "precipitation": 53,
+          "precipitation": 35,
           "wind": "3 mph",
-          "windDirection": "E"
+          "windDirection": "NE"
         },
         {
           "name": "New Year's Day",
@@ -1203,12 +1168,12 @@
           "temperature": 54,
           "temperatureUnit": "F",
           "conditions": "Light Rain Likely",
-          "detailedForecast": "Rain likely. Mostly cloudy. High near 54, with temperatures falling to around 51 in the afternoon. Northeast wind 3 to 9 mph, with gusts as high as 18 mph. Chance of precipitation is 70%. New rainfall amounts between a quarter and half of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,70/rain,60?size=medium",
+          "detailedForecast": "Rain likely. Mostly cloudy. High near 54, with temperatures falling to around 51 in the afternoon. North northeast wind 3 to 8 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,70/rain,50?size=medium",
           "isDaytime": true,
-          "precipitation": 72,
-          "wind": "3 to 9 mph",
-          "windDirection": "NE"
+          "precipitation": 65,
+          "wind": "3 to 8 mph",
+          "windDirection": "NNE"
         },
         {
           "name": "Friday Night",
@@ -1216,13 +1181,13 @@
           "endTime": "2027-01-02T06:00:00-08:00",
           "temperature": 40,
           "temperatureUnit": "F",
-          "conditions": "Chance Light Rain",
-          "detailedForecast": "A chance of rain before 1am. Partly cloudy, with a low around 40. Northwest wind around 7 mph, with gusts as high as 22 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,30/rain,20?size=medium",
+          "conditions": "Slight Chance Light Rain",
+          "detailedForecast": "A slight chance of rain. Partly cloudy, with a low around 40. West northwest wind 2 to 7 mph, with gusts as high as 23 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,20?size=medium",
           "isDaytime": false,
-          "precipitation": 29,
-          "wind": "7 mph",
-          "windDirection": "NW"
+          "precipitation": 24,
+          "wind": "2 to 7 mph",
+          "windDirection": "WNW"
         },
         {
           "name": "Saturday",
@@ -1230,12 +1195,12 @@
           "endTime": "2027-01-02T18:00:00-08:00",
           "temperature": 58,
           "temperatureUnit": "F",
-          "conditions": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny, with a high near 58. West northwest wind 6 to 13 mph, with gusts as high as 23 mph.",
-          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
+          "conditions": "Chance Light Rain then Mostly Sunny",
+          "detailedForecast": "A chance of rain between 7am and 8am. Mostly sunny, with a high near 58. West northwest wind 7 to 13 mph, with gusts as high as 25 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,30/sct?size=medium",
           "isDaytime": true,
-          "precipitation": 10,
-          "wind": "6 to 13 mph",
+          "precipitation": 31,
+          "wind": "7 to 13 mph",
           "windDirection": "WNW"
         },
         {
@@ -1245,12 +1210,12 @@
           "temperature": 42,
           "temperatureUnit": "F",
           "conditions": "Rain",
-          "detailedForecast": "Rain after 10pm. Mostly cloudy, with a low around 42. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+          "detailedForecast": "Rain after 10pm. Mostly cloudy, with a low around 42. South wind 2 to 8 mph, with gusts as high as 23 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
           "icon": "https://api.weather.gov/icons/land/night/rain,70/rain,100?size=medium",
           "isDaytime": false,
-          "precipitation": 99,
+          "precipitation": 100,
           "wind": "2 to 8 mph",
-          "windDirection": "SSW"
+          "windDirection": "S"
         },
         {
           "name": "Sunday",
@@ -1258,13 +1223,13 @@
           "endTime": "2027-01-03T18:00:00-08:00",
           "temperature": 58,
           "temperatureUnit": "F",
-          "conditions": "Showers And Thunderstorms then Rain",
-          "detailedForecast": "Rain before 7am, then showers and thunderstorms between 7am and 10am, then rain. Mostly cloudy, with a high near 58.",
-          "icon": "https://api.weather.gov/icons/land/day/tsra,100/rain,90?size=medium",
+          "conditions": "Rain",
+          "detailedForecast": "Rain. Mostly cloudy, with a high near 58. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,100/rain,80?size=medium",
           "isDaytime": true,
-          "precipitation": 99,
-          "wind": "6 to 13 mph",
-          "windDirection": "S"
+          "precipitation": 100,
+          "wind": "5 to 13 mph",
+          "windDirection": "SSW"
         },
         {
           "name": "Sunday Night",
@@ -1272,27 +1237,27 @@
           "endTime": "2027-01-04T06:00:00-08:00",
           "temperature": 42,
           "temperatureUnit": "F",
-          "conditions": "Chance Light Rain",
-          "detailedForecast": "A chance of rain before 1am, then patchy fog and a slight chance of rain between 1am and 4am, then a chance of rain and patchy fog. Mostly cloudy, with a low around 42.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,40/rain,30?size=medium",
+          "conditions": "Slight Chance Light Rain",
+          "detailedForecast": "A slight chance of rain before 1am, then patchy fog and a slight chance of rain. Mostly cloudy, with a low around 42.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,20?size=medium",
           "isDaytime": false,
-          "precipitation": 41,
-          "wind": "2 to 6 mph",
-          "windDirection": "ESE"
+          "precipitation": 21,
+          "wind": "5 mph",
+          "windDirection": "NE"
         },
         {
           "name": "Monday",
           "startTime": "2027-01-04T06:00:00-08:00",
           "endTime": "2027-01-04T18:00:00-08:00",
-          "temperature": 60,
+          "temperature": 59,
           "temperatureUnit": "F",
           "conditions": "Chance Light Rain",
-          "detailedForecast": "A chance of rain and patchy fog. Mostly cloudy, with a high near 60.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,40/rain,50?size=medium",
+          "detailedForecast": "Patchy fog before 7am, then a chance of rain. Mostly cloudy, with a high near 59.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,30?size=medium",
           "isDaytime": true,
-          "precipitation": 46,
+          "precipitation": 34,
           "wind": "5 mph",
-          "windDirection": "SE"
+          "windDirection": "ESE"
         },
         {
           "name": "Monday Night",
@@ -1304,9 +1269,9 @@
           "detailedForecast": "Rain likely. Mostly cloudy, with a low around 46.",
           "icon": "https://api.weather.gov/icons/land/night/rain,50/rain,60?size=medium",
           "isDaytime": false,
-          "precipitation": 61,
-          "wind": "5 mph",
-          "windDirection": "SSE"
+          "precipitation": 64,
+          "wind": "2 to 6 mph",
+          "windDirection": "SE"
         },
         {
           "name": "Tuesday",
@@ -1318,9 +1283,9 @@
           "detailedForecast": "Rain likely. Mostly cloudy, with a high near 63.",
           "icon": "https://api.weather.gov/icons/land/day/rain,60?size=medium",
           "isDaytime": true,
-          "precipitation": 62,
-          "wind": "5 to 8 mph",
-          "windDirection": "S"
+          "precipitation": 64,
+          "wind": "6 to 9 mph",
+          "windDirection": "SSE"
         },
         {
           "name": "Tuesday Night",
@@ -1328,12 +1293,12 @@
           "endTime": "2027-01-06T06:00:00-08:00",
           "temperature": 50,
           "temperatureUnit": "F",
-          "conditions": "Chance Light Rain",
-          "detailedForecast": "A chance of rain. Mostly cloudy, with a low around 50.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,50?size=medium",
+          "conditions": "Light Rain Likely",
+          "detailedForecast": "Rain likely. Mostly cloudy, with a low around 50.",
+          "icon": "https://api.weather.gov/icons/land/night/rain,60/rain,70?size=medium",
           "isDaytime": false,
-          "precipitation": 54,
-          "wind": "6 mph",
+          "precipitation": 66,
+          "wind": "7 mph",
           "windDirection": "S"
         },
         {
@@ -1342,12 +1307,12 @@
           "endTime": "2027-01-06T18:00:00-08:00",
           "temperature": 65,
           "temperatureUnit": "F",
-          "conditions": "Light Rain Likely",
-          "detailedForecast": "Rain likely. Mostly cloudy, with a high near 65.",
-          "icon": "https://api.weather.gov/icons/land/day/rain,60?size=medium",
+          "conditions": "Light Rain",
+          "detailedForecast": "Rain. Mostly cloudy, with a high near 65.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,80?size=medium",
           "isDaytime": true,
-          "precipitation": 62,
-          "wind": "3 to 14 mph",
+          "precipitation": 75,
+          "wind": "5 to 17 mph",
           "windDirection": "S"
         },
         {
@@ -1358,25 +1323,29 @@
           "temperatureUnit": "F",
           "conditions": "Light Rain Likely",
           "detailedForecast": "Rain likely. Mostly cloudy, with a low around 50.",
-          "icon": "https://api.weather.gov/icons/land/night/rain,60/rain,70?size=medium",
+          "icon": "https://api.weather.gov/icons/land/night/rain,70?size=medium",
           "isDaytime": false,
-          "precipitation": 73,
-          "wind": "5 to 9 mph",
-          "windDirection": "S"
+          "precipitation": 74,
+          "wind": "10 to 14 mph",
+          "windDirection": "SSW"
+        },
+        {
+          "name": "Thursday",
+          "startTime": "2027-01-07T06:00:00-08:00",
+          "endTime": "2027-01-07T18:00:00-08:00",
+          "temperature": 65,
+          "temperatureUnit": "F",
+          "conditions": "Light Rain Likely",
+          "detailedForecast": "Rain likely. Partly sunny, with a high near 65.",
+          "icon": "https://api.weather.gov/icons/land/day/rain,70/rain,50?size=medium",
+          "isDaytime": true,
+          "precipitation": 74,
+          "wind": "7 to 15 mph",
+          "windDirection": "SW"
         }
       ],
       "hasActiveAlerts": true,
       "alerts": [
-        {
-          "event": "Flood Watch",
-          "headline": "Flood Watch issued December 31 at 2:08PM PST until January 2 at 4:00AM PST by NWS San Francisco CA",
-          "severity": "Severe",
-          "urgency": "Future",
-          "description": "* WHAT...Flooding caused by excessive rainfall remains possible.\n\n* WHERE...The Bay Area and Central Coast.\n\n* WHEN...Through late Friday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nFlooding may occur in poor drainage and urban areas. Low-water\ncrossings may be flooded.\n\n* ADDITIONAL DETAILS...\n- Multiple rounds of moderate to heavy rainfall are expected now\nthrough late Friday night. An additional 2 to 4 inches are\npossible for many locations over that time frame, with locally\nhigher amounts up to 6 inches or more for heaviest impacted\ncoastal ranges. Rises in creeks and mainstream rivers are\nexpected to lead to additional flooding concerns. Increasingly\nsaturated soils may lead to flash flooding, landslides and debris\nflows, especially for the Pickett, Timber and Plaskett Fire burn\nscars.\n- http://www.weather.gov/safety/flood",
-          "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
-          "expires": "2027-01-01T06:00:00-08:00",
-          "source_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b2756f7b34873ba5040a6c6a57aa1f8c7b347758.001.1"
-        },
         {
           "event": "Coastal Flood Advisory",
           "headline": "Coastal Flood Advisory issued December 31 at 10:56AM PST until January 1 at 10:00AM PST by NWS San Francisco CA",
